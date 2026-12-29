@@ -1,0 +1,64 @@
+@@units
+# 1
+merhaba | günaydın | iyi akşamlar | hoşça kal | teşekkürler | rica ederim | lütfen | özür dilerim | evet | hayır
+Nasılsınız?
+İyiyim, teşekkürler.
+Adınız ne?
+Benim adım Anna.
+Tanıştığımıza memnun oldum.
+Yarın görüşürüz!
+# 2
+ben | sen | o | o | arkadaş | öğrenci | öğretmen | isim | ülke | dil
+Ben öğrenciyim.
+O benim arkadaşım.
+Nerelisiniz?
+Çinliyim.
+Biraz Türkçe konuşuyorum.
+Anlamıyorum.
+# 3
+bir | iki | üç | dört | beş | altı | yedi | sekiz | dokuz | on
+Bu ne kadar?
+Çok pahalı.
+İki tane istiyorum.
+Üç arkadaşım var.
+Yirmi yaşındayım.
+Saat beş.
+# 4
+su | kahve | çay | ekmek | pirinç | et | balık | meyve | yumurta | süt
+Su içmek istiyorum.
+Bir kahve, lütfen.
+Et yemiyorum.
+Bu çok lezzetli.
+Menü, lütfen.
+Hesap, lütfen.
+# 5
+istasyon | havaalanı | otel | tuvalet | sokak | sol | sağ | tren | otobüs | bilet
+Tuvalet nerede?
+İstasyon nerede?
+Lütfen sola dönün.
+Bir bilet istiyorum.
+Buradan uzak mı?
+Kayboldum.
+@@sounds
+[要点 | Key sounds | 注意有点的 i 和没有点的 ı 是两个字母；ğ 不发音，只把前面的元音拉长。 | Dotted i and dotless ı are different letters. ğ is silent and lengthens the vowel before it.]
+ı | ɯ | altı | 六 | six
+i | i | iki | 二 | two
+ö | ø | dört | 四 | four
+ü | y | üç | 三 | three
+ç | tʃ | çay | 茶 | tea
+ş | ʃ | beş | 五 | five
+c | dʒ | cam | 玻璃 | glass
+ğ | ː | dağ | 山 | mountain
+@@grammar
+## 2 | “是”是后缀 | "To be" is a suffix
+*-im, -sin, –, -iz, -siniz, -ler*，元音随前面的词和谐变化。
+*-im, -sin, –, -iz, -siniz, -ler*, with the vowel matching the word before.
+- Yorgunum. | 我累了。 | I am tired.
+## 3 | var 与 yok | There is, there isn't
+“我有”说成“我的……存在”：arkadaş*ım var*。没有用 *yok*。
+"I have" is "my … exists": arkadaş*ım var*. For not having use *yok*.
+- Zamanım yok. | 我没有时间。 | I don't have time.
+## 5 | 元音和谐 | Vowel harmony
+后缀元音跟着最后一个元音走：ev*de* 在家，okul*da* 在学校。
+The suffix vowel copies the last vowel of the word: ev*de* at home, okul*da* at school.
+- Okulda çalışıyorum. | 我在学校工作。 | I work at a school.

@@ -1,0 +1,77 @@
+@@units
+# 1
+नमस्ते = namaste | सुप्रभात = suprabhāt | शुभ संध्या = shubh sandhyā | अलविदा = alvidā | धन्यवाद = dhanyavād | कोई बात नहीं = koī bāt nahī̃ | कृपया = kripayā | माफ़ कीजिए = māf kījie | हाँ = hā̃ | नहीं = nahī̃
+आप कैसे हैं? = āp kaise haĩ?
+मैं ठीक हूँ, धन्यवाद। = maĩ ṭhīk hū̃, dhanyavād.
+आपका नाम क्या है? = āpkā nām kyā hai?
+मेरा नाम आना है। = merā nām Ānā hai.
+आपसे मिलकर ख़ुशी हुई। = āpse milkar khushī huī.
+कल मिलेंगे! = kal milenge!
+# 2
+मैं = maĩ | तुम = tum | वह = vah | वह = vah | दोस्त = dost | छात्र = chhātra | शिक्षक = shikshak | नाम = nām | देश = desh | भाषा = bhāshā
+मैं छात्र हूँ। = maĩ chhātra hū̃.
+वह मेरा दोस्त है। = vah merā dost hai.
+आप कहाँ से हैं? = āp kahā̃ se haĩ?
+मैं चीन से हूँ। = maĩ chīn se hū̃.
+मैं थोड़ी हिन्दी बोलता हूँ। = maĩ thoṛī hindī boltā hū̃.
+मुझे समझ नहीं आया। = mujhe samajh nahī̃ āyā.
+# 3
+एक = ek | दो = do | तीन = tīn | चार = chār | पाँच = pā̃ch | छह = chhah | सात = sāt | आठ = āṭh | नौ = nau | दस = das
+यह कितने का है? = yah kitne kā hai?
+यह बहुत महँगा है। = yah bahut mahãgā hai.
+मुझे दो चाहिए। = mujhe do chāhie.
+मेरे तीन दोस्त हैं। = mere tīn dost haĩ.
+मैं बीस साल का हूँ। = maĩ bīs sāl kā hū̃.
+पाँच बजे हैं। = pā̃ch baje haĩ.
+# 4
+पानी = pānī | कॉफ़ी = kôfī | चाय = chāy | रोटी = roṭī | चावल = chāval | मांस = māns | मछली = machhlī | फल = phal | अंडा = aṇḍā | दूध = dūdh
+मैं पानी पीना चाहता हूँ। = maĩ pānī pīnā chāhtā hū̃.
+एक कॉफ़ी दीजिए। = ek kôfī dījie.
+मैं मांस नहीं खाता। = maĩ māns nahī̃ khātā.
+यह बहुत स्वादिष्ट है। = yah bahut svādishṭ hai.
+मेन्यू दीजिए। = menyū dījie.
+बिल दीजिए। = bil dījie.
+# 5
+स्टेशन = sṭeshan | हवाई अड्डा = havāī aḍḍā | होटल = hoṭal | शौचालय = shauchālay | सड़क = saṛak | बाएँ = bāẽ | दाएँ = dāẽ | रेलगाड़ी = relgāṛī | बस = bas | टिकट = ṭikaṭ
+शौचालय कहाँ है? = shauchālay kahā̃ hai?
+स्टेशन कहाँ है? = sṭeshan kahā̃ hai?
+कृपया बाएँ मुड़िए। = kripayā bāẽ muṛie.
+मुझे एक टिकट चाहिए। = mujhe ek ṭikaṭ chāhie.
+क्या यह यहाँ से दूर है? = kyā yah yahā̃ se dūr hai?
+मैं रास्ता भूल गया हूँ। = maĩ rāstā bhūl gayā hū̃.
+@@sounds
+[元音 | Vowels | 每个元音有独立写法，也有附在辅音上的符号。 | Each vowel has a full letter and a short sign that attaches to a consonant.]
+अ | a | अब | 现在 | now
+आ | ā | आम | 芒果 | mango
+इ | i | इधर | 这边 | this way
+ई | ī | ईद | 开斋节 | Eid
+उ | u | उधर | 那边 | that way
+ऊ | ū | ऊपर | 上面 | above
+ए | e | एक | 一 | one
+ऐ | ai | ऐनक | 眼镜 | glasses
+ओ | o | ओस | 露水 | dew
+औ | au | और | 和 | and
+[送气与卷舌 | Breath and curled tongue | 送气音喷出气流；卷舌音舌尖翘向上腭。 | Aspirated letters come with a puff of air. Retroflex ones curl the tongue tip up.]
+क | k | कल | 昨天，明天 | yesterday, tomorrow
+ख | kh | खाना | 食物 | food
+त | t (dental) | तीन | 三 | three
+ट | ṭ (curled) | टमाटर | 番茄 | tomato
+द | d (dental) | दूध | 牛奶 | milk
+ड | ḍ (curled) | डर | 害怕 | fear
+प | p | पानी | 水 | water
+फ | ph | फल | 水果 | fruit
+ब | b | बस | 公交车 | bus
+भ | bh | भाई | 兄弟 | brother
+@@grammar
+## 2 | 动词在句尾，“是”随人称变 | Verb last, and "to be"
+मैं … *हूँ*，तुम … *हो*，वह … *है*，आप / हम / वे … *हैं*。
+मैं … *हूँ*, तुम … *हो*, वह … *है*, आप / हम / वे … *हैं*.
+- हम दोस्त हैं। = ham dost haĩ. | 我们是朋友。 | We are friends.
+## 3 | मुझे … चाहिए：我想要 | I want, with चाहिए
+字面是“对我来说需要……”。
+Literally "to me … is needed".
+- मुझे चाय चाहिए। = mujhe chāy chāhie. | 我想要茶。 | I would like tea.
+## 5 | 后置词 | Words that follow the noun
+“在里面” *में*、“在上面” *पर*、“从” *से* 都放在名词后面。
+*में* in, *पर* on, *से* from all come after the noun.
+- किताब मेज़ पर है। = kitāb mez par hai. | 书在桌子上。 | The book is on the table.

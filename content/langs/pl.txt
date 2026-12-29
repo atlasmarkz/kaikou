@@ -1,0 +1,65 @@
+@@units
+# 1
+cześć | dzień dobry | dobry wieczór | do widzenia | dziękuję | nie ma za co | proszę | przepraszam | tak | nie
+Jak się pan ma?
+Dobrze, dziękuję.
+Jak masz na imię?
+Mam na imię Anna.
+Miło mi cię poznać.
+Do jutra!
+# 2
+ja | ty | on | ona | przyjaciel | student | nauczyciel | imię | kraj | język
+Jestem studentem.
+On jest moim przyjacielem.
+Skąd jesteś?
+Jestem z Chin.
+Mówię trochę po polsku.
+Nie rozumiem.
+# 3
+jeden | dwa | trzy | cztery | pięć | sześć | siedem | osiem | dziewięć | dziesięć
+Ile to kosztuje?
+To za drogo.
+Poproszę dwa.
+Mam trzech przyjaciół.
+Mam dwadzieścia lat.
+Jest piąta godzina.
+# 4
+woda | kawa | herbata | chleb | ryż | mięso | ryba | owoce | jajko | mleko
+Chcę się napić wody.
+Poproszę kawę.
+Nie jem mięsa.
+To jest pyszne.
+Poproszę menu.
+Poproszę rachunek.
+# 5
+dworzec | lotnisko | hotel | toaleta | ulica | lewo | prawo | pociąg | autobus | bilet
+Gdzie jest toaleta?
+Gdzie jest dworzec?
+Proszę skręcić w lewo.
+Poproszę jeden bilet.
+Czy to daleko stąd?
+Zgubiłem się.
+@@sounds
+[要点 | Key sounds | 重音几乎总在倒数第二音节。ą、ę 是鼻音。 | Stress falls on the second-to-last syllable. ą and ę are nasal.]
+ł | w | ładny | 漂亮 | pretty
+w | v | woda | 水 | water
+cz | tʂ | czas | 时间 | time
+sz | ʂ | szkoła | 学校 | school
+ć, ci | tɕ | cześć | 嗨 | hi
+ś, si | ɕ | śnieg | 雪 | snow
+ż, rz | ʐ | rzeka | 河 | river
+ą | ɔ̃ | są | （他们）是 | (they) are
+ę | ɛ̃ | ręka | 手 | hand
+@@grammar
+## 2 | być：是 | The verb być, to be
+*jestem, jesteś, jest, jesteśmy, jesteście, są*。身份名词用工具格：jestem student*em*。
+*jestem, jesteś, jest, jesteśmy, jesteście, są*. A role takes the instrumental: jestem student*em*.
+- Jestem nauczycielem. | 我是老师（男）。 | I am a teacher. (male)
+## 4 | proszę 和 poproszę | proszę and poproszę
+点单用 *poproszę* + 第四格：kawa → kaw*ę*。proszę 表示“请、给您、不客气”。
+Order with *poproszę* + accusative: kawa becomes kaw*ę*. proszę means please, here you are, or you're welcome.
+- Poproszę herbatę. | 请给我一杯茶。 | A tea, please.
+## 5 | czy：是非问句 | Yes/no questions with czy
+在句首加 *czy*，语序不变。
+Put *czy* at the front and leave the rest alone.
+- Czy mówisz po angielsku? | 你说英语吗？ | Do you speak English?

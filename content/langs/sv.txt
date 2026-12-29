@@ -1,0 +1,64 @@
+@@units
+# 1
+hej | god morgon | god kväll | hej då | tack | varsågod | snälla | förlåt | ja | nej
+Hur mår du?
+Jag mår bra, tack.
+Vad heter du?
+Jag heter Anna.
+Trevligt att träffas.
+Vi ses i morgon!
+# 2
+jag | du | han | hon | vännen | studenten | läraren | namnet | landet | språket
+Jag är student.
+Han är min vän.
+Varifrån kommer du?
+Jag kommer från Kina.
+Jag talar lite svenska.
+Jag förstår inte.
+# 3
+ett | två | tre | fyra | fem | sex | sju | åtta | nio | tio
+Hur mycket kostar det här?
+Det är för dyrt.
+Jag skulle vilja ha två.
+Jag har tre vänner.
+Jag är tjugo år gammal.
+Klockan är fem.
+# 4
+vatten | kaffe | te | bröd | ris | kött | fisk | frukt | ägg | mjölk
+Jag vill dricka vatten.
+En kaffe, tack.
+Jag äter inte kött.
+Det här är gott.
+Menyn, tack.
+Notan, tack.
+# 5
+stationen | flygplatsen | hotellet | toaletten | gatan | vänster | höger | tåget | bussen | biljetten
+Var är toaletten?
+Var är stationen?
+Sväng vänster, tack.
+Jag skulle vilja ha en biljett.
+Är det långt härifrån?
+Jag har gått vilse.
+@@sounds
+[特别的元音和辅音 | Vowels and consonants to notice | å、ä、ö 排在字母表最后；sj 音各地读法不同。 | å, ä and ö come last in the alphabet. The sj sound varies by region.]
+å | oː | år | 年 | year
+ä | ɛː | äta | 吃 | to eat
+ö | øː | öl | 啤酒 | beer
+y | yː | ny | 新的 | new
+u | ʉː | du | 你 | you
+sj, skj | ɧ | sju | 七 | seven
+k + e, i, ö | ɕ | köpa | 买 | to buy
+g + e, i, ö | j | göra | 做 | to do
+@@grammar
+## 2 | “the”接在名词后 | "The" goes on the end
+不定：*en* bil，*ett* hus。特指加在词尾：bil*en*，hus*et*。
+Indefinite: *en* bil, *ett* hus. Definite: bil*en*, hus*et*.
+- en bok, boken | 一本书，那本书 | a book, the book
+## 3 | 动词不随人称变 | One verb form for everyone
+现在时多以 *-r* 结尾，所有人称相同：jag talar，vi talar。
+The present usually ends in *-r* and is the same for everyone: jag talar, vi talar.
+- De bor i Stockholm. | 他们住在斯德哥尔摩。 | They live in Stockholm.
+## 5 | 动词第二位与 inte | Verb second, and inte
+动词占第二位，否定词 *inte* 放在动词后。
+The verb takes second place and *inte* (not) follows it.
+- I dag arbetar jag inte. | 今天我不工作。 | I'm not working today.

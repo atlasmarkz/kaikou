@@ -1,0 +1,64 @@
+@@units
+# 1
+hej | godmorgen | godaften | farvel | tak | selv tak | vær så venlig | undskyld | ja | nej
+Hvordan har du det?
+Jeg har det godt, tak.
+Hvad hedder du?
+Jeg hedder Anna.
+Rart at møde dig.
+Vi ses i morgen!
+# 2
+jeg | du | han | hun | vennen | den studerende | læreren | navnet | landet | sproget
+Jeg er studerende.
+Han er min ven.
+Hvor kommer du fra?
+Jeg kommer fra Kina.
+Jeg taler lidt dansk.
+Jeg forstår det ikke.
+# 3
+en | to | tre | fire | fem | seks | syv | otte | ni | ti
+Hvor meget koster det?
+Det er for dyrt.
+Jeg vil gerne have to.
+Jeg har tre venner.
+Jeg er tyve år gammel.
+Klokken er fem.
+# 4
+vand | kaffe | te | brød | ris | kød | fisk | frugt | æg | mælk
+Jeg vil gerne drikke vand.
+En kaffe, tak.
+Jeg spiser ikke kød.
+Det smager godt.
+Menukortet, tak.
+Regningen, tak.
+# 5
+stationen | lufthavnen | hotellet | toilettet | gaden | venstre | højre | toget | bussen | billetten
+Hvor er toilettet?
+Hvor er stationen?
+Drej til venstre, tak.
+Jeg vil gerne have en billet.
+Er det langt herfra?
+Jeg er faret vild.
+@@sounds
+[要点 | Key sounds | 词中的 d 常读成舌尖很软的音，接近 this 的 th 但更松。许多音节有短促的喉塞（stød）。 | A d inside a word is very soft, a loose version of the th in this. Many syllables have a catch in the throat called stød.]
+æ | ɛː | æg | 蛋 | egg
+ø | øː | øl | 啤酒 | beer
+å | ɔː | år | 年 | year
+-d | ð | mad | 食物 | food
+r- | ʁ | rød | 红色 | red
+-g | – / j | dag | 天 | day
+hv- | v | hvad | 什么 | what
+stød | ʔ | hund | 狗 | dog
+@@grammar
+## 2 | “the”接在名词后 | "The" goes on the end
+*en* bil → bil*en*，*et* hus → hus*et*。
+*en* bil, bil*en*; *et* hus, hus*et*.
+- en bog, bogen | 一本书，那本书 | a book, the book
+## 3 | 动词不随人称变 | One verb form for everyone
+现在时加 *-r*，所有人称相同。
+Add *-r* for the present, whoever is speaking.
+- De bor i København. | 他们住在哥本哈根。 | They live in Copenhagen.
+## 4 | 否定词 ikke | Saying no with ikke
+*ikke* 放在变位动词后面。
+*ikke* follows the conjugated verb.
+- Jeg drikker ikke kaffe. | 我不喝咖啡。 | I don't drink coffee.

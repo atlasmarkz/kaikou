@@ -1,0 +1,64 @@
+@@units
+# 1
+hei | hyvää huomenta | hyvää iltaa | näkemiin | kiitos | ole hyvä | olkaa hyvä | anteeksi | kyllä | ei
+Mitä kuuluu?
+Hyvää, kiitos.
+Mikä sinun nimesi on?
+Minun nimeni on Anna.
+Hauska tavata.
+Nähdään huomenna!
+# 2
+minä | sinä | hän | hän | ystävä | opiskelija | opettaja | nimi | maa | kieli
+Olen opiskelija.
+Hän on ystäväni.
+Mistä olet kotoisin?
+Olen kotoisin Kiinasta.
+Puhun vähän suomea.
+En ymmärrä.
+# 3
+yksi | kaksi | kolme | neljä | viisi | kuusi | seitsemän | kahdeksan | yhdeksän | kymmenen
+Paljonko tämä maksaa?
+Se on liian kallis.
+Haluaisin kaksi.
+Minulla on kolme ystävää.
+Olen kaksikymmentä vuotta vanha.
+Kello on viisi.
+# 4
+vesi | kahvi | tee | leipä | riisi | liha | kala | hedelmä | muna | maito
+Haluan juoda vettä.
+Yksi kahvi, kiitos.
+En syö lihaa.
+Tämä on herkullista.
+Ruokalista, kiitos.
+Lasku, kiitos.
+# 5
+asema | lentokenttä | hotelli | vessa | katu | vasen | oikea | juna | bussi | lippu
+Missä on vessa?
+Missä on asema?
+Käänny vasemmalle, kiitos.
+Haluaisin yhden lipun.
+Onko se kaukana täältä?
+Olen eksyksissä.
+@@sounds
+[长短要分清 | Length matters | 双写字母读两倍长，长短不同意思不同；重音总在第一音节。 | A doubled letter lasts twice as long and can change the word. Stress is always on the first syllable.]
+ä | æ | äiti | 妈妈 | mother
+ö | ø | yö | 夜晚 | night
+y | y | kyllä | 是 | yes
+uu | uː | tuuli | 风 | wind
+kk | kː | kukka | 花 | flower
+j | j | juna | 火车 | train
+h | h | lahti | 海湾 | bay
+r | r | ranta | 海滩 | beach
+@@grammar
+## 2 | 人称藏在动词里 | The person is in the verb
+olen, olet, on, olemme, olette, ovat。minä、sinä 常省略。
+olen, olet, on, olemme, olette, ovat. The words minä and sinä are usually dropped.
+- Olemme kotona. | 我们在家。 | We are at home.
+## 4 | 否定动词 | The verb that means "not"
+否定词本身按人称变化：*en, et, ei, emme, ette, eivät*，后面的动词用词干。
+"Not" is a verb with its own endings: *en, et, ei, emme, ette, eivät*, followed by the verb stem.
+- En tiedä. | 我不知道。 | I don't know.
+## 5 | 用词尾代替介词 | Endings instead of prepositions
+*-ssa* 在里面，*-sta* 从里面出来，*-lla* 在上面；a 随元音和谐变成 ä。
+*-ssa* in, *-sta* out of, *-lla* on or at. The a becomes ä to match the word's vowels.
+- Asun Helsingissä. | 我住在赫尔辛基。 | I live in Helsinki.

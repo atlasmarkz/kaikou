@@ -1,0 +1,326 @@
+@@units
+# 1
+xin chào | chào buổi sáng | chào buổi tối | tạm biệt | cảm ơn | không có gì | làm ơn | xin lỗi | vâng | không
+Bạn có khỏe không?
+Tôi khỏe, cảm ơn.
+Bạn tên là gì?
+Tôi tên là Anna.
+Rất vui được gặp bạn.
+Hẹn gặp lại ngày mai!
+# 2
+tôi | bạn | anh ấy | cô ấy | người bạn | sinh viên | giáo viên | tên | đất nước | ngôn ngữ
+Tôi là sinh viên.
+Anh ấy là bạn của tôi.
+Bạn là người nước nào?
+Tôi đến từ Trung Quốc.
+Tôi nói được một chút tiếng Việt.
+Tôi không hiểu.
+# 3
+một | hai | ba | bốn | năm | sáu | bảy | tám | chín | mười
+Cái này bao nhiêu tiền?
+Đắt quá.
+Tôi muốn hai cái.
+Tôi có ba người bạn.
+Tôi hai mươi tuổi.
+Bây giờ là năm giờ.
+# 4
+nước | cà phê | trà | bánh mì | cơm | thịt | cá | trái cây | trứng | sữa
+Tôi muốn uống nước.
+Cho tôi một ly cà phê.
+Tôi không ăn thịt.
+Món này rất ngon.
+Cho tôi xem thực đơn.
+Làm ơn tính tiền.
+# 5
+nhà ga | sân bay | khách sạn | nhà vệ sinh | đường phố | bên trái | bên phải | tàu hỏa | xe buýt | vé
+Nhà vệ sinh ở đâu?
+Nhà ga ở đâu?
+Làm ơn rẽ trái.
+Tôi muốn mua một vé.
+Có xa đây không?
+Tôi bị lạc đường.
+# 6
+mẹ | bố | anh em trai | chị em gái | con trai | con gái | đứa trẻ | chồng | vợ | gia đình
+Đây là gia đình tôi.
+Tôi có một chị gái.
+Mẹ tôi là bác sĩ.
+Bạn có con không?
+Họ sống ở đâu?
+Tôi yêu gia đình tôi.
+# 7
+hôm nay | ngày mai | hôm qua | bây giờ | buổi sáng | ban đêm | tuần | tháng | năm | tiếng
+Bây giờ là mấy giờ?
+Hôm nay là thứ Hai.
+Hôm qua tôi ở nhà.
+Ngày mai tôi rảnh.
+Mỗi sáng tôi uống cà phê.
+Mấy giờ cửa hàng mở cửa?
+# 8
+màu đỏ | màu xanh dương | màu xanh lá | màu trắng | màu đen | to | nhỏ | mới | cũ | đẹp
+Tôi thích màu xanh dương.
+Ngôi nhà này to.
+Xe của tôi mới.
+Cái áo này nhỏ quá.
+Thành phố này rất đẹp.
+Bạn thích màu gì nhất?
+# 9
+ngôi nhà | căn phòng | cửa ra vào | cửa sổ | cái bàn | cái ghế | cái giường | nhà bếp | chìa khóa | cái đèn
+Phòng của tôi nhỏ.
+Chìa khóa ở trên bàn.
+Làm ơn mở cửa.
+Con mèo ở dưới ghế.
+Tôi sống trong một căn hộ.
+Nhà bếp ở đâu?
+# 10
+ăn | uống | đi | đến | nhìn thấy | nghe | nói | đọc | viết | ngủ
+Tôi đọc sách mỗi ngày.
+Cô ấy đang nghe nhạc.
+Bạn muốn đi đâu?
+Tôi thức dậy lúc bảy giờ.
+Chúng ta cùng ăn nhé.
+Tôi đi ngủ muộn.
+# 11
+cửa hàng | chợ | tiền | quần áo | đôi giày | áo sơ mi | cái túi | rẻ | đắt | mua
+Tôi muốn mua giày.
+Tôi trả bằng thẻ được không?
+Có cái nào to hơn không?
+Tôi chỉ xem thôi.
+Bớt một chút được không?
+Tôi lấy cái này.
+# 12
+mặt trời | mưa | tuyết | gió | nóng | lạnh | mùa xuân | mùa hè | mùa thu | mùa đông
+Hôm nay thời tiết thế nào?
+Hôm nay trời nóng.
+Bên ngoài trời đang mưa.
+Tôi thích mùa hè.
+Ngày mai trời sẽ có tuyết.
+Hãy mang theo ô.
+# 13
+đầu | bàn tay | bàn chân | mắt | bụng | bác sĩ | bệnh viện | thuốc | cơn đau | bị ốm
+Tôi bị đau đầu.
+Tôi cần gặp bác sĩ.
+Tôi thấy không khỏe.
+Bạn có bị sốt không?
+Tôi bị dị ứng với đậu phộng.
+Làm ơn gọi xe cấp cứu!
+# 14
+công việc | văn phòng | công ty | đồng nghiệp | sếp | cuộc họp | máy tính | điện thoại | email | tiền lương
+Bạn làm nghề gì?
+Tôi làm việc ở ngân hàng.
+Cuộc họp bắt đầu lúc chín giờ.
+Hôm nay tôi bận.
+Hãy gửi email cho tôi.
+Tôi đang tìm việc.
+# 15
+trường học | quyển sách | cây bút | giấy | bài học | kỳ thi | câu hỏi | câu trả lời | từ điển | học
+Tôi đang học tiếng Việt.
+Từ này có nghĩa là gì?
+Cái này tiếng Việt nói thế nào?
+Tôi có một câu hỏi.
+Bài thi rất khó.
+Làm ơn nói lại lần nữa.
+# 16
+âm nhạc | phim | thể thao | bóng đá | bơi | nhảy múa | hát | bức ảnh | trò chơi | du lịch
+Sở thích của bạn là gì?
+Tôi thích xem phim.
+Tôi không biết bơi.
+Cuối tuần tôi chơi bóng đá.
+Bạn có muốn nhảy không?
+Tôi rất thích đi du lịch.
+# 17
+con chó | con mèo | con chim | con ngựa | cái cây | bông hoa | ngọn núi | biển | con sông | bầu trời
+Tôi có một con chó.
+Có một con chim trên cây.
+Biển rất đẹp.
+Những bông hoa này dành cho bạn.
+Mèo không thích nước.
+Chúng ta đi lên núi nhé.
+# 18
+vui | buồn | mệt | tức giận | nỗi sợ | tình yêu | nụ cười | lo lắng | ngạc nhiên | nhàm chán
+Tôi rất vui.
+Tại sao bạn buồn?
+Tôi mệt và muốn ngủ.
+Đừng lo.
+Tôi nhớ bạn.
+Anh ấy tức giận vì tôi đến muộn.
+# 19
+hộ chiếu | va li | máy bay | bản đồ | bãi biển | bảo tàng | đặt chỗ | khách du lịch | khởi hành | đến nơi
+Tôi đã đặt phòng.
+Mấy giờ có bữa sáng?
+Chuyến bay bị hoãn.
+Hành lý của tôi bị thất lạc.
+Bạn chụp ảnh giúp tôi được không?
+Tôi ở lại ba đêm.
+# 20
+nhà hàng | bữa sáng | bữa trưa | bữa tối | muối | đường | súp | rau | phô mai | rượu vang
+Tôi muốn một bàn cho hai người.
+Bạn gợi ý món gì?
+Súp mặn quá.
+Tôi ăn chay.
+Cho tôi thêm một ly bia.
+Món này có hạt không?
+# 21
+điện thoại di động | mạng internet | mật khẩu | trang web | tin nhắn | tin tức | pin | màn hình | ứng dụng | video
+Mật khẩu Wi-Fi là gì?
+Điện thoại của tôi hết pin.
+Tôi sẽ nhắn tin cho bạn.
+Bạn đã xem tin tức chưa?
+Trang web này rất hữu ích.
+Mạng không hoạt động.
+# 22
+bắt đầu | kết thúc | nhớ | quên | quyết định | kế hoạch | đã | không bao giờ | luôn luôn | thỉnh thoảng
+Năm ngoái tôi đã đi Nhật Bản.
+Bạn đã ăn chưa?
+Sang năm tôi sẽ chuyển nhà.
+Tôi quên tên anh ấy.
+Tôi chưa bao giờ đến đó.
+Chúng ta gặp nhau vào thứ Bảy.
+# 23
+suy nghĩ | biết | tin | quan trọng | dễ | khó | đúng | sai | có thể | ý tưởng
+Tôi nghĩ bạn đúng.
+Tôi không đồng ý.
+Điều đó phụ thuộc vào thời tiết.
+Đó là một ý tưởng hay.
+Học một ngôn ngữ cần thời gian.
+Khó nhưng thú vị.
+# 24
+thế giới | cuộc sống | tương lai | giấc mơ | tự do | hòa bình | lịch sử | văn hóa | xã hội | môi trường
+Ước mơ của tôi là đi vòng quanh thế giới.
+Chúng ta phải bảo vệ môi trường.
+Nếu có thời gian, tôi sẽ học thêm nhiều ngôn ngữ.
+Mỗi nền văn hóa đều có lịch sử riêng.
+Cảm ơn bạn đã giúp đỡ.
+Chúng ta không bao giờ ngừng học.
+# d1
+Xin chào! Mình tên là Anna. Còn bạn?
+Chào Anna. Mình tên là Tom.
+Rất vui được gặp bạn, Tom. Bạn là người nước nào?
+Mình đến từ Canada. Bạn là sinh viên à?
+Không, mình là giáo viên. Bạn nói rất giỏi!
+Cảm ơn bạn! Ngày nào mình cũng học.
+# d2
+Chào buổi sáng! Anh dùng gì ạ?
+Chào chị. Cho tôi một ly cà phê sữa.
+Anh có muốn ăn gì không?
+Có, cho tôi một miếng bánh ngọt. Bao nhiêu tiền?
+Tổng cộng là bảy euro.
+Đây ạ. Cảm ơn!
+# d3
+Xin lỗi, ga tàu hỏa ở đâu?
+Đi thẳng, sau đó rẽ phải.
+Có xa đây không?
+Không, đi bộ mười phút.
+Có xe buýt không?
+Có, xe buýt số năm. Trạm dừng ở đằng kia.
+# d4
+Xin chào, tôi có thể giúp gì cho anh?
+Tôi đang tìm một cái áo sơ mi trắng.
+Cái này thế nào ạ?
+Đẹp quá. Tôi mặc thử được không?
+Tất nhiên rồi. Phòng thử đồ ở bên trái.
+Vừa lắm. Tôi lấy cái này.
+# d5
+Anh bị làm sao?
+Tôi bị đau đầu và sốt.
+Từ khi nào?
+Từ hôm qua.
+Anh uống thuốc này hai lần một ngày và uống nhiều nước.
+Cảm ơn bác sĩ.
+# d6
+Thứ Bảy bạn có rảnh không?
+Có, sao vậy?
+Chúng mình đi xem phim đi!
+Ý hay đấy! Mấy giờ?
+Bảy giờ tối, trước rạp chiếu phim.
+Được rồi, hẹn gặp bạn lúc đó!
+# d7
+Chào buổi tối. Anh có đặt phòng trước không?
+Có, một phòng đơn cho hai đêm.
+Cho tôi xem hộ chiếu ạ.
+Đây ạ. Có bao gồm bữa sáng không?
+Có, từ bảy giờ đến mười giờ sáng.
+Tốt quá. Mật khẩu Wi-Fi là gì?
+# d8
+Tại sao bạn học tiếng Việt?
+Vì mình muốn làm việc ở nước ngoài.
+Có khó không?
+Thỉnh thoảng, nhưng mình rất thích.
+Sau này bạn muốn làm gì?
+Mình muốn đi khắp thế giới và làm quen với bạn mới.
+@@sounds
+[六个声调（河内） | Six tones (Hanoi) | 声调符号写在元音上或下，意思全靠它。 | The mark above or below the vowel is part of the word.]
+a | level | ma | 鬼 | ghost
+à | low, falling | mà | 但是 | but
+á | high, rising | má | 脸颊，妈妈（南方） | cheek; mother (south)
+ả | dipping | mả | 坟墓 | tomb
+ã | broken, rising | mã | 代码 | code
+ạ | low, cut short | mạ | 秧苗 | rice seedling
+[特别的元音 | Special vowels | ơ 像“鹅”；ư 是展开嘴唇的“乌”；ă、â 比 a、ơ 短。 | ơ is like "uh", ư is "oo" with unrounded lips. ă and â are short versions of a and ơ.]
+ă | short a | ăn | 吃 | to eat
+â | short ơ | cần | 需要 | to need
+ê | e | tên | 名字 | name
+ô | o | tôi | 我 | I
+ơ | ə | cơm | 米饭 | cooked rice
+ư | ɨ | mưa | 雨 | rain
+[辅音 | Consonants | đ 是 d，不带横的 d 读 z（北方）或 y（南方）。 | đ is a real d. Plain d sounds like z in the north and y in the south.]
+đ | d | đi | 去 | to go
+d, gi | z (north), y (south) | da | 皮肤 | skin
+ng, ngh | ŋ | người | 人 | person
+nh | ɲ | nhà | 房子 | house
+kh | x | không | 不 | no
+ph | f | phở | 河粉 | pho
+th | tʰ | thịt | 肉 | meat
+tr, ch | tɕ | trà | 茶 | tea
+x, s | s | sữa | 牛奶 | milk
+@@grammar
+## 2 | là：连接名词的“是” | Joining nouns with là
+*là* 只连接名词。形容词直接放在主语后面，不用 là：Tôi mệt。否定是 *không phải là*。
+*là* only joins nouns. Adjectives follow the subject directly: Tôi mệt. The negative is *không phải là*.
+- Tôi không phải là bác sĩ. | 我不是医生。 | I am not a doctor.
+## 6 | 人称代词看关系 | Pronouns follow relationships
+对年长男性称 *anh*、女性 *chị*，对年幼者 *em*，对长辈 *bác / cô / chú*。自称也相应改变。本课程多用中性的 tôi 和 bạn。
+Call an older man *anh*, an older woman *chị*, someone younger *em*, an elder *bác, cô, chú*, and change your own "I" to match. This course mostly uses the neutral tôi and bạn.
+- Em chào chị ạ. | 姐姐好。（年幼者对年长女性） | Hello. (younger speaker to an older woman)
+## 3 | 量词 | Classifiers
+数字 + 量词 + 名词。*cái* 用于物品，*con* 用于动物，*người* 用于人，*quyển* 用于书，*chiếc* 用于单件物品。
+Number + classifier + noun. *cái* for things, *con* for animals, *người* for people, *quyển* for books, *chiếc* for single items.
+- hai quyển sách | 两本书 | two books
+- ba con mèo | 三只猫 | three cats
+## 5 | có … không 问句 | Yes/no questions
+主语 + *có* + 谓语 + *không*？ 肯定回答重复动词或说 có，否定说 không。
+Subject + *có* + verb or adjective + *không*? Answer có or repeat the verb for yes, không for no.
+- Bạn có thích trà không? | 你喜欢茶吗？ | Do you like tea?
+## 8 | 修饰语在后面 | Modifiers come after
+形容词、“我的”、“这个”都放在名词后面：nhà to，xe của tôi，cái này。
+Adjectives, possessors and "this" all follow the noun: nhà to, xe của tôi, cái này.
+- cái áo đỏ này | 这件红色的衣服 | this red shirt
+## 10 | đang、đã、sẽ | Time markers
+动词不变，前面加 *đang* 正在、*đã* 已经、*sẽ* 将要。有时间词时可以省略。
+The verb never changes. Add *đang* for now, *đã* for past, *sẽ* for future. Skip them when a time word makes it clear.
+- Tôi đang ăn cơm. | 我正在吃饭。 | I am eating.
+- Mai tôi sẽ gọi bạn. | 明天我会给你打电话。 | I'll call you tomorrow.
+## 11 | được 的位置 | Can, with được
+动词后面加 *được* 表示能够；句末 *được không* 用来请求许可。
+Put *được* after the verb for "can". At the end, *được không* asks for permission.
+- Tôi ngồi đây được không? | 我可以坐这里吗？ | May I sit here?
+## 13 | bị 与 được | Bad luck and good luck
+遇到不好的事用 *bị*，好的事用 *được*。
+*bị* introduces something unpleasant that happens to you, *được* something welcome.
+- Tôi bị ốm. | 我病了。 | I am sick.
+- Tôi được nghỉ. | 我可以休息了。 | I get a day off.
+## 20 | hơn 与 nhất | More and most
+形容词 + *hơn* 更，+ *nhất* 最，*bằng* 一样。
+Adjective + *hơn* more, + *nhất* most, *bằng* as … as.
+- Tàu nhanh hơn xe buýt. | 火车比公交车快。 | The train is faster than the bus.
+## 22 | đã … chưa：做了没有 | Done it yet?
+*đã … chưa* 问某事是否已经做了。回答 rồi（已经）或 chưa（还没有）。
+*đã … chưa* asks whether something has been done. Answer rồi (already) or chưa (not yet).
+- Anh đã uống thuốc chưa? Rồi. | 你吃药了吗？吃了。 | Have you taken the medicine? Yes.
+## 23 | thì、mà、nhưng | Linking ideas
+*nhưng* 但是，*vì … nên* 因为……所以，*nếu … thì* 如果……就。
+*nhưng* but, *vì … nên* because … so, *nếu … thì* if … then.
+- Vì trời mưa nên tôi ở nhà. | 因为下雨，所以我在家。 | Because it's raining, I'm staying home.
+## 18 | rất 与 quá、lắm | Very
+*rất* 放在形容词前；*quá* 和 *lắm* 放在后，语气更口语。
+*rất* goes before the adjective; *quá* and *lắm* go after it and sound more conversational.
+- Ngon quá! | 太好吃了！ | So tasty!

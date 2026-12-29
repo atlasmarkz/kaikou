@@ -1,0 +1,78 @@
+@@units
+# 1
+שלום = shalom | בוקר טוב = boker tov | ערב טוב = erev tov | להתראות = lehitraot | תודה = toda | אין בעד מה = ein be'ad ma | בבקשה = bevakasha | סליחה = slicha | כן = ken | לא = lo
+מה שלומך? = ma shlomcha?
+אני בסדר, תודה. = ani beseder, toda.
+איך קוראים לך? = eich kor'im lecha?
+קוראים לי אנה. = kor'im li Ana.
+נעים מאוד. = na'im me'od.
+נתראה מחר! = nitra'e machar!
+# 2
+אני = ani | אתה = ata | הוא = hu | היא = hi | חבר = chaver | סטודנט = student | מורה = more | שם = shem | מדינה = medina | שפה = safa
+אני סטודנט. = ani student.
+הוא חבר שלי. = hu chaver sheli.
+מאיפה אתה? = me'eifo ata?
+אני מסין. = ani mi-Sin.
+אני מדבר קצת עברית. = ani medaber ktsat ivrit.
+אני לא מבין. = ani lo mevin.
+# 3
+אחת = achat | שתיים = shtayim | שלוש = shalosh | ארבע = arba | חמש = chamesh | שש = shesh | שבע = sheva | שמונה = shmone | תשע = tesha | עשר = eser
+כמה זה עולה? = kama ze ole?
+זה יקר מדי. = ze yakar midai.
+אני רוצה שניים. = ani rotse shnayim.
+יש לי שלושה חברים. = yesh li shlosha chaverim.
+אני בן עשרים. = ani ben esrim.
+השעה חמש. = hasha'a chamesh.
+# 4
+מים = mayim | קפה = kafe | תה = te | לחם = lechem | אורז = orez | בשר = basar | דג = dag | פירות = perot | ביצה = beitsa | חלב = chalav
+אני רוצה לשתות מים. = ani rotse lishtot mayim.
+קפה אחד, בבקשה. = kafe echad, bevakasha.
+אני לא אוכל בשר. = ani lo ochel basar.
+זה טעים מאוד. = ze ta'im me'od.
+תפריט, בבקשה. = tafrit, bevakasha.
+חשבון, בבקשה. = cheshbon, bevakasha.
+# 5
+תחנה = tachana | שדה תעופה = sde te'ufa | מלון = malon | שירותים = sherutim | רחוב = rechov | שמאלה = smola | ימינה = yamina | רכבת = rakevet | אוטובוס = otobus | כרטיס = kartis
+איפה השירותים? = eifo hasherutim?
+איפה התחנה? = eifo hatachana?
+פנה שמאלה, בבקשה. = pne smola, bevakasha.
+אני רוצה כרטיס אחד. = ani rotse kartis echad.
+זה רחוק מכאן? = ze rachok mikan?
+הלכתי לאיבוד. = halachti le'ibud.
+@@sounds
+[字母 | Letters | 从右向左写，平时不标元音。五个字母在词尾有特殊写法：ך ם ן ף ץ。 | Written right to left, normally without vowels. Five letters have a special final shape: ך ם ן ף ץ.]
+א | silent | אבא | 爸爸 | dad
+ב | b / v | בית | 房子 | house
+ג | g | גשם | 雨 | rain
+ד | d | דלת | 门 | door
+ה | h | הר | 山 | mountain
+ו | v / o / u | ורד | 玫瑰 | rose
+ז | z | זמן | 时间 | time
+ח | ch (Bach) | חלון | 窗户 | window
+ט | t | טוב | 好 | good
+י | y / i | ים | 大海 | sea
+כ | k / ch | כלב | 狗 | dog
+ל | l | לילה | 夜晚 | night
+מ | m | מים | 水 | water
+נ | n | נהר | 河 | river
+ס | s | ספר | 书 | book
+ע | silent | עץ | 树 | tree
+פ | p / f | פרח | 花 | flower
+צ | ts | צבע | 颜色 | colour
+ק | k | קיר | 墙 | wall
+ר | r | ראש | 头 | head
+ש | sh / s | שמש | 太阳 | sun
+ת | t | תה | 茶 | tea
+@@grammar
+## 2 | 现在时没有“是” | No "to be" in the present
+主语和表语直接相连。女性说话时动词和名词换形式：רוצה 男读 rotse、女读 rotsa。
+Subject and description stand side by side. Women use feminine forms: רוצה is rotse for a man, rotsa for a woman.
+- אני עייף. = ani ayef. | 我累了（男）。 | I am tired. (male)
+## 3 | יש לי：我有 | Saying "I have"
+*יש לי* 字面是“有于我”，没有用 *אין לי*。
+*יש לי* is literally "there is to me". The negative is *אין לי*.
+- אין לי זמן. = ein li zman. | 我没有时间。 | I don't have time.
+## 5 | 冠词 ה | The article ה
+*ה* 连写在名词前，读 ha。形容词也要加：הבית הגדול。
+*ה* (ha) is written onto the noun, and onto its adjective too: הבית הגדול.
+- הבית הגדול = habayit hagadol | 那座大房子 | the big house

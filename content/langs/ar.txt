@@ -1,0 +1,334 @@
+@@units
+# 1
+مرحبًا = marḥaban | صباح الخير = ṣabāḥ al-khayr | مساء الخير = masāʾ al-khayr | مع السلامة = maʿa s-salāma | شكرًا = shukran | عفوًا = ʿafwan | من فضلك = min faḍlik | آسف = āsif | نعم = naʿam | لا = lā
+كيف حالك؟ = kayfa ḥāluk?
+أنا بخير، شكرًا. = anā bi-khayr, shukran.
+ما اسمك؟ = mā ismuk?
+اسمي آنا. = ismī Ānā.
+سعيد بلقائك. = saʿīd bi-liqāʾik.
+أراك غدًا! = arāka ghadan!
+# 2
+أنا = anā | أنتَ = anta | هو = huwa | هي = hiya | صديق = ṣadīq | طالب = ṭālib | معلّم = muʿallim | اسم = ism | بلد = balad | لغة = lugha
+أنا طالب. = anā ṭālib.
+هو صديقي. = huwa ṣadīqī.
+من أين أنت؟ = min ayna anta?
+أنا من الصين. = anā mina ṣ-ṣīn.
+أتكلّم العربية قليلًا. = atakallamu l-ʿarabiyya qalīlan.
+لا أفهم. = lā afham.
+# 3
+واحد = wāḥid | اثنان = ithnān | ثلاثة = thalātha | أربعة = arbaʿa | خمسة = khamsa | ستة = sitta | سبعة = sabʿa | ثمانية = thamāniya | تسعة = tisʿa | عشرة = ʿashara
+بكم هذا؟ = bi-kam hādhā?
+هذا غالٍ جدًا. = hādhā ghālin jiddan.
+أريد اثنين. = urīdu ithnayn.
+عندي ثلاثة أصدقاء. = ʿindī thalāthatu aṣdiqāʾ.
+عمري عشرون سنة. = ʿumrī ʿishrūna sana.
+الساعة الخامسة. = as-sāʿatu l-khāmisa.
+# 4
+ماء = māʾ | قهوة = qahwa | شاي = shāy | خبز = khubz | أرز = aruzz | لحم = laḥm | سمك = samak | فاكهة = fākiha | بيضة = bayḍa | حليب = ḥalīb
+أريد أن أشرب الماء. = urīdu an ashraba l-māʾ.
+قهوة من فضلك. = qahwa min faḍlik.
+لا آكل اللحم. = lā ākulu l-laḥm.
+هذا لذيذ. = hādhā ladhīdh.
+قائمة الطعام من فضلك. = qāʾimatu ṭ-ṭaʿām min faḍlik.
+الحساب من فضلك. = al-ḥisāb min faḍlik.
+# 5
+محطة = maḥaṭṭa | مطار = maṭār | فندق = funduq | حمّام = ḥammām | شارع = shāriʿ | يسار = yasār | يمين = yamīn | قطار = qiṭār | حافلة = ḥāfila | تذكرة = tadhkira
+أين الحمّام؟ = ayna l-ḥammām?
+أين المحطة؟ = ayna l-maḥaṭṭa?
+انعطف يسارًا من فضلك. = inʿaṭif yasāran min faḍlik.
+أريد تذكرة واحدة. = urīdu tadhkira wāḥida.
+هل هو بعيد من هنا؟ = hal huwa baʿīdun min hunā?
+أنا تائه. = anā tāʾih.
+# 6
+أم = umm | أب = ab | أخ = akh | أخت = ukht | ابن = ibn | ابنة = ibna | طفل = ṭifl | زوج = zawj | زوجة = zawja | عائلة = ʿāʾila
+هذه عائلتي. = hādhihi ʿāʾilatī.
+عندي أخت كبرى. = ʿindī ukhtun kubrā.
+أمي طبيبة. = ummī ṭabība.
+هل عندك أطفال؟ = hal ʿindaka aṭfāl?
+أين يسكنون؟ = ayna yaskunūn?
+أحب عائلتي. = uḥibbu ʿāʾilatī.
+# 7
+اليوم = al-yawm | غدًا = ghadan | أمس = ams | الآن = al-ān | صباح = ṣabāḥ | ليل = layl | أسبوع = usbūʿ | شهر = shahr | سنة = sana | ساعة = sāʿa
+كم الساعة؟ = kami s-sāʿa?
+اليوم هو الاثنين. = al-yawm huwa l-ithnayn.
+كنت في البيت أمس. = kuntu fi l-bayti ams.
+أنا متفرّغ غدًا. = anā mutafarrigh ghadan.
+أشرب القهوة كل صباح. = ashrabu l-qahwa kulla ṣabāḥ.
+متى يفتح المتجر؟ = matā yaftaḥu l-matjar?
+# 8
+أحمر = aḥmar | أزرق = azraq | أخضر = akhḍar | أبيض = abyaḍ | أسود = aswad | كبير = kabīr | صغير = ṣaghīr | جديد = jadīd | قديم = qadīm | جميل = jamīl
+أحب اللون الأزرق. = uḥibbu l-lawna l-azraq.
+هذا البيت كبير. = hādha l-baytu kabīr.
+سيارتي جديدة. = sayyāratī jadīda.
+هذا القميص صغير جدًا. = hādha l-qamīṣu ṣaghīrun jiddan.
+هذه المدينة جميلة. = hādhihi l-madīnatu jamīla.
+ما لونك المفضّل؟ = mā lawnuka l-mufaḍḍal?
+# 9
+بيت = bayt | غرفة = ghurfa | باب = bāb | نافذة = nāfidha | طاولة = ṭāwila | كرسي = kursī | سرير = sarīr | مطبخ = maṭbakh | مفتاح = miftāḥ | مصباح = miṣbāḥ
+غرفتي صغيرة. = ghurfatī ṣaghīra.
+المفتاح على الطاولة. = al-miftāḥu ʿala ṭ-ṭāwila.
+افتح الباب من فضلك. = iftaḥi l-bāb min faḍlik.
+القطة تحت الكرسي. = al-qiṭṭatu taḥta l-kursī.
+أسكن في شقة. = askunu fī shaqqa.
+أين المطبخ؟ = ayna l-maṭbakh?
+# 10
+يأكل = yaʾkul | يشرب = yashrab | يذهب = yadhhab | يأتي = yaʾtī | يرى = yarā | يسمع = yasmaʿ | يتكلّم = yatakallam | يقرأ = yaqraʾ | يكتب = yaktub | ينام = yanām
+أقرأ كل يوم. = aqraʾu kulla yawm.
+هي تستمع إلى الموسيقى. = hiya tastamiʿu ila l-mūsīqā.
+إلى أين تريد أن تذهب؟ = ilā ayna turīdu an tadhhab?
+أستيقظ في الساعة السابعة. = astayqiẓu fi s-sāʿati s-sābiʿa.
+هيا نأكل معًا. = hayyā naʾkulu maʿan.
+أنام متأخرًا. = anāmu mutaʾakhkhiran.
+# 11
+متجر = matjar | سوق = sūq | مال = māl | ملابس = malābis | حذاء = ḥidhāʾ | قميص = qamīṣ | حقيبة = ḥaqība | رخيص = rakhīṣ | غالٍ = ghālin | يشتري = yashtarī
+أريد أن أشتري حذاءً. = urīdu an ashtariya ḥidhāʾan.
+هل يمكنني الدفع بالبطاقة؟ = hal yumkinunī d-dafʿu bi-l-biṭāqa?
+هل عندك مقاس أكبر؟ = hal ʿindaka maqāsun akbar?
+أنا أنظر فقط. = anā anẓuru faqaṭ.
+هل يمكن أن يكون أرخص؟ = hal yumkinu an yakūna arkhaṣ?
+سآخذ هذا. = sa-ākhudhu hādhā.
+# 12
+شمس = shams | مطر = maṭar | ثلج = thalj | ريح = rīḥ | حار = ḥārr | بارد = bārid | ربيع = rabīʿ | صيف = ṣayf | خريف = kharīf | شتاء = shitāʾ
+كيف الطقس اليوم؟ = kayfa ṭ-ṭaqsu l-yawm?
+الجو حار اليوم. = al-jawwu ḥārrun al-yawm.
+المطر ينزل في الخارج. = al-maṭaru yanzilu fi l-khārij.
+أحب الصيف. = uḥibbu ṣ-ṣayf.
+سينزل الثلج غدًا. = sa-yanzilu th-thalju ghadan.
+خذ مظلة. = khudh miẓalla.
+# 13
+رأس = raʾs | يد = yad | قدم = qadam | عين = ʿayn | بطن = baṭn | طبيب = ṭabīb | مستشفى = mustashfā | دواء = dawāʾ | ألم = alam | مريض = marīḍ
+عندي صداع. = ʿindī ṣudāʿ.
+أحتاج إلى طبيب. = aḥtāju ilā ṭabīb.
+لا أشعر أنني بخير. = lā ashʿuru annanī bi-khayr.
+هل عندك حمّى؟ = hal ʿindaka ḥummā?
+عندي حساسية من الفول السوداني. = ʿindī ḥasāsiyya mina l-fūli s-sūdānī.
+اتصل بالإسعاف من فضلك! = ittaṣil bi-l-isʿāf min faḍlik!
+# 14
+عمل = ʿamal | مكتب = maktab | شركة = sharika | زميل = zamīl | مدير = mudīr | اجتماع = ijtimāʿ | حاسوب = ḥāsūb | هاتف = hātif | بريد إلكتروني = barīd iliktrūnī | راتب = rātib
+ماذا تعمل؟ = mādhā taʿmal?
+أعمل في بنك. = aʿmalu fī bank.
+يبدأ الاجتماع في الساعة التاسعة. = yabdaʾu l-ijtimāʿu fi s-sāʿati t-tāsiʿa.
+أنا مشغول اليوم. = anā mashghūlun al-yawm.
+أرسل لي بريدًا إلكترونيًا من فضلك. = arsil lī barīdan iliktrūniyyan min faḍlik.
+أبحث عن عمل. = abḥathu ʿan ʿamal.
+# 15
+مدرسة = madrasa | كتاب = kitāb | قلم = qalam | ورق = waraq | درس = dars | امتحان = imtiḥān | سؤال = suʾāl | جواب = jawāb | قاموس = qāmūs | يتعلّم = yataʿallam
+أتعلّم اللغة العربية. = ataʿallamu l-lughata l-ʿarabiyya.
+ما معنى هذه الكلمة؟ = mā maʿnā hādhihi l-kalima?
+كيف تقول هذا بالعربية؟ = kayfa taqūlu hādhā bi-l-ʿarabiyya?
+عندي سؤال. = ʿindī suʾāl.
+الامتحان صعب. = al-imtiḥānu ṣaʿb.
+أعد من فضلك. = aʿid min faḍlik.
+# 16
+موسيقى = mūsīqā | فيلم = fīlm | رياضة = riyāḍa | كرة القدم = kuratu l-qadam | يسبح = yasbaḥ | يرقص = yarquṣ | يغنّي = yughannī | صورة = ṣūra | لعبة = luʿba | يسافر = yusāfir
+ما هواياتك؟ = mā hiwāyātuk?
+أحب مشاهدة الأفلام. = uḥibbu mushāhadata l-aflām.
+لا أعرف السباحة. = lā aʿrifu s-sibāḥa.
+ألعب كرة القدم في نهاية الأسبوع. = alʿabu kurata l-qadam fī nihāyati l-usbūʿ.
+هل تريد أن ترقص؟ = hal turīdu an tarquṣ?
+أحب السفر كثيرًا. = uḥibbu s-safara kathīran.
+# 17
+كلب = kalb | قطة = qiṭṭa | طائر = ṭāʾir | حصان = ḥiṣān | شجرة = shajara | زهرة = zahra | جبل = jabal | بحر = baḥr | نهر = nahr | سماء = samāʾ
+عندي كلب. = ʿindī kalb.
+هناك طائر على الشجرة. = hunāka ṭāʾirun ʿala sh-shajara.
+البحر جميل. = al-baḥru jamīl.
+هذه الزهور لك. = hādhihi z-zuhūru lak.
+القطط لا تحب الماء. = al-qiṭaṭu lā tuḥibbu l-māʾ.
+هيا نذهب إلى الجبال. = hayyā nadhhabu ila l-jibāl.
+# 18
+سعيد = saʿīd | حزين = ḥazīn | متعب = mutʿab | غاضب = ghāḍib | خوف = khawf | حب = ḥubb | ابتسامة = ibtisāma | قلق = qaliq | متفاجئ = mutafājiʾ | ممل = mumill
+أنا سعيد. = anā saʿīd.
+لماذا أنت حزين؟ = limādhā anta ḥazīn?
+أنا متعب وأريد أن أنام. = anā mutʿab wa-urīdu an anām.
+لا تقلق. = lā taqlaq.
+أشتاق إليك. = ashtāqu ilayk.
+هو غاضب لأنني تأخرت. = huwa ghāḍibun li-annanī taʾakhkhart.
+# 19
+جواز سفر = jawāz safar | حقيبة سفر = ḥaqībat safar | طائرة = ṭāʾira | خريطة = kharīṭa | شاطئ = shāṭiʾ | متحف = matḥaf | حجز = ḥajz | سائح = sāʾiḥ | مغادرة = mughādara | وصول = wuṣūl
+حجزت غرفة. = ḥajaztu ghurfa.
+متى يبدأ الفطور؟ = matā yabdaʾu l-fuṭūr?
+الرحلة متأخرة. = ar-riḥlatu mutaʾakhkhira.
+ضاعت أمتعتي. = ḍāʿat amtiʿatī.
+هل يمكنك أن تصوّرني؟ = hal yumkinuka an tuṣawwiranī?
+سأبقى ثلاث ليالٍ. = sa-abqā thalātha layālin.
+# 20
+مطعم = maṭʿam | فطور = fuṭūr | غداء = ghadāʾ | عشاء = ʿashāʾ | ملح = milḥ | سكر = sukkar | حساء = ḥasāʾ | خضروات = khuḍrawāt | جبن = jubn | نبيذ = nabīdh
+أريد طاولة لشخصين. = urīdu ṭāwila li-shakhṣayn.
+بماذا تنصحني؟ = bi-mādhā tanṣaḥunī?
+الحساء مالح جدًا. = al-ḥasāʾu māliḥun jiddan.
+أنا نباتي. = anā nabātī.
+كأس بيرة أخرى من فضلك. = kaʾsu bīra ukhrā min faḍlik.
+هل يحتوي على مكسرات؟ = hal yaḥtawī ʿalā mukassarāt?
+# 21
+هاتف محمول = hātif maḥmūl | إنترنت = intarnit | كلمة السر = kalimatu s-sirr | موقع = mawqiʿ | رسالة = risāla | أخبار = akhbār | بطارية = baṭṭāriyya | شاشة = shāsha | تطبيق = taṭbīq | فيديو = fīdiyū
+ما كلمة سر الواي فاي؟ = mā kalimatu sirri l-wāy fāy?
+بطارية هاتفي فارغة. = baṭṭāriyyatu hātifī fārigha.
+سأرسل لك رسالة. = sa-ursilu laka risāla.
+هل شاهدت الأخبار؟ = hal shāhadta l-akhbār?
+هذا الموقع مفيد. = hādha l-mawqiʿu mufīd.
+الإنترنت لا يعمل. = al-intarnit lā yaʿmal.
+# 22
+يبدأ = yabdaʾ | ينهي = yunhī | يتذكّر = yatadhakkar | ينسى = yansā | يقرّر = yuqarrir | خطة = khuṭṭa | بالفعل = bi-l-fiʿl | أبدًا = abadan | دائمًا = dāʾiman | أحيانًا = aḥyānan
+ذهبت إلى اليابان في العام الماضي. = dhahabtu ila l-yābān fi l-ʿāmi l-māḍī.
+هل أكلت؟ = hal akalt?
+سأنتقل إلى بيت جديد في العام القادم. = sa-antaqilu ilā baytin jadīd fi l-ʿāmi l-qādim.
+نسيت اسمه. = nasītu smah.
+لم أذهب إلى هناك أبدًا. = lam adhhab ilā hunāka abadan.
+سنلتقي يوم السبت. = sa-naltaqī yawma s-sabt.
+# 23
+يفكّر = yufakkir | يعرف = yaʿrif | يصدّق = yuṣaddiq | مهم = muhimm | سهل = sahl | صعب = ṣaʿb | صحيح = ṣaḥīḥ | خطأ = khaṭaʾ | ممكن = mumkin | فكرة = fikra
+أظن أنك على حق. = aẓunnu annaka ʿalā ḥaqq.
+لا أوافق. = lā uwāfiq.
+هذا يعتمد على الطقس. = hādhā yaʿtamidu ʿala ṭ-ṭaqs.
+هذه فكرة جيدة. = hādhihi fikratun jayyida.
+تعلّم اللغة يحتاج إلى وقت. = taʿallumu l-lughati yaḥtāju ilā waqt.
+إنه صعب لكنه ممتع. = innahu ṣaʿbun lākinnahu mumtiʿ.
+# 24
+عالم = ʿālam | حياة = ḥayāh | مستقبل = mustaqbal | حلم = ḥulm | حرية = ḥurriyya | سلام = salām | تاريخ = tārīkh | ثقافة = thaqāfa | مجتمع = mujtamaʿ | بيئة = bīʾa
+حلمي أن أسافر حول العالم. = ḥulmī an usāfira ḥawla l-ʿālam.
+يجب أن نحمي البيئة. = yajibu an naḥmiya l-bīʾa.
+لو كان عندي وقت لتعلّمت لغات أكثر. = law kāna ʿindī waqtun la-taʿallamtu lughātin akthar.
+لكل ثقافة تاريخها الخاص. = li-kulli thaqāfatin tārīkhuha l-khāṣṣ.
+شكرًا على مساعدتك. = shukran ʿalā musāʿadatik.
+لا نتوقف عن التعلّم أبدًا. = lā natawaqqafu ʿani t-taʿallumi abadan.
+# d1
+مرحبًا! اسمي آنا. وأنت؟ = marḥaban! ismī Ānā. wa-anta?
+مرحبًا آنا. اسمي توم. = marḥaban Ānā. ismī Tūm.
+سعيدة بلقائك يا توم. من أين أنت؟ = saʿīda bi-liqāʾika yā Tūm. min ayna anta?
+أنا من كندا. هل أنت طالبة؟ = anā min Kanadā. hal anti ṭāliba?
+لا، أنا معلّمة. أنت تتكلّم جيدًا! = lā, anā muʿallima. anta tatakallamu jayyidan!
+شكرًا! أدرس كل يوم. = shukran! adrusu kulla yawm.
+# d2
+صباح الخير! ماذا تريد؟ = ṣabāḥ al-khayr! mādhā turīd?
+صباح النور. قهوة بالحليب من فضلك. = ṣabāḥ an-nūr. qahwa bi-l-ḥalīb min faḍlik.
+هل تريد شيئًا للأكل؟ = hal turīdu shayʾan li-l-akl?
+نعم، قطعة كعك. بكم؟ = naʿam, qiṭʿata kaʿk. bi-kam?
+المجموع سبعة يورو. = al-majmūʿu sabʿatu yūrū.
+تفضّل. شكرًا! = tafaḍḍal. shukran!
+# d3
+عفوًا، أين محطة القطار؟ = ʿafwan, ayna maḥaṭṭatu l-qiṭār?
+اذهب مباشرة ثم انعطف يمينًا. = idhhab mubāsharatan thumma nʿaṭif yamīnan.
+هل هي بعيدة من هنا؟ = hal hiya baʿīdatun min hunā?
+لا، عشر دقائق مشيًا. = lā, ʿashru daqāʾiqa mashyan.
+هل توجد حافلة؟ = hal tūjadu ḥāfila?
+نعم، الحافلة رقم خمسة. الموقف هناك. = naʿam, al-ḥāfilatu raqm khamsa. al-mawqifu hunāk.
+# d4
+مرحبًا، هل يمكنني مساعدتك؟ = marḥaban, hal yumkinunī musāʿadatuk?
+أبحث عن قميص أبيض. = abḥathu ʿan qamīṣin abyaḍ.
+ما رأيك في هذا؟ = mā raʾyuka fī hādhā?
+إنه جميل. هل يمكنني أن أجرّبه؟ = innahu jamīl. hal yumkinunī an ujarribah?
+طبعًا. غرفة القياس على اليسار. = ṭabʿan. ghurfatu l-qiyās ʿala l-yasār.
+يناسبني. سآخذه. = yunāsibunī. sa-ākhudhuh.
+# d5
+مم تشكو؟ = mimma tashkū?
+عندي صداع وحمّى. = ʿindī ṣudāʿun wa-ḥummā.
+منذ متى؟ = mundhu matā?
+منذ أمس. = mundhu ams.
+خذ هذا الدواء مرتين في اليوم واشرب الكثير من الماء. = khudh hādha d-dawāʾa marratayni fi l-yawm wa-shrabi l-kathīra mina l-māʾ.
+شكرًا يا دكتور. = shukran yā duktūr.
+# d6
+هل أنت متفرّغ يوم السبت؟ = hal anta mutafarrighun yawma s-sabt?
+نعم، لماذا؟ = naʿam, limādhā?
+هيا نذهب إلى السينما! = hayyā nadhhabu ila s-sīnamā!
+فكرة جيدة! في أي ساعة؟ = fikra jayyida! fī ayyi sāʿa?
+في السابعة مساءً، أمام السينما. = fi s-sābiʿati masāʾan, amāma s-sīnamā.
+حسنًا، إلى اللقاء! = ḥasanan, ila l-liqāʾ!
+# d7
+مساء الخير. هل عندك حجز؟ = masāʾ al-khayr. hal ʿindaka ḥajz?
+نعم، غرفة لشخص واحد لليلتين. = naʿam, ghurfa li-shakhṣin wāḥid li-laylatayn.
+جواز سفرك من فضلك. = jawāzu safarika min faḍlik.
+تفضّل. هل الفطور مشمول؟ = tafaḍḍal. hali l-fuṭūru mashmūl?
+نعم، من السابعة إلى العاشرة صباحًا. = naʿam, mina s-sābiʿati ila l-ʿāshirati ṣabāḥan.
+ممتاز. ما كلمة سر الواي فاي؟ = mumtāz. mā kalimatu sirri l-wāy fāy?
+# d8
+لماذا تتعلّم العربية؟ = limādhā tataʿallamu l-ʿarabiyya?
+لأنني أريد أن أعمل في الخارج. = li-annanī urīdu an aʿmala fi l-khārij.
+هل هي صعبة؟ = hal hiya ṣaʿba?
+أحيانًا، لكنني أحبها كثيرًا. = aḥyānan, lākinnanī uḥibbuhā kathīran.
+ماذا تريد أن تفعل في المستقبل؟ = mādhā turīdu an tafʿala fi l-mustaqbal?
+أريد أن أسافر حول العالم وأتعرّف على أصدقاء جدد. = urīdu an usāfira ḥawla l-ʿālam wa-ataʿarrafa ʿalā aṣdiqāʾa judud.
+@@sounds
+[同一底形，靠点区分 | One shape, different dots | 先记底形，再记点的位置和数量。字母在词首、词中、词尾会变形。 | Learn the base shape first, then the dots. Letters change shape at the start, middle and end of a word.]
+ا | ā | باب | 门 | door
+ب | b | بيت | 房子 | house
+ت | t | تذكرة | 票 | ticket
+ث | th (think) | ثلج | 雪 | snow
+ن | n | نهر | 河 | river
+ي | y / ī | يد | 手 | hand
+ج | j | جبل | 山 | mountain
+ح | ḥ | حب | 爱 | love
+خ | kh | خبز | 面包 | bread
+[不与后面字母相连 | Letters that do not join the next one | 这几个字母后面会断开。 | These leave a gap after them.]
+د | d | درس | 课 | lesson
+ذ | dh (this) | هذا | 这 | this
+ر | r | رأس | 头 | head
+ز | z | زهرة | 花 | flower
+و | w / ū | ورق | 纸 | paper
+[其他字母 | The rest of the basic letters | 发音与英语接近。 | Close to their English sounds.]
+س | s | سمك | 鱼 | fish
+ش | sh | شمس | 太阳 | sun
+ف | f | فكرة | 主意 | idea
+ك | k | كتاب | 书 | book
+ل | l | ليل | 夜晚 | night
+م | m | ماء | 水 | water
+ه | h | هاتف | 电话 | telephone
+[喉音与强势音 | Throat sounds and heavy sounds | ع 收紧喉咙；ح 是用力哈气；ص ض ط ظ 舌根压低，后面的元音变暗。 | ع tightens the throat, ح is a strong breath. For ص ض ط ظ lower the back of the tongue: the vowel after them darkens.]
+ع | ʿ | عين | 眼睛 | eye
+غ | gh | غرفة | 房间 | room
+ق | q | قلم | 笔 | pen
+ص | ṣ | صديق | 朋友 | friend
+ض | ḍ | أبيض | 白色 | white
+ط | ṭ | طالب | 学生 | student
+ظ | ẓ | مظلة | 雨伞 | umbrella
+ء | ʾ | سؤال | 问题 | question
+ة | -a | مدرسة | 学校 | school
+@@grammar
+## 2 | 现在时没有“是” | No "to be" in the present
+主语和表语直接相连：أنا طالب。女性名词和形容词多加 *ة*：طالبة。
+Subject and description simply stand side by side: أنا طالب. Feminine words usually add *ة*: طالبة.
+- أنا طبيبة. = anā ṭabība. | 我是医生（女）。 | I am a doctor. (female)
+## 4 | 冠词 ال 与太阳字母 | The article ال and sun letters
+*ال* 相当于 the，和名词连写。后面是 ت ث د ذ ر ز س ش ص ض ط ظ ل ن 时，l 不读，后面的辅音读双倍：الشمس 读 ash-shams。
+*ال* is "the", written joined on. Before ت ث د ذ ر ز س ش ص ض ط ظ ل ن the l is not spoken and the next sound doubles: الشمس is ash-shams.
+- الشمس والقمر = ash-shams wa-l-qamar | 太阳和月亮 | the sun and the moon
+## 6 | “我的、你的”接在词尾 | Possession on the end of the word
+*ـي* 我的，*ـك* 你的，*ـه* 他的，*ـها* 她的，*ـنا* 我们的。
+*ـي* my, *ـك* your, *ـه* his, *ـها* her, *ـنا* our.
+- كتابي وكتابك = kitābī wa-kitābuk | 我的书和你的书 | my book and your book
+## 3 | عندي：我有 | Saying "I have"
+字面是“在我这里”。*عندي، عندك، عنده، عندها، عندنا*。否定用 ليس عندي。
+Literally "at me": *عندي، عندك، عنده، عندها، عندنا*. The negative is ليس عندي.
+- ليس عندي وقت. = laysa ʿindī waqt. | 我没有时间。 | I don't have time.
+## 8 | 形容词跟在后面并保持一致 | Adjectives follow and agree
+性、数、有无冠词都要一致：البيت الكبير “那座大房子”。如果只有名词带 ال，就成了句子：البيت كبير “房子很大”。
+They match in gender, number and "the": البيت الكبير is "the big house". If only the noun has ال you get a sentence: البيت كبير, "the house is big".
+- السيارة الجديدة = as-sayyāratu l-jadīda | 新车 | the new car
+## 10 | 现在时的前缀 | Present tense prefixes
+*أ* 我，*تـ* 你或她，*يـ* 他，*نـ* 我们。词典里的动词通常以“他”的形式出现，本课程用现在时。
+*أ* I, *تـ* you or she, *يـ* he, *نـ* we. This course lists verbs in the present "he" form.
+- أكتب، تكتب، يكتب = aktub, taktub, yaktub | 我写，你写，他写 | I write, you write, he writes
+## 7 | هل 引导是非问句 | Yes/no questions with هل
+在陈述句前加 *هل*，语序不变。
+Put *هل* in front of a statement. Nothing else changes.
+- هل تتكلّم الإنجليزية؟ = hal tatakallamu l-injlīziyya? | 你说英语吗？ | Do you speak English?
+## 12 | سـ：将来 | The future with سـ
+现在时前加 *سـ*（或 سوف）表示将来。
+Add *سـ* (or سوف) before the present tense.
+- سأتصل بك غدًا. = sa-attaṣilu bika ghadan. | 我明天给你打电话。 | I'll call you tomorrow.
+## 16 | أريد أن + 动词 | Wanting to do something
+*أن* 连接两个动词，后面的动词也要按人称变化。
+*أن* links the two verbs, and the second one is conjugated too.
+- أريد أن أنام. = urīdu an anām. | 我想睡觉。 | I want to sleep.
+## 22 | 过去时的后缀 | Past tense suffixes
+“他”的形式是词根本身：كتب。我、你加 *ـت*，她加 *ـت*，我们加 *ـنا*，他们加 *ـوا*。否定用 *لم* + 现在时或 ما + 过去时。
+The "he" form is the bare root: كتب. Add *ـت* for I, you and she (the vowels differ), *ـنا* for we, *ـوا* for they. Negate with *لم* + present or ما + past.
+- كتبت رسالة. = katabtu risāla. | 我写了一封信。 | I wrote a letter.
+- لم أكتب شيئًا. = lam aktub shayʾan. | 我什么也没写。 | I didn't write anything.
+## 15 | 三个辅音的词根 | Three-letter roots
+ك-ت-ب 和“写”有关：*كتب* 写，*كتاب* 书，*مكتب* 办公室，*مكتبة* 图书馆。认出词根就能猜词义。
+ك-ت-ب is about writing: *كتب* he wrote, *كتاب* book, *مكتب* office, *مكتبة* library. Spot the root and you can guess the meaning.
+- المكتبة قريبة. = al-maktaba qarība. | 图书馆很近。 | The library is near.
+## 20 | 比较级 أفعل | Comparing with the أفعل pattern
+把词根套进 *أَفْعَل*：كبير → أكبر，صغير → أصغر，后接 *من*。
+Pour the root into *أفعل*: كبير becomes أكبر, صغير becomes أصغر, followed by *من*.
+- القطار أسرع من الحافلة. = al-qiṭāru asraʿu mina l-ḥāfila. | 火车比公交车快。 | The train is faster than the bus.

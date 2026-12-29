@@ -1,0 +1,64 @@
+@@units
+# 1
+hei | god morgen | god kveld | ha det | takk | bare hyggelig | vær så snill | unnskyld | ja | nei
+Hvordan har du det?
+Jeg har det bra, takk.
+Hva heter du?
+Jeg heter Anna.
+Hyggelig å møte deg.
+Vi ses i morgen!
+# 2
+jeg | du | han | hun | vennen | studenten | læreren | navnet | landet | språket
+Jeg er student.
+Han er vennen min.
+Hvor kommer du fra?
+Jeg kommer fra Kina.
+Jeg snakker litt norsk.
+Jeg forstår ikke.
+# 3
+en | to | tre | fire | fem | seks | sju | åtte | ni | ti
+Hvor mye koster dette?
+Det er for dyrt.
+Jeg vil gjerne ha to.
+Jeg har tre venner.
+Jeg er tjue år gammel.
+Klokka er fem.
+# 4
+vann | kaffe | te | brød | ris | kjøtt | fisk | frukt | egg | melk
+Jeg vil drikke vann.
+En kaffe, takk.
+Jeg spiser ikke kjøtt.
+Dette er godt.
+Menyen, takk.
+Regningen, takk.
+# 5
+stasjonen | flyplassen | hotellet | toalettet | gata | venstre | høyre | toget | bussen | billetten
+Hvor er toalettet?
+Hvor er stasjonen?
+Ta til venstre, takk.
+Jeg vil gjerne ha en billett.
+Er det langt herfra?
+Jeg har gått meg vill.
+@@sounds
+[要点 | Key sounds | 重音音节有两种音调，听起来像在唱歌。 | Stressed syllables carry one of two pitch patterns, which gives the sing-song effect.]
+æ | æː | lære | 学习 | to learn
+ø | øː | øl | 啤酒 | beer
+å | oː | år | 年 | year
+kj | ç | kjøtt | 肉 | meat
+skj, sj | ʃ | sju | 七 | seven
+u | ʉː | hus | 房子 | house
+hv- | v | hva | 什么 | what
+-d | – | god | 好 | good
+@@grammar
+## 2 | “the”接在名词后 | "The" goes on the end
+*en* bil → bil*en*，*ei* jente → jent*a*，*et* hus → hus*et*。
+*en* bil, bil*en*; *ei* jente, jent*a*; *et* hus, hus*et*.
+- et hus, huset | 一座房子，那座房子 | a house, the house
+## 3 | 动词不随人称变 | One verb form for everyone
+现在时加 *-r*：jeg bor，vi bor。
+Add *-r* for the present: jeg bor, vi bor.
+- Vi bor i Oslo. | 我们住在奥斯陆。 | We live in Oslo.
+## 5 | 动词第二位 | The verb comes second
+时间放句首时主谓倒装；否定 *ikke* 在动词后。
+After an opening time word the subject follows the verb; *ikke* comes after the verb.
+- I dag jobber jeg ikke. | 今天我不工作。 | I'm not working today.

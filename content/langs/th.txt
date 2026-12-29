@@ -1,0 +1,344 @@
+@@units
+# 1
+สวัสดี = sà-wàt-dii | สวัสดี ตอนเช้า = sà-wàt-dii dtɔɔn-cháo | สวัสดี ตอนเย็น = sà-wàt-dii dtɔɔn-yen | ลาก่อน = laa-gɔ̀ɔn | ขอบคุณ = kɔ̀ɔp-kun | ไม่เป็นไร = mâi-bpen-rai | กรุณา = gà-rú-naa | ขอโทษ = kɔ̌ɔ-tôot | ใช่ = châi | ไม่ = mâi
+คุณ สบายดี ไหม = kun sà-baai-dii mǎi
+ผม สบายดี ขอบคุณ = pǒm sà-baai-dii kɔ̀ɔp-kun
+คุณ ชื่อ อะไร = kun chʉ̂ʉ à-rai
+ฉัน ชื่อ แอนนา = chǎn chʉ̂ʉ ɛɛn-nâa
+ยินดี ที่ ได้ รู้จัก = yin-dii tîi dâai rúu-jàk
+เจอกัน พรุ่งนี้ = jəə-gan prûng-níi
+# 2
+ฉัน = chǎn | คุณ = kun | เขา = káo | เธอ = təə | เพื่อน = pʉ̂an | นักเรียน = nák-rian | ครู = kruu | ชื่อ = chʉ̂ʉ | ประเทศ = bprà-têet | ภาษา = paa-sǎa
+ผม เป็น นักเรียน = pǒm bpen nák-rian
+เขา เป็น เพื่อน ของ ฉัน = káo bpen pʉ̂an kɔ̌ɔng chǎn
+คุณ มา จาก ที่ไหน = kun maa jàak tîi-nǎi
+ผม มา จาก ประเทศจีน = pǒm maa jàak bprà-têet-jiin
+ฉัน พูด ภาษาไทย ได้ นิดหน่อย = chǎn pûut paa-sǎa-tai dâai nít-nɔ̀i
+ผม ไม่ เข้าใจ = pǒm mâi kâo-jai
+# 3
+หนึ่ง = nʉ̀ng | สอง = sɔ̌ɔng | สาม = sǎam | สี่ = sìi | ห้า = hâa | หก = hòk | เจ็ด = jèt | แปด = bpɛ̀ɛt | เก้า = gâao | สิบ = sìp
+อันนี้ ราคา เท่าไหร่ = an-níi raa-kaa tâo-rài
+แพง เกินไป = pɛɛng gəən-bpai
+เอา สอง อัน = ao sɔ̌ɔng an
+ฉัน มี เพื่อน สาม คน = chǎn mii pʉ̂an sǎam kon
+ผม อายุ ยี่สิบ ปี = pǒm aa-yú yîi-sìp bpii
+ตอนนี้ ห้า โมง เย็น = dtɔɔn-níi hâa moong yen
+# 4
+น้ำ = náam | กาแฟ = gaa-fɛɛ | ชา = chaa | ขนมปัง = kà-nǒm-bpang | ข้าว = kâao | เนื้อ = nʉ́a | ปลา = bplaa | ผลไม้ = pǒn-lá-máai | ไข่ = kài | นม = nom
+ฉัน อยาก ดื่ม น้ำ = chǎn yàak dʉ̀ʉm náam
+ขอ กาแฟ หนึ่ง แก้ว = kɔ̌ɔ gaa-fɛɛ nʉ̀ng gɛ̂ɛo
+ฉัน ไม่ กิน เนื้อ = chǎn mâi gin nʉ́a
+อันนี้ อร่อย มาก = an-níi à-rɔ̀i mâak
+ขอ เมนู หน่อย = kɔ̌ɔ mee-nuu nɔ̀i
+คิดเงิน ด้วย = kít-ngən dûai
+# 5
+สถานี = sà-tǎa-nii | สนามบิน = sà-nǎam-bin | โรงแรม = roong-rɛɛm | ห้องน้ำ = hɔ̂ng-náam | ถนน = tà-nǒn | ซ้าย = sáai | ขวา = kwǎa | รถไฟ = rót-fai | รถเมล์ = rót-mee | ตั๋ว = dtǔa
+ห้องน้ำ อยู่ ที่ไหน = hɔ̂ng-náam yùu tîi-nǎi
+สถานี อยู่ ที่ไหน = sà-tǎa-nii yùu tîi-nǎi
+กรุณา เลี้ยว ซ้าย = gà-rú-naa líao sáai
+ขอ ตั๋ว หนึ่ง ใบ = kɔ̌ɔ dtǔa nʉ̀ng bai
+ไกล จาก ที่นี่ ไหม = glai jàak tîi-nîi mǎi
+ฉัน หลงทาง = chǎn lǒng-taang
+# 6
+แม่ = mɛ̂ɛ | พ่อ = pɔ̂ɔ | พี่ชาย = pîi-chaai | พี่สาว = pîi-sǎao | ลูกชาย = lûuk-chaai | ลูกสาว = lûuk-sǎao | เด็ก = dèk | สามี = sǎa-mii | ภรรยา = pan-rá-yaa | ครอบครัว = krɔ̂ɔp-krua
+นี่ คือ ครอบครัว ของ ฉัน = nîi kʉʉ krɔ̂ɔp-krua kɔ̌ɔng chǎn
+ฉัน มี พี่สาว หนึ่ง คน = chǎn mii pîi-sǎao nʉ̀ng kon
+แม่ ของ ฉัน เป็น หมอ = mɛ̂ɛ kɔ̌ɔng chǎn bpen mɔ̌ɔ
+คุณ มี ลูก ไหม = kun mii lûuk mǎi
+พวกเขา อยู่ ที่ไหน = pûak-káo yùu tîi-nǎi
+ฉัน รัก ครอบครัว ของ ฉัน = chǎn rák krɔ̂ɔp-krua kɔ̌ɔng chǎn
+# 7
+วันนี้ = wan-níi | พรุ่งนี้ = prûng-níi | เมื่อวาน = mʉ̂a-waan | ตอนนี้ = dtɔɔn-níi | ตอนเช้า = dtɔɔn-cháo | กลางคืน = glaang-kʉʉn | สัปดาห์ = sàp-daa | เดือน = dʉan | ปี = bpii | ชั่วโมง = chûa-moong
+ตอนนี้ กี่ โมง = dtɔɔn-níi gìi moong
+วันนี้ วันจันทร์ = wan-níi wan-jan
+เมื่อวาน ฉัน อยู่ บ้าน = mʉ̂a-waan chǎn yùu bâan
+พรุ่งนี้ ฉัน ว่าง = prûng-níi chǎn wâang
+ฉัน ดื่ม กาแฟ ทุก เช้า = chǎn dʉ̀ʉm gaa-fɛɛ túk cháo
+ร้าน เปิด กี่ โมง = ráan bpə̀ət gìi moong
+# 8
+สีแดง = sǐi-dɛɛng | สีน้ำเงิน = sǐi-nám-ngən | สีเขียว = sǐi-kǐao | สีขาว = sǐi-kǎao | สีดำ = sǐi-dam | ใหญ่ = yài | เล็ก = lék | ใหม่ = mài | เก่า = gào | สวย = sǔai
+ฉัน ชอบ สีน้ำเงิน = chǎn chɔ̂ɔp sǐi-nám-ngən
+บ้าน หลัง นี้ ใหญ่ = bâan lǎng níi yài
+รถ ของ ฉัน ใหม่ = rót kɔ̌ɔng chǎn mài
+เสื้อ ตัว นี้ เล็ก เกินไป = sʉ̂a dtua níi lék gəən-bpai
+เมือง นี้ สวย = mʉang níi sǔai
+คุณ ชอบ สี อะไร ที่สุด = kun chɔ̂ɔp sǐi à-rai tîi-sùt
+# 9
+บ้าน = bâan | ห้อง = hɔ̂ng | ประตู = bprà-dtuu | หน้าต่าง = nâa-dtàang | โต๊ะ = dtó | เก้าอี้ = gâo-îi | เตียง = dtiang | ห้องครัว = hɔ̂ng-krua | กุญแจ = gun-jɛɛ | โคมไฟ = koom-fai
+ห้อง ของ ฉัน เล็ก = hɔ̂ng kɔ̌ɔng chǎn lék
+กุญแจ อยู่ บน โต๊ะ = gun-jɛɛ yùu bon dtó
+กรุณา เปิด ประตู = gà-rú-naa bpə̀ət bprà-dtuu
+แมว อยู่ ใต้ เก้าอี้ = mɛɛo yùu dtâi gâo-îi
+ฉัน อยู่ ใน อพาร์ตเมนต์ = chǎn yùu nai à-páat-mén
+ห้องครัว อยู่ ที่ไหน = hɔ̂ng-krua yùu tîi-nǎi
+# 10
+กิน = gin | ดื่ม = dʉ̀ʉm | ไป = bpai | มา = maa | เห็น = hěn | ฟัง = fang | พูด = pûut | อ่าน = àan | เขียน = kǐan | นอน = nɔɔn
+ฉัน อ่าน หนังสือ ทุก วัน = chǎn àan nǎng-sʉ̌ʉ túk wan
+เธอ กำลัง ฟัง เพลง = təə gam-lang fang pleeng
+คุณ อยาก ไป ที่ไหน = kun yàak bpai tîi-nǎi
+ฉัน ตื่น เจ็ด โมง = chǎn dtʉ̀ʉn jèt moong
+กิน ข้าว ด้วยกัน เถอะ = gin kâao dûai-gan tə̀
+ฉัน นอน ดึก = chǎn nɔɔn dʉ̀k
+# 11
+ร้าน = ráan | ตลาด = dtà-làat | เงิน = ngən | เสื้อผ้า = sʉ̂a-pâa | รองเท้า = rɔɔng-táao | เสื้อเชิ้ต = sʉ̂a-chə́ət | กระเป๋า = grà-bpǎo | ถูก = tùuk | แพง = pɛɛng | ซื้อ = sʉ́ʉ
+ฉัน อยาก ซื้อ รองเท้า = chǎn yàak sʉ́ʉ rɔɔng-táao
+จ่าย ด้วย บัตร ได้ ไหม = jàai dûai bàt dâai mǎi
+มี ใหญ่ กว่า นี้ ไหม = mii yài gwàa níi mǎi
+ฉัน แค่ ดู เฉยๆ = chǎn kɛ̂ɛ duu chə̌əi-chə̌əi
+ลด ได้ ไหม = lót dâai mǎi
+เอา อันนี้ = ao an-níi
+# 12
+พระอาทิตย์ = prá-aa-tít | ฝน = fǒn | หิมะ = hì-má | ลม = lom | ร้อน = rɔ́ɔn | หนาว = nǎao | ฤดูใบไม้ผลิ = rʉ́-duu-bai-máai-plì | ฤดูร้อน = rʉ́-duu-rɔ́ɔn | ฤดูใบไม้ร่วง = rʉ́-duu-bai-máai-rûang | ฤดูหนาว = rʉ́-duu-nǎao
+วันนี้ อากาศ เป็น อย่างไร = wan-níi aa-gàat bpen yàang-rai
+วันนี้ ร้อน = wan-níi rɔ́ɔn
+ข้างนอก ฝน กำลัง ตก = kâang-nɔ̂ɔk fǒn gam-lang dtòk
+ฉัน ชอบ ฤดูร้อน = chǎn chɔ̂ɔp rʉ́-duu-rɔ́ɔn
+พรุ่งนี้ หิมะ จะ ตก = prûng-níi hì-má jà dtòk
+เอา ร่ม ไป ด้วย = ao rôm bpai dûai
+# 13
+หัว = hǔa | มือ = mʉʉ | เท้า = táao | ตา = dtaa | ท้อง = tɔ́ɔng | หมอ = mɔ̌ɔ | โรงพยาบาล = roong-pá-yaa-baan | ยา = yaa | ความเจ็บปวด = kwaam-jèp-bpùat | ป่วย = bpùai
+ฉัน ปวด หัว = chǎn bpùat hǔa
+ฉัน ต้องการ หมอ = chǎn dtɔ̂ng-gaan mɔ̌ɔ
+ฉัน รู้สึก ไม่ สบาย = chǎn rúu-sʉ̀k mâi sà-baai
+คุณ มี ไข้ ไหม = kun mii kâi mǎi
+ฉัน แพ้ ถั่วลิสง = chǎn pɛ́ɛ tùa-lí-sǒng
+ช่วย เรียก รถพยาบาล ด้วย = chûai rîak rót-pá-yaa-baan dûai
+# 14
+งาน = ngaan | สำนักงาน = sǎm-nák-ngaan | บริษัท = bɔɔ-rí-sàt | เพื่อนร่วมงาน = pʉ̂an-rûam-ngaan | หัวหน้า = hǔa-nâa | การประชุม = gaan-bprà-chum | คอมพิวเตอร์ = kɔm-píu-dtə̂ə | โทรศัพท์ = too-rá-sàp | อีเมล = ii-meo | เงินเดือน = ngən-dʉan
+คุณ ทำงาน อะไร = kun tam-ngaan à-rai
+ฉัน ทำงาน ที่ ธนาคาร = chǎn tam-ngaan tîi tá-naa-kaan
+การประชุม เริ่ม เก้า โมง = gaan-bprà-chum rə̂əm gâao moong
+วันนี้ ฉัน ยุ่ง = wan-níi chǎn yûng
+กรุณา ส่ง อีเมล ให้ ฉัน = gà-rú-naa sòng ii-meo hâi chǎn
+ฉัน กำลัง หา งาน = chǎn gam-lang hǎa ngaan
+# 15
+โรงเรียน = roong-rian | หนังสือ = nǎng-sʉ̌ʉ | ปากกา = bpàak-gaa | กระดาษ = grà-dàat | บทเรียน = bòt-rian | การสอบ = gaan-sɔ̀ɔp | คำถาม = kam-tǎam | คำตอบ = kam-dtɔ̀ɔp | พจนานุกรม = pót-jà-naa-nú-grom | เรียน = rian
+ฉัน กำลัง เรียน ภาษาไทย = chǎn gam-lang rian paa-sǎa-tai
+คำ นี้ แปล ว่า อะไร = kam níi bplɛɛ wâa à-rai
+อันนี้ ภาษาไทย พูด ว่า อะไร = an-níi paa-sǎa-tai pûut wâa à-rai
+ฉัน มี คำถาม = chǎn mii kam-tǎam
+ข้อสอบ ยาก = kɔ̂ɔ-sɔ̀ɔp yâak
+กรุณา พูด อีก ครั้ง = gà-rú-naa pûut ìik kráng
+# 16
+ดนตรี = don-dtrii | หนัง = nǎng | กีฬา = gii-laa | ฟุตบอล = fút-bɔn | ว่ายน้ำ = wâai-náam | เต้นรำ = dtên-ram | ร้องเพลง = rɔ́ɔng-pleeng | รูปถ่าย = rûup-tàai | เกม = geem | ท่องเที่ยว = tɔ̂ng-tîao
+งานอดิเรก ของ คุณ คือ อะไร = ngaan-à-dì-rèek kɔ̌ɔng kun kʉʉ à-rai
+ฉัน ชอบ ดู หนัง = chǎn chɔ̂ɔp duu nǎng
+ฉัน ว่ายน้ำ ไม่ เป็น = chǎn wâai-náam mâi bpen
+ฉัน เล่น ฟุตบอล วันเสาร์อาทิตย์ = chǎn lên fút-bɔn wan-sǎo-aa-tít
+คุณ อยาก เต้นรำ ไหม = kun yàak dtên-ram mǎi
+ฉัน ชอบ ท่องเที่ยว มาก = chǎn chɔ̂ɔp tɔ̂ng-tîao mâak
+# 17
+หมา = mǎa | แมว = mɛɛo | นก = nók | ม้า = máa | ต้นไม้ = dtôn-máai | ดอกไม้ = dɔ̀ɔk-máai | ภูเขา = puu-kǎo | ทะเล = tá-lee | แม่น้ำ = mɛ̂ɛ-náam | ท้องฟ้า = tɔ́ɔng-fáa
+ฉัน มี หมา หนึ่ง ตัว = chǎn mii mǎa nʉ̀ng dtua
+มี นก อยู่ บน ต้นไม้ = mii nók yùu bon dtôn-máai
+ทะเล สวย มาก = tá-lee sǔai mâak
+ดอกไม้ นี้ สำหรับ คุณ = dɔ̀ɔk-máai níi sǎm-ràp kun
+แมว ไม่ ชอบ น้ำ = mɛɛo mâi chɔ̂ɔp náam
+ไป ภูเขา กัน เถอะ = bpai puu-kǎo gan tə̀
+# 18
+มีความสุข = mii-kwaam-sùk | เศร้า = sâo | เหนื่อย = nʉ̀ai | โกรธ = gròot | ความกลัว = kwaam-glua | ความรัก = kwaam-rák | รอยยิ้ม = rɔɔi-yím | กังวล = gang-won | ประหลาดใจ = bprà-làat-jai | น่าเบื่อ = nâa-bʉ̀a
+ฉัน มีความสุข = chǎn mii-kwaam-sùk
+ทำไม คุณ เศร้า = tam-mai kun sâo
+ฉัน เหนื่อย และ อยาก นอน = chǎn nʉ̀ai lɛ́ yàak nɔɔn
+ไม่ ต้อง กังวล = mâi dtɔ̂ng gang-won
+ฉัน คิดถึง คุณ = chǎn kít-tʉ̌ng kun
+เขา โกรธ เพราะ ฉัน มา สาย = káo gròot prɔ́ chǎn maa sǎai
+# 19
+หนังสือเดินทาง = nǎng-sʉ̌ʉ-dəən-taang | กระเป๋าเดินทาง = grà-bpǎo-dəən-taang | เครื่องบิน = krʉ̂ang-bin | แผนที่ = pɛ̌ɛn-tîi | ชายหาด = chaai-hàat | พิพิธภัณฑ์ = pí-pít-tá-pan | การจอง = gaan-jɔɔng | นักท่องเที่ยว = nák-tɔ̂ng-tîao | ขาออก = kǎa-ɔ̀ɔk | ขาเข้า = kǎa-kâo
+ฉัน จอง ห้อง ไว้ แล้ว = chǎn jɔɔng hɔ̂ng wái lɛ́ɛo
+อาหารเช้า กี่ โมง = aa-hǎan-cháo gìi moong
+เที่ยวบิน ล่าช้า = tîao-bin lâa-cháa
+กระเป๋า ของ ฉัน หาย = grà-bpǎo kɔ̌ɔng chǎn hǎai
+ช่วย ถ่าย รูป ให้ ฉัน ได้ ไหม = chûai tàai rûup hâi chǎn dâai mǎi
+ฉัน จะ พัก สาม คืน = chǎn jà pák sǎam kʉʉn
+# 20
+ร้านอาหาร = ráan-aa-hǎan | อาหารเช้า = aa-hǎan-cháo | อาหารกลางวัน = aa-hǎan-glaang-wan | อาหารเย็น = aa-hǎan-yen | เกลือ = glʉa | น้ำตาล = nám-dtaan | ซุป = súp | ผัก = pàk | ชีส = chíit | ไวน์ = waai
+ขอ โต๊ะ สำหรับ สอง คน = kɔ̌ɔ dtó sǎm-ràp sɔ̌ɔng kon
+คุณ แนะนำ อะไร = kun nɛ́-nam à-rai
+ซุป เค็ม เกินไป = súp kem gəən-bpai
+ฉัน กิน มังสวิรัติ = chǎn gin mang-sà-wí-rát
+ขอ เบียร์ อีก แก้ว = kɔ̌ɔ bia ìik gɛ̂ɛo
+มี ถั่ว ไหม = mii tùa mǎi
+# 21
+มือถือ = mʉʉ-tʉ̌ʉ | อินเทอร์เน็ต = in-təə-nèt | รหัสผ่าน = rá-hàt-pàan | เว็บไซต์ = wép-sái | ข้อความ = kɔ̂ɔ-kwaam | ข่าว = kàao | แบตเตอรี่ = bɛ̀t-dtəə-rîi | หน้าจอ = nâa-jɔɔ | แอป = ɛ́p | วิดีโอ = wí-dii-oo
+รหัส ไวไฟ คือ อะไร = rá-hàt waai-faai kʉʉ à-rai
+มือถือ ของ ฉัน แบต หมด = mʉʉ-tʉ̌ʉ kɔ̌ɔng chǎn bɛ̀t mòt
+ฉัน จะ ส่ง ข้อความ ให้ คุณ = chǎn jà sòng kɔ̂ɔ-kwaam hâi kun
+คุณ ดู ข่าว หรือยัง = kun duu kàao rʉ̌ʉ-yang
+เว็บไซต์ นี้ มี ประโยชน์ = wép-sái níi mii bprà-yòot
+อินเทอร์เน็ต ใช้ ไม่ ได้ = in-təə-nèt chái mâi dâai
+# 22
+เริ่ม = rə̂əm | จบ = jòp | จำได้ = jam-dâai | ลืม = lʉʉm | ตัดสินใจ = dtàt-sǐn-jai | แผน = pɛ̌ɛn | แล้ว = lɛ́ɛo | ไม่เคย = mâi-kəəi | เสมอ = sà-mə̌ə | บางครั้ง = baang-kráng
+ปีที่แล้ว ฉัน ไป ญี่ปุ่น = bpii-tîi-lɛ́ɛo chǎn bpai yîi-bpùn
+คุณ กิน ข้าว หรือยัง = kun gin kâao rʉ̌ʉ-yang
+ปีหน้า ฉัน จะ ย้าย บ้าน = bpii-nâa chǎn jà yáai bâan
+ฉัน ลืม ชื่อ เขา = chǎn lʉʉm chʉ̂ʉ káo
+ฉัน ไม่ เคย ไป ที่นั่น = chǎn mâi kəəi bpai tîi-nân
+เรา จะ เจอกัน วันเสาร์ = rao jà jəə-gan wan-sǎo
+# 23
+คิด = kít | รู้ = rúu | เชื่อ = chʉ̂a | สำคัญ = sǎm-kan | ง่าย = ngâai | ยาก = yâak | ถูกต้อง = tùuk-dtɔ̂ng | ผิด = pìt | เป็นไปได้ = bpen-bpai-dâai | ความคิด = kwaam-kít
+ฉัน คิด ว่า คุณ พูด ถูก = chǎn kít wâa kun pûut tùuk
+ฉัน ไม่ เห็นด้วย = chǎn mâi hěn-dûai
+ขึ้นอยู่ กับ อากาศ = kʉ̂n-yùu gàp aa-gàat
+เป็น ความคิด ที่ ดี = bpen kwaam-kít tîi dii
+การเรียน ภาษา ต้อง ใช้ เวลา = gaan-rian paa-sǎa dtɔ̂ng chái wee-laa
+ยาก แต่ น่าสนใจ = yâak dtɛ̀ɛ nâa-sǒn-jai
+# 24
+โลก = lôok | ชีวิต = chii-wít | อนาคต = à-naa-kót | ความฝัน = kwaam-fǎn | อิสรภาพ = ìt-sà-rà-pâap | สันติภาพ = sǎn-dtì-pâap | ประวัติศาสตร์ = bprà-wàt-dtì-sàat | วัฒนธรรม = wát-tá-ná-tam | สังคม = sǎng-kom | สิ่งแวดล้อม = sìng-wɛ̂ɛt-lɔ́ɔm
+ความฝัน ของ ฉัน คือ เที่ยว รอบ โลก = kwaam-fǎn kɔ̌ɔng chǎn kʉʉ tîao rɔ̂ɔp lôok
+เรา ต้อง ปกป้อง สิ่งแวดล้อม = rao dtɔ̂ng bpòk-bpɔ̂ng sìng-wɛ̂ɛt-lɔ́ɔm
+ถ้า ฉัน มี เวลา ฉัน จะ เรียน ภาษา มาก ขึ้น = tâa chǎn mii wee-laa chǎn jà rian paa-sǎa mâak kʉ̂n
+ทุก วัฒนธรรม มี ประวัติศาสตร์ ของ ตัวเอง = túk wát-tá-ná-tam mii bprà-wàt-dtì-sàat kɔ̌ɔng dtua-eeng
+ขอบคุณ ที่ ช่วย = kɔ̀ɔp-kun tîi chûai
+เรา ไม่ เคย หยุด เรียนรู้ = rao mâi kəəi yùt rian-rúu
+# d1
+สวัสดี ค่ะ ฉัน ชื่อ แอนนา แล้ว คุณ ล่ะ = sà-wàt-dii kâ chǎn chʉ̂ʉ ɛɛn-nâa lɛ́ɛo kun lâ
+สวัสดี ครับ แอนนา ผม ชื่อ ทอม = sà-wàt-dii kráp ɛɛn-nâa pǒm chʉ̂ʉ tɔɔm
+ยินดี ที่ ได้ รู้จัก ค่ะ ทอม คุณ มา จาก ที่ไหน คะ = yin-dii tîi dâai rúu-jàk kâ tɔɔm kun maa jàak tîi-nǎi ká
+ผม มา จาก แคนาดา คุณ เป็น นักเรียน ไหม ครับ = pǒm maa jàak kɛɛ-naa-daa kun bpen nák-rian mǎi kráp
+ไม่ใช่ ค่ะ ฉัน เป็น ครู คุณ พูด เก่ง มาก = mâi-châi kâ chǎn bpen kruu kun pûut gèng mâak
+ขอบคุณ ครับ ผม เรียน ทุก วัน = kɔ̀ɔp-kun kráp pǒm rian túk wan
+# d2
+สวัสดี ค่ะ รับ อะไร ดี คะ = sà-wàt-dii kâ ráp à-rai dii ká
+สวัสดี ครับ ขอ กาแฟ ใส่ นม หนึ่ง แก้ว = sà-wàt-dii kráp kɔ̌ɔ gaa-fɛɛ sài nom nʉ̀ng gɛ̂ɛo
+รับ อาหาร ด้วย ไหม คะ = ráp aa-hǎan dûai mǎi ká
+ครับ ขอ เค้ก หนึ่ง ชิ้น เท่าไหร่ ครับ = kráp kɔ̌ɔ kéek nʉ̀ng chín tâo-rài kráp
+ทั้งหมด เจ็ด ยูโร ค่ะ = táng-mòt jèt yuu-roo kâ
+นี่ ครับ ขอบคุณ ครับ = nîi kráp kɔ̀ɔp-kun kráp
+# d3
+ขอโทษ ครับ สถานีรถไฟ อยู่ ที่ไหน ครับ = kɔ̌ɔ-tôot kráp sà-tǎa-nii-rót-fai yùu tîi-nǎi kráp
+ตรงไป แล้ว เลี้ยว ขวา ค่ะ = dtrong-bpai lɛ́ɛo líao kwǎa kâ
+ไกล จาก ที่นี่ ไหม ครับ = glai jàak tîi-nîi mǎi kráp
+ไม่ ไกล ค่ะ เดิน สิบ นาที = mâi glai kâ dəən sìp naa-tii
+มี รถเมล์ ไหม ครับ = mii rót-mee mǎi kráp
+มี ค่ะ รถเมล์ สาย ห้า ป้าย อยู่ ตรงนั้น = mii kâ rót-mee sǎai hâa bpâai yùu dtrong-nán
+# d4
+สวัสดี ค่ะ มี อะไร ให้ ช่วย ไหม คะ = sà-wàt-dii kâ mii à-rai hâi chûai mǎi ká
+ผม กำลัง หา เสื้อเชิ้ต สีขาว = pǒm gam-lang hǎa sʉ̂a-chə́ət sǐi-kǎao
+ตัว นี้ เป็น อย่างไร คะ = dtua níi bpen yàang-rai ká
+สวย ครับ ลอง ได้ ไหม ครับ = sǔai kráp lɔɔng dâai mǎi kráp
+ได้ ค่ะ ห้องลอง อยู่ ทาง ซ้าย = dâai kâ hɔ̂ng-lɔɔng yùu taang sáai
+ใส่ พอดี ครับ เอา ตัว นี้ = sài pɔɔ-dii kráp ao dtua níi
+# d5
+เป็น อะไร มา คะ = bpen à-rai maa ká
+ผม ปวด หัว และ มี ไข้ ครับ = pǒm bpùat hǔa lɛ́ mii kâi kráp
+ตั้งแต่ เมื่อไหร่ คะ = dtâng-dtɛ̀ɛ mʉ̂a-rài ká
+ตั้งแต่ เมื่อวาน ครับ = dtâng-dtɛ̀ɛ mʉ̂a-waan kráp
+กิน ยา นี้ วัน ละ สอง ครั้ง และ ดื่ม น้ำ มากๆ นะ คะ = gin yaa níi wan lá sɔ̌ɔng kráng lɛ́ dʉ̀ʉm náam mâak-mâak ná ká
+ขอบคุณ ครับ คุณหมอ = kɔ̀ɔp-kun kráp kun-mɔ̌ɔ
+# d6
+วันเสาร์ คุณ ว่าง ไหม = wan-sǎo kun wâang mǎi
+ว่าง ทำไม เหรอ = wâang tam-mai rə̌ə
+ไป ดู หนัง กัน เถอะ = bpai duu nǎng gan tə̀
+ดี เลย กี่ โมง = dii ləəi gìi moong
+หนึ่ง ทุ่ม หน้า โรงหนัง = nʉ̀ng tûm nâa roong-nǎng
+โอเค แล้ว เจอกัน = oo-kee lɛ́ɛo jəə-gan
+# d7
+สวัสดี ค่ะ คุณ จอง ห้อง ไว้ ไหม คะ = sà-wàt-dii kâ kun jɔɔng hɔ̂ng wái mǎi ká
+จอง ครับ ห้องเดี่ยว สอง คืน = jɔɔng kráp hɔ̂ng-dìao sɔ̌ɔng kʉʉn
+ขอ หนังสือเดินทาง ด้วย ค่ะ = kɔ̌ɔ nǎng-sʉ̌ʉ-dəən-taang dûai kâ
+นี่ ครับ รวม อาหารเช้า ไหม ครับ = nîi kráp ruam aa-hǎan-cháo mǎi kráp
+รวม ค่ะ เจ็ด โมง ถึง สิบ โมง เช้า = ruam kâ jèt moong tʉ̌ng sìp moong cháo
+ดี มาก รหัส ไวไฟ คือ อะไร ครับ = dii mâak rá-hàt waai-faai kʉʉ à-rai kráp
+# d8
+ทำไม คุณ เรียน ภาษาไทย = tam-mai kun rian paa-sǎa-tai
+เพราะ ผม อยาก ทำงาน ต่างประเทศ = prɔ́ pǒm yàak tam-ngaan dtàang-bprà-têet
+ยาก ไหม = yâak mǎi
+บางครั้ง แต่ ผม ชอบ มาก = baang-kráng dtɛ̀ɛ pǒm chɔ̂ɔp mâak
+อนาคต คุณ อยาก ทำ อะไร = à-naa-kót kun yàak tam à-rai
+ผม อยาก เที่ยว รอบ โลก และ มี เพื่อน ใหม่ = pǒm yàak tîao rɔ̂ɔp lôok lɛ́ mii pʉ̂an mài
+@@sounds
+[五个声调 | The five tones | 注音里 à 低、â 降、á 高、ǎ 升，不标为中平。 | In our readings à is low, â falling, á high, ǎ rising, and no mark is mid.]
+มา | mid, maa | มา | 来 | to come
+ใหม่ | low, mài | ใหม่ | 新 | new
+ไม่ | falling, mâi | ไม่ | 不 | not
+ม้า | high, máa | ม้า | 马 | horse
+หมา | rising, mǎa | หมา | 狗 | dog
+[中辅音 | Middle-class consonants | 辅音分中、高、低三类，类别决定声调。ต 和 ป 不送气。 | Consonants come in three classes that steer the tone. ต and ป have no puff of air.]
+ก | g | ไก่ | 鸡 | chicken
+จ | j | จาน | 盘子 | plate
+ด | d | เด็ก | 孩子 | child
+ต | dt | ตา | 眼睛 | eye
+บ | b | บ้าน | 房子 | house
+ป | bp | ปลา | 鱼 | fish
+อ | silent carrier | อ่าน | 读 | to read
+[高辅音 | High-class consonants | 没有声调符号时，长音节读升调。 | With no tone mark, long syllables rise.]
+ข | k | ไข่ | 蛋 | egg
+ฉ | ch | ฉัน | 我 | I
+ถ | t | ถนน | 街道 | road
+ผ | p | ผัก | 蔬菜 | vegetable
+ฝ | f | ฝน | 雨 | rain
+ส | s | สาม | 三 | three
+ห | h | ห้า | 五 | five
+[常用低辅音 | Common low-class consonants | 没有声调符号时，长音节读中平调。 | With no tone mark, long syllables stay mid.]
+ค | k | คน | 人 | person
+ง | ng | งาน | 工作 | work
+ช | ch | ชา | 茶 | tea
+ท | t | ทะเล | 海 | sea
+น | n | นก | 鸟 | bird
+พ | p | พ่อ | 爸爸 | father
+ฟ | f | ฟัง | 听 | to listen
+ม | m | แม่ | 妈妈 | mother
+ย | y | ยา | 药 | medicine
+ร | r | รถ | 车 | car
+ล | l | ลม | 风 | wind
+ว | w | วัน | 天 | day
+[元音写在辅音四周 | Vowels sit around the consonant | 有的写在前面，有的在上、在下、在后。 | Some come before it, some above, below or after.]
+–า | aa | ชา | 茶 | tea
+–ี | ii | ปี | 年 | year
+–ู | uu | ครู | 老师 | teacher
+เ– | ee | เลข | 数字 | number
+แ– | ɛɛ | แม่ | 妈妈 | mother
+โ– | oo | โต๊ะ | 桌子 | table
+ไ–, ใ– | ai | ไป | 去 | to go
+–ื | ʉʉ | มือ | 手 | hand
+@@grammar
+## 1 | ครับ 和 ค่ะ | Polite endings
+男性在句尾加 *ครับ*，女性陈述加 *ค่ะ*、提问加 *คะ*。对不熟的人几乎每句都加。
+Men end sentences with *ครับ*. Women use *ค่ะ* for statements and *คะ* for questions. Use them in nearly every sentence with people you don't know.
+- ขอบคุณ ค่ะ = kɔ̀ɔp-kun kâ | 谢谢。（女性说） | Thank you. (said by a woman)
+## 2 | 我：ผม 和 ฉัน | Saying "I"
+男性用 *ผม*，女性用 *ฉัน* 或更正式的 *ดิฉัน*。熟人之间常省略主语，或用自己的名字。
+Men say *ผม*, women *ฉัน* or the more formal *ดิฉัน*. Among friends the subject is often dropped or replaced by your name.
+- ผม ชื่อ ทอม ครับ = pǒm chʉ̂ʉ tɔɔm kráp | 我叫汤姆。 | My name is Tom.
+## 3 | 量词在数字后面 | Classifiers come after the number
+语序是名词 + 数字 + 量词。*คน* 人，*ตัว* 动物和衣服，*ใบ* 票和容器，*แก้ว* 杯，*อัน* 小物件。
+Noun + number + classifier. *คน* for people, *ตัว* for animals and clothes, *ใบ* for tickets, *แก้ว* for glasses, *อัน* for small things.
+- แมว สอง ตัว = mɛɛo sɔ̌ɔng dtua | 两只猫 | two cats
+## 4 | 是非问句 ไหม | Yes/no questions with ไหม
+句末加 *ไหม*。肯定回答重复动词，否定用 *ไม่* + 动词。
+Add *ไหม* at the end. Say yes by repeating the verb, no with *ไม่* + verb.
+- หิว ไหม ไม่ หิว = hǐu mǎi, mâi hǐu | 饿吗？不饿。 | Are you hungry? No.
+## 6 | 三个“是”：เป็น、คือ、อยู่ | Three words for "to be"
+*เป็น* 说身份，*คือ* 作解释、指认，*อยู่* 说位置。形容词前什么都不加。
+*เป็น* for roles, *คือ* for identifying, *อยู่* for location. Adjectives need nothing.
+- เขา อยู่ ที่ บ้าน = káo yùu tîi bâan | 他在家。 | He is at home.
+## 8 | 形容词跟在名词后 | Describing words come after
+修饰语都在后面：รถ ใหม่ 新车。ของ 表示所属，口语常省略。
+Everything that describes follows the noun: รถ ใหม่, new car. ของ marks possession and is often dropped.
+- บ้าน สีขาว หลัง ใหญ่ = bâan sǐi-kǎao lǎng yài | 白色的大房子 | a big white house
+## 10 | กำลัง、แล้ว、จะ | Time without tenses
+动词不变。*กำลัง* 正在，*แล้ว* 已经（句末），*จะ* 将要。
+Verbs never change. *กำลัง* in progress, *แล้ว* already (at the end), *จะ* will.
+- ฉัน กิน แล้ว = chǎn gin lɛ́ɛo | 我吃过了。 | I have eaten.
+- ฉัน จะ ไป = chǎn jà bpai | 我会去。 | I will go.
+## 11 | ได้ 的两种位置 | Two places for ได้
+动词后的 *ได้* 表示能够、可以；动词前的 *ได้* 表示得到机会做了。
+After the verb *ได้* means can. Before the verb it means got to do.
+- เข้า ได้ ไหม = kâo dâai mǎi | 可以进来吗？ | May I come in?
+## 16 | 会：เป็น | Knowing how with เป็น
+学来的技能用动词 + *เป็น*；体力或条件上的能够用 ได้。
+Use verb + *เป็น* for a learned skill and ได้ for ability or permission.
+- ฉัน ทำ อาหาร เป็น = chǎn tam aa-hǎan bpen | 我会做饭。 | I know how to cook.
+## 20 | กว่า 与 ที่สุด | More and most
+形容词 + *กว่า* 更，+ *ที่สุด* 最。
+Adjective + *กว่า* more, + *ที่สุด* most.
+- รถไฟ เร็ว กว่า รถเมล์ = rót-fai reo gwàa rót-mee | 火车比公交车快。 | The train is faster than the bus.
+## 22 | หรือยัง：了没有 | Done it yet?
+句末加 *หรือยัง*。回答 แล้ว（已经）或 ยัง（还没）。
+Put *หรือยัง* at the end. Answer แล้ว (already) or ยัง (not yet).
+- เสร็จ หรือยัง = sèt rʉ̌ʉ-yang | 做完了吗？ | Is it finished yet?
+## 24 | ถ้า … ก็ … | If … then …
+*ถ้า* 引出条件，*ก็* 放在后半句主语之后，可省略。
+*ถ้า* opens the condition; the optional *ก็* follows the subject of the second part.
+- ถ้า ฝน ตก ฉัน ก็ ไม่ ไป = tâa fǒn dtòk chǎn gɔ̂ɔ mâi bpai | 如果下雨，我就不去。 | If it rains, I won't go.

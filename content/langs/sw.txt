@@ -1,0 +1,64 @@
+@@units
+# 1
+habari | habari za asubuhi | habari za jioni | kwaheri | asante | karibu | tafadhali | samahani | ndiyo | hapana
+Habari yako?
+Nzuri, asante.
+Jina lako ni nani?
+Jina langu ni Anna.
+Nimefurahi kukutana nawe.
+Tutaonana kesho!
+# 2
+mimi | wewe | yeye | yeye | rafiki | mwanafunzi | mwalimu | jina | nchi | lugha
+Mimi ni mwanafunzi.
+Yeye ni rafiki yangu.
+Unatoka wapi?
+Ninatoka China.
+Ninazungumza Kiswahili kidogo.
+Sielewi.
+# 3
+moja | mbili | tatu | nne | tano | sita | saba | nane | tisa | kumi
+Hii ni bei gani?
+Ni ghali sana.
+Ninataka mbili.
+Nina marafiki watatu.
+Nina umri wa miaka ishirini.
+Sasa ni saa kumi na moja.
+# 4
+maji | kahawa | chai | mkate | wali | nyama | samaki | matunda | yai | maziwa
+Ninataka kunywa maji.
+Kahawa moja, tafadhali.
+Sili nyama.
+Hiki ni kitamu.
+Menyu, tafadhali.
+Bili, tafadhali.
+# 5
+stesheni | uwanja wa ndege | hoteli | choo | barabara | kushoto | kulia | treni | basi | tiketi
+Choo kiko wapi?
+Stesheni iko wapi?
+Geuka kushoto, tafadhali.
+Ninataka tiketi moja.
+Je, ni mbali kutoka hapa?
+Nimepotea.
+@@sounds
+[要点 | Key sounds | 五个元音清楚稳定，重音总在倒数第二音节。 | Five steady vowels, and stress always on the second-to-last syllable.]
+dh | ð | dhahabu | 金子 | gold
+th | θ | thelathini | 三十 | thirty
+ng' | ŋ | ng'ombe | 牛 | cow
+ny | ɲ | nyumba | 房子 | house
+ch | tʃ | chai | 茶 | tea
+gh | ɣ | ghali | 贵 | expensive
+m- | syllable | mtu | 人 | person
+j | dʒ | jina | 名字 | name
+@@grammar
+## 2 | 一个词就是一句话 | One word, one sentence
+主语前缀 + 时态 + 动词：*ni-na-soma* 我在读。na 现在，li 过去，ta 将来。
+Subject + tense + verb: *ni-na-soma*, I am reading. na is present, li past, ta future.
+- Ninasoma. Nilisoma. Nitasoma. | 我在读。我读过了。我将要读。 | I am reading. I read. I will read.
+## 3 | 斯瓦希里时间 | Swahili time
+从日出开始数钟点：早上七点是“一点”。所以五点钟说成 saa *kumi na moja*（十一点）。
+Hours are counted from sunrise, so 7 a.m. is "hour one", and five o'clock is saa *kumi na moja*, hour eleven.
+- Sasa ni saa mbili asubuhi. | 现在是早上八点。 | It is eight in the morning.
+## 5 | 名词分类 | Noun classes
+名词按前缀分类，复数换前缀：*m*tu → *wa*tu，*ki*tabu → *vi*tabu。
+Nouns belong to classes, and the prefix changes for the plural: *m*tu, *wa*tu; *ki*tabu, *vi*tabu.
+- kitabu kimoja, vitabu viwili | 一本书，两本书 | one book, two books

@@ -1,0 +1,326 @@
+@@units
+# 1
+hola | buenos días | buenas noches | adiós | gracias | de nada | por favor | lo siento | sí | no
+¿Cómo está?
+Estoy bien, gracias.
+¿Cómo se llama?
+Me llamo Anna.
+Mucho gusto en conocerle.
+¡Hasta mañana!
+# 2
+yo | tú | él | ella | el amigo | el estudiante | el profesor | el nombre | el país | el idioma
+Soy estudiante.
+Él es mi amigo.
+¿De dónde es usted?
+Soy de China.
+Hablo un poco de español.
+No entiendo.
+# 3
+uno | dos | tres | cuatro | cinco | seis | siete | ocho | nueve | diez
+¿Cuánto cuesta esto?
+Es demasiado caro.
+Quisiera dos.
+Tengo tres amigos.
+Tengo veinte años.
+Son las cinco.
+# 4
+el agua | el café | el té | el pan | el arroz | la carne | el pescado | la fruta | el huevo | la leche
+Quiero beber agua.
+Un café, por favor.
+No como carne.
+Está delicioso.
+El menú, por favor.
+La cuenta, por favor.
+# 5
+la estación | el aeropuerto | el hotel | el baño | la calle | la izquierda | la derecha | el tren | el autobús | el billete
+¿Dónde está el baño?
+¿Dónde está la estación?
+Gire a la izquierda, por favor.
+Quisiera un billete.
+¿Está lejos de aquí?
+Estoy perdido.
+# 6
+la madre | el padre | el hermano | la hermana | el hijo | la hija | el niño | el marido | la esposa | la familia
+Esta es mi familia.
+Tengo una hermana mayor.
+Mi madre es médica.
+¿Tiene hijos?
+¿Dónde viven ellos?
+Quiero a mi familia.
+# 7
+hoy | mañana | ayer | ahora | la mañana | la noche | la semana | el mes | el año | la hora
+¿Qué hora es?
+Hoy es lunes.
+Ayer estuve en casa.
+Mañana estoy libre.
+Bebo café todas las mañanas.
+¿A qué hora abre la tienda?
+# 8
+rojo | azul | verde | blanco | negro | grande | pequeño | nuevo | viejo | hermoso
+Me gusta el azul.
+Esta casa es grande.
+Mi coche es nuevo.
+Esta camisa es demasiado pequeña.
+Esta ciudad es hermosa.
+¿Cuál es su color favorito?
+# 9
+la casa | la habitación | la puerta | la ventana | la mesa | la silla | la cama | la cocina | la llave | la lámpara
+Mi habitación es pequeña.
+La llave está en la mesa.
+Abra la puerta, por favor.
+El gato está debajo de la silla.
+Vivo en un apartamento.
+¿Dónde está la cocina?
+# 10
+comer | beber | ir | venir | ver | escuchar | hablar | leer | escribir | dormir
+Leo todos los días.
+Ella está escuchando música.
+¿Adónde quiere ir?
+Me levanto a las siete.
+Vamos a comer juntos.
+Me acuesto tarde.
+# 11
+la tienda | el mercado | el dinero | la ropa | los zapatos | la camisa | el bolso | barato | caro | comprar
+Quiero comprar zapatos.
+¿Puedo pagar con tarjeta?
+¿Tiene uno más grande?
+Solo estoy mirando.
+¿Me lo puede dejar más barato?
+Me llevo este.
+# 12
+el sol | la lluvia | la nieve | el viento | caliente | frío | la primavera | el verano | el otoño | el invierno
+¿Qué tiempo hace hoy?
+Hoy hace calor.
+Está lloviendo fuera.
+Me gusta el verano.
+Mañana va a nevar.
+Lleve un paraguas.
+# 13
+la cabeza | la mano | el pie | el ojo | el estómago | el médico | el hospital | el medicamento | el dolor | enfermo
+Me duele la cabeza.
+Necesito un médico.
+No me siento bien.
+¿Tiene fiebre?
+Soy alérgico a los cacahuetes.
+¡Llame a una ambulancia, por favor!
+# 14
+el trabajo | la oficina | la empresa | el compañero | el jefe | la reunión | el ordenador | el teléfono | el correo electrónico | el sueldo
+¿A qué se dedica?
+Trabajo en un banco.
+La reunión empieza a las nueve.
+Hoy estoy ocupado.
+Envíeme un correo, por favor.
+Estoy buscando trabajo.
+# 15
+la escuela | el libro | el bolígrafo | el papel | la lección | el examen | la pregunta | la respuesta | el diccionario | aprender
+Estoy aprendiendo español.
+¿Qué significa esta palabra?
+¿Cómo se dice esto en español?
+Tengo una pregunta.
+El examen es difícil.
+Repítalo, por favor.
+# 16
+la música | la película | el deporte | el fútbol | nadar | bailar | cantar | la foto | el juego | viajar
+¿Cuáles son sus aficiones?
+Me gusta ver películas.
+No sé nadar.
+Juego al fútbol los fines de semana.
+¿Quiere bailar?
+Me gusta mucho viajar.
+# 17
+el perro | el gato | el pájaro | el caballo | el árbol | la flor | la montaña | el mar | el río | el cielo
+Tengo un perro.
+Hay un pájaro en el árbol.
+El mar es hermoso.
+Estas flores son para usted.
+A los gatos no les gusta el agua.
+Vamos a la montaña.
+# 18
+feliz | triste | cansado | enfadado | el miedo | el amor | la sonrisa | preocupado | sorprendido | aburrido
+Estoy feliz.
+¿Por qué está triste?
+Estoy cansado y quiero dormir.
+No se preocupe.
+Te echo de menos.
+Está enfadado porque llegué tarde.
+# 19
+el pasaporte | la maleta | el avión | el mapa | la playa | el museo | la reserva | el turista | la salida | la llegada
+He reservado una habitación.
+¿A qué hora es el desayuno?
+El vuelo está retrasado.
+Mi equipaje se ha perdido.
+¿Puede hacerme una foto?
+Me quedo tres noches.
+# 20
+el restaurante | el desayuno | el almuerzo | la cena | la sal | el azúcar | la sopa | las verduras | el queso | el vino
+Quisiera una mesa para dos.
+¿Qué me recomienda?
+La sopa está demasiado salada.
+Soy vegetariano.
+Otra cerveza, por favor.
+¿Lleva frutos secos?
+# 21
+el móvil | internet | la contraseña | el sitio web | el mensaje | las noticias | la batería | la pantalla | la aplicación | el vídeo
+¿Cuál es la contraseña del wifi?
+Me he quedado sin batería.
+Le enviaré un mensaje.
+¿Ha visto las noticias?
+Este sitio web es útil.
+Internet no funciona.
+# 22
+empezar | terminar | recordar | olvidar | decidir | el plan | ya | nunca | siempre | a veces
+El año pasado fui a Japón.
+¿Ya ha comido?
+Me voy a mudar el año que viene.
+Olvidé su nombre.
+Nunca he estado allí.
+Nos vemos el sábado.
+# 23
+pensar | saber | creer | importante | fácil | difícil | correcto | incorrecto | posible | la idea
+Creo que tiene razón.
+No estoy de acuerdo.
+Depende del tiempo.
+Es una buena idea.
+Aprender un idioma lleva tiempo.
+Es difícil, pero interesante.
+# 24
+el mundo | la vida | el futuro | el sueño | la libertad | la paz | la historia | la cultura | la sociedad | el medio ambiente
+Mi sueño es viajar por todo el mundo.
+Debemos proteger el medio ambiente.
+Si tuviera tiempo, aprendería más idiomas.
+Cada cultura tiene su propia historia.
+Gracias por su ayuda.
+Nunca dejamos de aprender.
+# d1
+¡Hola! Me llamo Anna. ¿Y tú?
+Hola, Anna. Me llamo Tom.
+Mucho gusto, Tom. ¿De dónde eres?
+Soy de Canadá. ¿Eres estudiante?
+No, soy profesora. ¡Hablas muy bien!
+¡Gracias! Estudio todos los días.
+# d2
+¡Buenos días! ¿Qué desea?
+Buenos días. Un café con leche, por favor.
+¿Algo para comer?
+Sí, un trozo de tarta. ¿Cuánto es?
+Son siete euros en total.
+Aquí tiene. ¡Gracias!
+# d3
+Disculpe, ¿dónde está la estación de tren?
+Siga todo recto y luego gire a la derecha.
+¿Está lejos de aquí?
+No, a diez minutos a pie.
+¿Hay algún autobús?
+Sí, el autobús número cinco. La parada está allí.
+# d4
+Hola, ¿puedo ayudarle?
+Estoy buscando una camisa blanca.
+¿Qué le parece esta?
+Es bonita. ¿Me la puedo probar?
+Por supuesto. El probador está a la izquierda.
+Me queda bien. Me la llevo.
+# d5
+¿Qué le pasa?
+Me duele la cabeza y tengo fiebre.
+¿Desde cuándo?
+Desde ayer.
+Tome este medicamento dos veces al día y beba mucha agua.
+Gracias, doctor.
+# d6
+¿Estás libre el sábado?
+Sí, ¿por qué?
+¡Vamos al cine!
+¡Buena idea! ¿A qué hora?
+A las siete de la tarde, delante del cine.
+¡Vale, nos vemos!
+# d7
+Buenas noches. ¿Tiene una reserva?
+Sí, una habitación individual para dos noches.
+Su pasaporte, por favor.
+Aquí tiene. ¿El desayuno está incluido?
+Sí, de siete a diez de la mañana.
+Muy bien. ¿Cuál es la contraseña del wifi?
+# d8
+¿Por qué aprendes español?
+Porque quiero trabajar en el extranjero.
+¿Es difícil?
+A veces, pero me gusta mucho.
+¿Qué quieres hacer en el futuro?
+Quiero viajar por el mundo y hacer nuevos amigos.
+@@sounds
+[五个元音 | Five vowels | 只有五个，短而清楚，任何位置读法都不变。 | Just five, short and clear, the same in every position.]
+a | a | casa | 房子 | house
+e | e | mesa | 桌子 | table
+i | i | sí | 是 | yes
+o | o | ojo | 眼睛 | eye
+u | u | uno | 一 | one
+[特别的辅音 | Consonants to notice | h 不发音；ll 和 y 接近“耶”的开头；j 是喉咙里的“喝”。 | h is silent, ll sounds like y, and j is a strong h from the throat.]
+ñ | ɲ | mañana | 明天 | tomorrow
+ll | ʝ | llave | 钥匙 | key
+j | x | jueves | 星期四 | Thursday
+g + e, i | x | gente | 人们 | people
+h | – | hola | 你好 | hello
+qu | k | queso | 奶酪 | cheese
+z, c + e, i | θ (Spain), s (Americas) | cinco | 五 | five
+v, b | b / β | vino | 葡萄酒 | wine
+[r 和 rr | r and rr | 单个 r 舌尖弹一下；rr 和词首的 r 连续颤动。 | A single r is one tap of the tongue. rr, and r at the start of a word, is a full trill.]
+r | ɾ | pero | 但是 | but
+rr | r | perro | 狗 | dog
+[重音 | Stress | 以元音、n、s 结尾，重音在倒数第二音节；其他在最后。例外会写出重音符号。 | Words ending in a vowel, n or s stress the second-to-last syllable; others the last. Exceptions carry a written accent.]
+á | stress mark | sábado | 星期六 | Saturday
+ó | stress mark | estación | 车站 | station
+@@grammar
+## 2 | ser 与 estar：两个“是” | Two verbs for "to be"
+*ser*（soy, eres, es, somos, sois, son）表示身份、来源、本质；*estar*（estoy, estás, está, estamos, estáis, están）表示状态和位置。
+*ser* (soy, eres, es, somos, sois, son) is for identity, origin and nature. *estar* (estoy, estás, está, estamos, estáis, están) is for states and locations.
+- Soy de China. | 我来自中国。 | I am from China.
+- Estoy en casa. | 我在家。 | I am at home.
+## 3 | tener：有 | The verb tener, to have
+*tengo, tienes, tiene, tenemos, tenéis, tienen*。年龄、饿、渴、冷也用 tener。
+*tengo, tienes, tiene, tenemos, tenéis, tienen*. Age, hunger, thirst and feeling cold use it too.
+- Tengo hambre. | 我饿了。 | I am hungry.
+- ¿Cuántos años tienes? | 你多大了？ | How old are you?
+## 4 | 名词的性和冠词 | Gender and articles
+以 -o 结尾多为阳性（*el, un*），以 -a 结尾多为阴性（*la, una*）。复数 *los, las*。el agua 是阴性，只是为了好读用 el。
+Nouns in -o are mostly masculine (*el, un*), nouns in -a mostly feminine (*la, una*). Plural: *los, las*. El agua is feminine; el is only for ease of sound.
+- el libro, los libros | 书（单数，复数） | the book, the books
+- la mesa, las mesas | 桌子（单数，复数） | the table, the tables
+## 7 | 现在时变位 | Present tense endings
+-ar：*-o, -as, -a, -amos, -áis, -an*。-er / -ir：*-o, -es, -e, -emos/-imos, -éis/-ís, -en*。主语常省略。
+-ar verbs: *-o, -as, -a, -amos, -áis, -an*. -er and -ir verbs: *-o, -es, -e, -emos/-imos, -éis/-ís, -en*. The subject is usually dropped.
+- Hablamos español. | 我们说西班牙语。 | We speak Spanish.
+- ¿Dónde vives? | 你住在哪里？ | Where do you live?
+## 8 | 形容词的一致 | Adjectives agree
+形容词放在名词后面，性数一致：una casa blanca，dos casas blancas。
+Adjectives follow the noun and match it: una casa blanca, dos casas blancas.
+- Los zapatos son nuevos. | 鞋子是新的。 | The shoes are new.
+## 10 | ir a + 动词：将要 | Going to do
+*voy, vas, va, vamos, vais, van* + a + 原形，表示将要做的事。
+*voy, vas, va, vamos, vais, van* + a + infinitive talks about the near future.
+- Voy a cocinar. | 我要做饭了。 | I'm going to cook.
+## 16 | gustar：喜欢 | Liking with gustar
+字面意思是“某物使我喜欢”。单数或动词用 *gusta*，复数用 *gustan*，前面加 me, te, le, nos, os, les。
+Literally "it pleases me". Use *gusta* with a singular or a verb, *gustan* with a plural, after me, te, le, nos, os, les.
+- Me gusta el café. | 我喜欢咖啡。 | I like coffee.
+- Me gustan los gatos. | 我喜欢猫。 | I like cats.
+## 15 | 正在进行：estar + -ndo | Happening now
+estar + 动词 *-ando*（-ar）或 *-iendo*（-er / -ir）。
+estar + *-ando* for -ar verbs, *-iendo* for -er and -ir verbs.
+- Estoy comiendo. | 我正在吃饭。 | I am eating.
+## 20 | 比较级 | Comparing
+*más … que* 比……更，*menos … que* 不如，*tan … como* 一样。mejor 更好，peor 更差。
+*más … que* more than, *menos … que* less than, *tan … como* as … as. Better is mejor, worse is peor.
+- El tren es más rápido que el autobús. | 火车比公交车快。 | The train is faster than the bus.
+## 21 | 宾语代词的位置 | Where object pronouns go
+*lo, la, los, las* 放在变位动词前面；肯定命令式和动词原形则接在后面：cómpralo。
+*lo, la, los, las* go before a conjugated verb, but attach to infinitives and positive commands: cómpralo.
+- No lo sé. | 我不知道。 | I don't know.
+## 22 | 两种过去 | Two ways to the past
+现在完成时 *he, has, ha, hemos, habéis, han* + 过去分词，连着现在；简单过去时 *hablé, comí, fui* 表示已结束的事。
+The perfect, *he, has, ha, hemos, habéis, han* + participle, links to now. The preterite, *hablé, comí, fui*, is for finished events.
+- Hoy he trabajado mucho. | 今天我工作了很多。 | I have worked a lot today.
+- Ayer comí pescado. | 昨天我吃了鱼。 | I ate fish yesterday.
+## 24 | si 假设句 | Imagining with si
+可能发生：si + 现在时，将来时。与现实相反：si + 虚拟式过去时，条件式。
+Likely: si + present, then future. Unreal: si + imperfect subjunctive, then conditional.
+- Si llueve, me quedaré en casa. | 如果下雨，我就待在家。 | If it rains, I'll stay at home.

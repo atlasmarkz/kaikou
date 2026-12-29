@@ -1,0 +1,69 @@
+@@units
+# 1
+你好 | 早晨 | 晚上 好 | 拜拜 | 多謝 | 唔使 客氣 | 唔該 | 對唔住 | 係 | 唔係
+你 好 嗎？
+我 幾 好， 多謝。
+你 叫 咩 名？
+我 叫 安娜。
+好 高興 識到 你。
+聽日 見！
+# 2
+我 | 你 | 佢 | 佢 | 朋友 | 學生 | 老師 | 名 | 國家 | 語言
+我 係 學生。
+佢 係 我 朋友。
+你 係 邊度 人？
+我 喺 中國 嚟。
+我 識 講 少少 廣東話。
+我 聽 唔 明。
+# 3
+一 | 二 | 三 | 四 | 五 | 六 | 七 | 八 | 九 | 十
+呢個 幾多 錢？
+太 貴 喇。
+我 要 兩 個。
+我 有 三 個 朋友。
+我 二十 歲。
+而家 五 點。
+# 4
+水 | 咖啡 | 茶 | 麵包 | 飯 | 肉 | 魚 | 生果 | 雞蛋 | 牛奶
+我 想 飲 水。
+唔該 一 杯 咖啡。
+我 唔 食 肉。
+呢個 好 好食。
+唔該 畀 個 餐牌 我。
+唔該 埋單。
+# 5
+車站 | 機場 | 酒店 | 洗手間 | 街 | 左 | 右 | 火車 | 巴士 | 飛
+洗手間 喺 邊度？
+車站 喺 邊度？
+唔該 轉 左。
+我 要 一 張 飛。
+離 呢度 遠 唔 遠？
+我 蕩失路。
+@@sounds
+[六个声调 | Six tones | 粤拼用数字 1 到 6 表示声调。 | Jyutping writes tones as the numbers 1 to 6.]
+1 | high level | 詩 | 诗 | poem
+2 | high rising | 史 | 历史 | history
+3 | mid level | 試 | 尝试 | to try
+4 | low falling | 時 | 时间 | time
+5 | low rising | 市 | 城市 | city
+6 | low level | 事 | 事情 | matter
+[入声与特别的音 | Final stops and special sounds | 韵尾 p、t、k 闭住不放开。 | Final p, t and k are closed but not released.]
+-p | p̚ | 十 | 十 | ten
+-t | t̚ | 八 | 八 | eight
+-k | k̚ | 六 | 六 | six
+ng- | ŋ | 牛 | 牛 | cow
+eoi | ɵy | 水 | 水 | water
+oe | œː | 香 | 香 | fragrant
+@@grammar
+## 1 | 唔該 和 多謝 | Two ways to say thank you
+別人帮忙、服务时说 *唔該*，收到礼物时说 *多謝*。唔該 也表示“请、劳驾”。
+Say *唔該* for a service or favour, and *多謝* for a gift. 唔該 also means please and excuse me.
+- 唔該， 一 杯 茶。 | 请来一杯茶。 | A cup of tea, please.
+## 2 | 係 和 喺 | 係 and 喺
+*係*（hai6）是“是”，*喺*（hai2）是“在”，只差声调。
+*係* (hai6) means to be, *喺* (hai2) means to be at. Only the tone differs.
+- 我 喺 屋企。 | 我在家。 | I am at home.
+## 5 | A 唔 A 问句 | Asking with verb-not-verb
+重复动词或形容词，中间加 *唔*。
+Repeat the verb or adjective with *唔* in between.
+- 你 去 唔 去？ | 你去不去？ | Are you going?

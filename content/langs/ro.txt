@@ -1,0 +1,64 @@
+@@units
+# 1
+salut | bună dimineața | bună seara | la revedere | mulțumesc | cu plăcere | vă rog | îmi pare rău | da | nu
+Ce mai faceți?
+Sunt bine, mulțumesc.
+Cum vă numiți?
+Mă numesc Anna.
+Îmi pare bine de cunoștință.
+Pe mâine!
+# 2
+eu | tu | el | ea | prietenul | studentul | profesorul | numele | țara | limba
+Sunt student.
+El este prietenul meu.
+De unde sunteți?
+Sunt din China.
+Vorbesc puțin română.
+Nu înțeleg.
+# 3
+unu | doi | trei | patru | cinci | șase | șapte | opt | nouă | zece
+Cât costă asta?
+Este prea scump.
+Aș dori două.
+Am trei prieteni.
+Am douăzeci de ani.
+Este ora cinci.
+# 4
+apa | cafeaua | ceaiul | pâinea | orezul | carnea | peștele | fructele | oul | laptele
+Vreau să beau apă.
+O cafea, vă rog.
+Nu mănânc carne.
+Este delicios.
+Meniul, vă rog.
+Nota de plată, vă rog.
+# 5
+gara | aeroportul | hotelul | toaleta | strada | stânga | dreapta | trenul | autobuzul | biletul
+Unde este toaleta?
+Unde este gara?
+Virați la stânga, vă rog.
+Aș dori un bilet.
+Este departe de aici?
+M-am rătăcit.
+@@sounds
+[要点 | Key sounds | ă 像英语 about 的 a；â 和 î 读音相同，舌头后缩发“衣”。 | ă is the a in about. â and î are the same sound: "ee" with the tongue pulled back.]
+ă | ə | casă | 房子 | house
+â, î | ɨ | pâine | 面包 | bread
+ș | ʃ | șase | 六 | six
+ț | ts | țară | 国家 | country
+ce, ci | tʃ | cinci | 五 | five
+che, chi | k | chelner | 服务员 | waiter
+ge, gi | dʒ | ger | 严寒 | frost
+j | ʒ | joi | 星期四 | Thursday
+@@grammar
+## 2 | a fi：是 | The verb a fi, to be
+*sunt, ești, este, suntem, sunteți, sunt*。口语里 este 常说成 e。
+*sunt, ești, este, suntem, sunteți, sunt*. In speech este is often just e.
+- Suntem prieteni. | 我们是朋友。 | We are friends.
+## 4 | 定冠词接在词尾 | "The" goes on the end
+阳性、中性加 *-ul* 或 *-le*，阴性多变成 *-a*：tren → tren*ul*，casă → cas*a*。
+Masculine and neuter add *-ul* or *-le*; feminine nouns usually end in *-a*: tren, tren*ul*; casă, cas*a*.
+- un tren, trenul | 一列火车，那列火车 | a train, the train
+## 5 | 想做：vreau să | Wanting to do
+*vreau să* + 动词变位形式，两个动词都随人称变化。
+*vreau să* + conjugated verb. Both verbs show the person.
+- Vreau să dorm. | 我想睡觉。 | I want to sleep.

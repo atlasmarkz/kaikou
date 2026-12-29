@@ -1,0 +1,327 @@
+@@units
+# 1
+ciao | buongiorno | buonasera | arrivederci | grazie | prego | per favore | mi dispiace | sì | no
+Come sta?
+Sto bene, grazie.
+Come si chiama?
+Mi chiamo Anna.
+Piacere di conoscerLa.
+A domani!
+# 2
+io | tu | lui | lei | l'amico | lo studente | l'insegnante | il nome | il paese | la lingua
+Sono uno studente.
+Lui è un mio amico.
+Di dov'è?
+Vengo dalla Cina.
+Parlo un po' di italiano.
+Non capisco.
+# 3
+uno | due | tre | quattro | cinque | sei | sette | otto | nove | dieci
+Quanto costa questo?
+È troppo caro.
+Ne vorrei due.
+Ho tre amici.
+Ho vent'anni.
+Sono le cinque.
+# 4
+l'acqua | il caffè | il tè | il pane | il riso | la carne | il pesce | la frutta | l'uovo | il latte
+Vorrei bere dell'acqua.
+Un caffè, per favore.
+Non mangio carne.
+È delizioso.
+Il menù, per favore.
+Il conto, per favore.
+# 5
+la stazione | l'aeroporto | l'albergo | il bagno | la strada | sinistra | destra | il treno | l'autobus | il biglietto
+Dov'è il bagno?
+Dov'è la stazione?
+Giri a sinistra, per favore.
+Vorrei un biglietto.
+È lontano da qui?
+Mi sono perso.
+# 6
+la madre | il padre | il fratello | la sorella | il figlio | la figlia | il bambino | il marito | la moglie | la famiglia
+Questa è la mia famiglia.
+Ho una sorella maggiore.
+Mia madre è medico.
+Ha figli?
+Dove abitano loro?
+Amo la mia famiglia.
+# 7
+oggi | domani | ieri | adesso | la mattina | la notte | la settimana | il mese | l'anno | l'ora
+Che ore sono?
+Oggi è lunedì.
+Ieri ero a casa.
+Domani sono libero.
+Bevo il caffè ogni mattina.
+A che ora apre il negozio?
+# 8
+rosso | blu | verde | bianco | nero | grande | piccolo | nuovo | vecchio | bello
+Mi piace il blu.
+Questa casa è grande.
+La mia macchina è nuova.
+Questa camicia è troppo piccola.
+Questa città è bella.
+Qual è il Suo colore preferito?
+# 9
+la casa | la stanza | la porta | la finestra | il tavolo | la sedia | il letto | la cucina | la chiave | la lampada
+La mia stanza è piccola.
+La chiave è sul tavolo.
+Apra la porta, per favore.
+Il gatto è sotto la sedia.
+Vivo in un appartamento.
+Dov'è la cucina?
+# 10
+mangiare | bere | andare | venire | vedere | ascoltare | parlare | leggere | scrivere | dormire
+Leggo ogni giorno.
+Lei sta ascoltando la musica.
+Dove vuole andare?
+Mi alzo alle sette.
+Mangiamo insieme.
+Vado a letto tardi.
+# 11
+il negozio | il mercato | i soldi | i vestiti | le scarpe | la camicia | la borsa | economico | caro | comprare
+Vorrei comprare delle scarpe.
+Posso pagare con la carta?
+Ne ha uno più grande?
+Sto solo guardando.
+Può farmi uno sconto?
+Prendo questo.
+# 12
+il sole | la pioggia | la neve | il vento | caldo | freddo | la primavera | l'estate | l'autunno | l'inverno
+Che tempo fa oggi?
+Oggi fa caldo.
+Fuori piove.
+Mi piace l'estate.
+Domani nevicherà.
+Prenda un ombrello.
+# 13
+la testa | la mano | il piede | l'occhio | la pancia | il medico | l'ospedale | la medicina | il dolore | malato
+Ho mal di testa.
+Ho bisogno di un medico.
+Non mi sento bene.
+Ha la febbre?
+Sono allergico alle arachidi.
+Chiami un'ambulanza, per favore!
+# 14
+il lavoro | l'ufficio | l'azienda | il collega | il capo | la riunione | il computer | il telefono | l'email | lo stipendio
+Che lavoro fa?
+Lavoro in una banca.
+La riunione inizia alle nove.
+Oggi sono occupato.
+Mi mandi un'email, per favore.
+Sto cercando un lavoro.
+# 15
+la scuola | il libro | la penna | la carta | la lezione | l'esame | la domanda | la risposta | il dizionario | imparare
+Sto imparando l'italiano.
+Che cosa significa questa parola?
+Come si dice questo in italiano?
+Ho una domanda.
+L'esame è difficile.
+Può ripetere, per favore?
+# 16
+la musica | il film | lo sport | il calcio | nuotare | ballare | cantare | la foto | il gioco | viaggiare
+Quali sono i Suoi hobby?
+Mi piace guardare i film.
+Non so nuotare.
+Gioco a calcio nel fine settimana.
+Vuole ballare?
+Mi piace molto viaggiare.
+# 17
+il cane | il gatto | l'uccello | il cavallo | l'albero | il fiore | la montagna | il mare | il fiume | il cielo
+Ho un cane.
+C'è un uccello sull'albero.
+Il mare è bello.
+Questi fiori sono per Lei.
+Ai gatti non piace l'acqua.
+Andiamo in montagna.
+# 18
+felice | triste | stanco | arrabbiato | la paura | l'amore | il sorriso | preoccupato | sorpreso | noioso
+Sono felice.
+Perché è triste?
+Sono stanco e voglio dormire.
+Non si preoccupi.
+Mi manchi.
+È arrabbiato perché sono arrivato in ritardo.
+# 19
+il passaporto | la valigia | l'aereo | la mappa | la spiaggia | il museo | la prenotazione | il turista | la partenza | l'arrivo
+Ho prenotato una camera.
+A che ora è la colazione?
+Il volo è in ritardo.
+I miei bagagli sono andati persi.
+Può farmi una foto?
+Resto tre notti.
+# 20
+il ristorante | la colazione | il pranzo | la cena | il sale | lo zucchero | la zuppa | le verdure | il formaggio | il vino
+Vorrei un tavolo per due.
+Che cosa consiglia?
+La zuppa è troppo salata.
+Sono vegetariano.
+Un'altra birra, per favore.
+Contiene noci?
+# 21
+il cellulare | internet | la password | il sito web | il messaggio | le notizie | la batteria | lo schermo | l'app | il video
+Qual è la password del Wi-Fi?
+Il mio telefono è scarico.
+Le manderò un messaggio.
+Ha visto le notizie?
+Questo sito web è utile.
+Internet non funziona.
+# 22
+iniziare | finire | ricordare | dimenticare | decidere | il piano | già | mai | sempre | a volte
+L'anno scorso sono andato in Giappone.
+Ha già mangiato?
+L'anno prossimo cambierò casa.
+Ho dimenticato il suo nome.
+Non ci sono mai stato.
+Ci vediamo sabato.
+# 23
+pensare | sapere | credere | importante | facile | difficile | corretto | sbagliato | possibile | l'idea
+Penso che Lei abbia ragione.
+Non sono d'accordo.
+Dipende dal tempo.
+È una buona idea.
+Imparare una lingua richiede tempo.
+È difficile, ma interessante.
+# 24
+il mondo | la vita | il futuro | il sogno | la libertà | la pace | la storia | la cultura | la società | l'ambiente
+Il mio sogno è viaggiare in tutto il mondo.
+Dobbiamo proteggere l'ambiente.
+Se avessi tempo, imparerei più lingue.
+Ogni cultura ha la propria storia.
+Grazie per il Suo aiuto.
+Non si smette mai di imparare.
+# d1
+Ciao! Mi chiamo Anna. E tu?
+Ciao, Anna. Mi chiamo Tom.
+Piacere, Tom. Di dove sei?
+Vengo dal Canada. Sei una studentessa?
+No, sono un'insegnante. Parli molto bene!
+Grazie! Studio ogni giorno.
+# d2
+Buongiorno! Che cosa desidera?
+Buongiorno. Un caffè con latte, per favore.
+Qualcosa da mangiare?
+Sì, una fetta di torta. Quanto costa?
+Sono sette euro in tutto.
+Ecco a Lei. Grazie!
+# d3
+Mi scusi, dov'è la stazione dei treni?
+Vada sempre dritto, poi giri a destra.
+È lontano da qui?
+No, dieci minuti a piedi.
+C'è un autobus?
+Sì, l'autobus numero cinque. La fermata è laggiù.
+# d4
+Buongiorno, posso aiutarLa?
+Cerco una camicia bianca.
+Che ne dice di questa?
+È bella. Posso provarla?
+Certo. Il camerino è a sinistra.
+Mi sta bene. La prendo.
+# d5
+Che cosa si sente?
+Ho mal di testa e la febbre.
+Da quando?
+Da ieri.
+Prenda questa medicina due volte al giorno e beva molta acqua.
+Grazie, dottore.
+# d6
+Sei libero sabato?
+Sì, perché?
+Andiamo al cinema!
+Buona idea! A che ora?
+Alle sette di sera, davanti al cinema.
+Va bene, a sabato!
+# d7
+Buonasera. Ha una prenotazione?
+Sì, una camera singola per due notti.
+Il Suo passaporto, per favore.
+Ecco. La colazione è inclusa?
+Sì, dalle sette alle dieci di mattina.
+Benissimo. Qual è la password del Wi-Fi?
+# d8
+Perché impari l'italiano?
+Perché voglio lavorare all'estero.
+È difficile?
+A volte, ma mi piace molto.
+Che cosa vuoi fare in futuro?
+Voglio viaggiare per il mondo e fare nuove amicizie.
+@@sounds
+[c 和 g 的两种读法 | Two sounds for c and g | 在 a、o、u 前读硬音；在 e、i 前读软音；加 h 又变硬。 | Hard before a, o and u; soft before e and i; an h makes them hard again.]
+ca, co, cu | k | casa | 房子 | house
+ce, ci | tʃ | ciao | 你好 | hi
+che, chi | k | chiave | 钥匙 | key
+ga, go, gu | ɡ | gatto | 猫 | cat
+ge, gi | dʒ | giorno | 天 | day
+ghe, ghi | ɡ | spaghetti | 意大利面 | spaghetti
+[特别的组合 | Special pairs | gl 像舌面贴上腭的 l；gn 像西语的 ñ。 | gl is an l with the tongue flat on the palate; gn is like ny in canyon.]
+gli | ʎ | famiglia | 家庭 | family
+gn | ɲ | montagna | 山 | mountain
+sce, sci | ʃ | pesce | 鱼 | fish
+z | ts / dz | grazie | 谢谢 | thank you
+r | r | rosso | 红色 | red
+h | – | ho | 我有 | I have
+[双辅音 | Double consonants | 双辅音要停留更久，长短不同意思不同。 | Hold a double consonant longer. It changes the word.]
+nn | nː | nonno | 爷爷 | grandfather
+tt | tː | sette | 七 | seven
+ll | lː | bello | 漂亮 | beautiful
+pp | pː | cappuccino | 卡布奇诺 | cappuccino
+[开口与闭口元音 | Open and closed vowels | e 和 o 各有开口、闭口两种，差别不大，先听懂再区分。 | e and o each have an open and a closed version. The difference is slight.]
+è | ɛ | caffè | 咖啡 | coffee
+é | e | perché | 为什么 | why
+ò | ɔ | però | 但是 | but
+@@grammar
+## 2 | essere：是 | The verb essere, to be
+io *sono*，tu *sei*，lui/lei *è*，noi *siamo*，voi *siete*，loro *sono*。大写 Lei 是“您”，动词用第三人称单数。
+io *sono*, tu *sei*, lui/lei *è*, noi *siamo*, voi *siete*, loro *sono*. Capital Lei is the polite "you" and takes the he/she form.
+- Siamo amici. | 我们是朋友。 | We are friends.
+## 3 | avere：有 | The verb avere, to have
+*ho, hai, ha, abbiamo, avete, hanno*。h 不发音。年龄、饿、渴、冷都用 avere。
+*ho, hai, ha, abbiamo, avete, hanno*; the h is silent. Age, hunger, thirst and cold use it too.
+- Ho fame. | 我饿了。 | I am hungry.
+## 4 | 冠词随首字母变 | Articles depend on the next sound
+阳性：*il* libro，*lo* studente（s+辅音、z 前），*l'*amico（元音前）。阴性：*la* casa，*l'*acqua。复数：i, gli, le。
+Masculine: *il* libro, *lo* studente (before s+consonant or z), *l'*amico (before a vowel). Feminine: *la* casa, *l'*acqua. Plurals: i, gli, le.
+- gli studenti | 学生们 | the students
+- le case | 房子（复数） | the houses
+## 5 | 介词与冠词合并 | Prepositions merge with articles
+a + il = *al*，di + il = *del*，in + il = *nel*，su + il = *sul*，da + il = *dal*。
+a + il = *al*, di + il = *del*, in + il = *nel*, su + il = *sul*, da + il = *dal*.
+- Vado al mercato. | 我去市场。 | I'm going to the market.
+## 7 | 现在时变位 | Present tense endings
+-are：*-o, -i, -a, -iamo, -ate, -ano*。-ere：*-o, -i, -e, -iamo, -ete, -ono*。-ire：*-o, -i, -e, -iamo, -ite, -ono*。
+-are: *-o, -i, -a, -iamo, -ate, -ano*. -ere: *-o, -i, -e, -iamo, -ete, -ono*. -ire: *-o, -i, -e, -iamo, -ite, -ono*.
+- Parliamo italiano. | 我们说意大利语。 | We speak Italian.
+- Dove lavori? | 你在哪里工作？ | Where do you work?
+## 8 | 名词和形容词的词尾 | Noun and adjective endings
+-o → 复数 *-i*，-a → *-e*，-e → *-i*。形容词跟着名词变。
+-o becomes *-i*, -a becomes *-e*, -e becomes *-i* in the plural. Adjectives follow the noun.
+- due gatti neri | 两只黑猫 | two black cats
+- due case bianche | 两座白房子 | two white houses
+## 10 | stare + -ndo：正在 | Happening now
+*sto, stai, sta, stiamo, state, stanno* + *-ando*（-are）或 *-endo*（-ere / -ire）。
+*sto, stai, sta, stiamo, state, stanno* + *-ando* for -are verbs, *-endo* for the others.
+- Sto mangiando. | 我正在吃饭。 | I am eating.
+## 16 | piacere：喜欢 | Liking with piacere
+字面是“某物使我喜欢”。单数或动词用 *piace*，复数用 *piacciono*。
+Literally "it pleases me": *piace* with a singular or a verb, *piacciono* with a plural.
+- Mi piace cucinare. | 我喜欢做饭。 | I like cooking.
+- Mi piacciono i cani. | 我喜欢狗。 | I like dogs.
+## 14 | potere、volere、dovere | Can, want, must
+*posso* 能，*voglio* 想要，*devo* 必须，后接动词原形。礼貌的“想要”用 *vorrei*。
+*posso* can, *voglio* want, *devo* must, each followed by an infinitive. The polite form is *vorrei*.
+- Devo lavorare domani. | 我明天必须工作。 | I have to work tomorrow.
+## 20 | 比较级 | Comparing
+*più … di* 比……更，*meno … di* 不如。比较两个形容词或动词时用 *che*。migliore 更好。
+*più … di* more than, *meno … di* less than. Use *che* when comparing two adjectives or verbs. Better is migliore.
+- Il treno è più veloce dell'autobus. | 火车比公交车快。 | The train is faster than the bus.
+## 22 | 近过去时 | The passato prossimo
+*avere / essere* 现在时 + 过去分词。移动动词用 essere，分词要和主语一致。
+Present of *avere* or *essere* + past participle. Verbs of movement take essere, and the participle agrees with the subject.
+- Ho mangiato una pizza. | 我吃了一个披萨。 | I ate a pizza.
+- Maria è andata a casa. | 玛丽亚回家了。 | Maria went home.
+## 24 | se 假设句 | Imagining with se
+可能发生：se + 现在时或将来时。与现实相反：se + 虚拟式未完成时，条件式。
+Likely: se + present or future. Unreal: se + imperfect subjunctive, then conditional.
+- Se piove, resto a casa. | 如果下雨，我就待在家。 | If it rains, I'm staying home.

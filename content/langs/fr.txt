@@ -1,0 +1,332 @@
+@@units
+# 1
+salut | bonjour | bonsoir | au revoir | merci | de rien | s'il vous plaît | désolé | oui | non
+Comment allez-vous ?
+Je vais bien, merci.
+Comment vous appelez-vous ?
+Je m'appelle Anna.
+Enchanté de vous rencontrer.
+À demain !
+# 2
+je | tu | il | elle | l'ami | l'étudiant | le professeur | le nom | le pays | la langue
+Je suis étudiant.
+C'est mon ami.
+D'où venez-vous ?
+Je viens de Chine.
+Je parle un peu français.
+Je ne comprends pas.
+# 3
+un | deux | trois | quatre | cinq | six | sept | huit | neuf | dix
+Combien ça coûte ?
+C'est trop cher.
+J'en voudrais deux.
+J'ai trois amis.
+J'ai vingt ans.
+Il est cinq heures.
+# 4
+l'eau | le café | le thé | le pain | le riz | la viande | le poisson | les fruits | l'œuf | le lait
+Je veux boire de l'eau.
+Un café, s'il vous plaît.
+Je ne mange pas de viande.
+C'est délicieux.
+Le menu, s'il vous plaît.
+L'addition, s'il vous plaît.
+# 5
+la gare | l'aéroport | l'hôtel | les toilettes | la rue | la gauche | la droite | le train | le bus | le billet
+Où sont les toilettes ?
+Où est la gare ?
+Tournez à gauche, s'il vous plaît.
+Je voudrais un billet.
+C'est loin d'ici ?
+Je suis perdu.
+# 6
+la mère | le père | le frère | la sœur | le fils | la fille | l'enfant | le mari | la femme | la famille
+Voici ma famille.
+J'ai une grande sœur.
+Ma mère est médecin.
+Avez-vous des enfants ?
+Où habitent-ils ?
+J'aime ma famille.
+# 7
+aujourd'hui | demain | hier | maintenant | le matin | la nuit | la semaine | le mois | l'année | l'heure
+Quelle heure est-il ?
+Aujourd'hui, c'est lundi.
+Hier, j'étais à la maison.
+Je suis libre demain.
+Je bois du café tous les matins.
+À quelle heure ouvre le magasin ?
+# 8
+rouge | bleu | vert | blanc | noir | grand | petit | nouveau | vieux | beau
+J'aime le bleu.
+Cette maison est grande.
+Ma voiture est neuve.
+Cette chemise est trop petite.
+Cette ville est belle.
+Quelle est votre couleur préférée ?
+# 9
+la maison | la chambre | la porte | la fenêtre | la table | la chaise | le lit | la cuisine | la clé | la lampe
+Ma chambre est petite.
+La clé est sur la table.
+Ouvrez la porte, s'il vous plaît.
+Le chat est sous la chaise.
+J'habite dans un appartement.
+Où est la cuisine ?
+# 10
+manger | boire | aller | venir | voir | écouter | parler | lire | écrire | dormir
+Je lis tous les jours.
+Elle écoute de la musique.
+Où voulez-vous aller ?
+Je me lève à sept heures.
+Mangeons ensemble.
+Je me couche tard.
+# 11
+le magasin | le marché | l'argent | les vêtements | les chaussures | la chemise | le sac | bon marché | cher | acheter
+Je veux acheter des chaussures.
+Je peux payer par carte ?
+Vous avez plus grand ?
+Je regarde seulement.
+Vous pouvez baisser le prix ?
+Je prends celui-ci.
+# 12
+le soleil | la pluie | la neige | le vent | chaud | froid | le printemps | l'été | l'automne | l'hiver
+Quel temps fait-il aujourd'hui ?
+Il fait chaud aujourd'hui.
+Il pleut dehors.
+J'aime l'été.
+Il va neiger demain.
+Prenez un parapluie.
+# 13
+la tête | la main | le pied | l'œil | le ventre | le médecin | l'hôpital | le médicament | la douleur | malade
+J'ai mal à la tête.
+J'ai besoin d'un médecin.
+Je ne me sens pas bien.
+Avez-vous de la fièvre ?
+Je suis allergique aux cacahuètes.
+Appelez une ambulance, s'il vous plaît !
+# 14
+le travail | le bureau | l'entreprise | le collègue | le patron | la réunion | l'ordinateur | le téléphone | l'e-mail | le salaire
+Que faites-vous dans la vie ?
+Je travaille dans une banque.
+La réunion commence à neuf heures.
+Je suis occupé aujourd'hui.
+Envoyez-moi un e-mail, s'il vous plaît.
+Je cherche un travail.
+# 15
+l'école | le livre | le stylo | le papier | la leçon | l'examen | la question | la réponse | le dictionnaire | apprendre
+J'apprends le français.
+Que veut dire ce mot ?
+Comment dit-on ça en français ?
+J'ai une question.
+L'examen est difficile.
+Répétez, s'il vous plaît.
+# 16
+la musique | le film | le sport | le football | nager | danser | chanter | la photo | le jeu | voyager
+Quels sont vos loisirs ?
+J'aime regarder des films.
+Je ne sais pas nager.
+Je joue au football le week-end.
+Voulez-vous danser ?
+J'aime beaucoup voyager.
+# 17
+le chien | le chat | l'oiseau | le cheval | l'arbre | la fleur | la montagne | la mer | la rivière | le ciel
+J'ai un chien.
+Il y a un oiseau dans l'arbre.
+La mer est belle.
+Ces fleurs sont pour vous.
+Les chats n'aiment pas l'eau.
+Allons à la montagne.
+# 18
+heureux | triste | fatigué | en colère | la peur | l'amour | le sourire | inquiet | surpris | ennuyeux
+Je suis heureux.
+Pourquoi êtes-vous triste ?
+Je suis fatigué et je veux dormir.
+Ne vous inquiétez pas.
+Tu me manques.
+Il est en colère parce que j'étais en retard.
+# 19
+le passeport | la valise | l'avion | la carte | la plage | le musée | la réservation | le touriste | le départ | l'arrivée
+J'ai réservé une chambre.
+À quelle heure est le petit-déjeuner ?
+Le vol est retardé.
+Mes bagages sont perdus.
+Pouvez-vous me prendre en photo ?
+Je reste trois nuits.
+# 20
+le restaurant | le petit-déjeuner | le déjeuner | le dîner | le sel | le sucre | la soupe | les légumes | le fromage | le vin
+Je voudrais une table pour deux.
+Que recommandez-vous ?
+La soupe est trop salée.
+Je suis végétarien.
+Une autre bière, s'il vous plaît.
+Est-ce que ça contient des noix ?
+# 21
+le portable | internet | le mot de passe | le site web | le message | les nouvelles | la batterie | l'écran | l'application | la vidéo
+Quel est le mot de passe du Wi-Fi ?
+Je n'ai plus de batterie.
+Je vous enverrai un message.
+Avez-vous vu les nouvelles ?
+Ce site web est utile.
+Internet ne marche pas.
+# 22
+commencer | finir | se souvenir | oublier | décider | le projet | déjà | jamais | toujours | parfois
+L'année dernière, je suis allé au Japon.
+Avez-vous déjà mangé ?
+Je vais déménager l'année prochaine.
+J'ai oublié son nom.
+Je n'y suis jamais allé.
+Nous nous voyons samedi.
+# 23
+penser | savoir | croire | important | facile | difficile | correct | faux | possible | l'idée
+Je pense que vous avez raison.
+Je ne suis pas d'accord.
+Ça dépend du temps.
+C'est une bonne idée.
+Apprendre une langue prend du temps.
+C'est difficile, mais intéressant.
+# 24
+le monde | la vie | l'avenir | le rêve | la liberté | la paix | l'histoire | la culture | la société | l'environnement
+Mon rêve est de faire le tour du monde.
+Nous devons protéger l'environnement.
+Si j'avais le temps, j'apprendrais plus de langues.
+Chaque culture a sa propre histoire.
+Merci pour votre aide.
+On n'arrête jamais d'apprendre.
+# d1
+Salut ! Je m'appelle Anna. Et toi ?
+Salut, Anna. Je m'appelle Tom.
+Enchantée, Tom. Tu viens d'où ?
+Je viens du Canada. Tu es étudiante ?
+Non, je suis professeure. Tu parles très bien !
+Merci ! J'étudie tous les jours.
+# d2
+Bonjour ! Que désirez-vous ?
+Bonjour. Un café au lait, s'il vous plaît.
+Quelque chose à manger ?
+Oui, une part de gâteau. C'est combien ?
+Ça fait sept euros en tout.
+Voilà. Merci !
+# d3
+Excusez-moi, où est la gare ?
+Allez tout droit, puis tournez à droite.
+C'est loin d'ici ?
+Non, dix minutes à pied.
+Est-ce qu'il y a un bus ?
+Oui, le bus numéro cinq. L'arrêt est là-bas.
+# d4
+Bonjour, je peux vous aider ?
+Je cherche une chemise blanche.
+Que pensez-vous de celle-ci ?
+Elle est jolie. Je peux l'essayer ?
+Bien sûr. La cabine d'essayage est à gauche.
+Elle me va bien. Je la prends.
+# d5
+Qu'est-ce qui ne va pas ?
+J'ai mal à la tête et de la fièvre.
+Depuis quand ?
+Depuis hier.
+Prenez ce médicament deux fois par jour et buvez beaucoup d'eau.
+Merci, docteur.
+# d6
+Tu es libre samedi ?
+Oui, pourquoi ?
+Allons au cinéma !
+Bonne idée ! À quelle heure ?
+À sept heures du soir, devant le cinéma.
+D'accord, à samedi !
+# d7
+Bonsoir. Avez-vous une réservation ?
+Oui, une chambre simple pour deux nuits.
+Votre passeport, s'il vous plaît.
+Le voici. Le petit-déjeuner est compris ?
+Oui, de sept heures à dix heures du matin.
+Parfait. Quel est le mot de passe du Wi-Fi ?
+# d8
+Pourquoi apprends-tu le français ?
+Parce que je veux travailler à l'étranger.
+C'est difficile ?
+Parfois, mais j'aime beaucoup ça.
+Que veux-tu faire plus tard ?
+Je veux voyager dans le monde entier et me faire de nouveaux amis.
+@@sounds
+[元音 | Vowels | u 是先发“衣”再把嘴唇收圆；ou 才是“乌”。 | For u say "ee" and round your lips. The spelling ou is the plain "oo".]
+u | y | tu | 你 | you
+ou | u | vous | 您 | you (polite)
+é | e | café | 咖啡 | coffee
+è, ê, ai | ɛ | mère | 妈妈 | mother
+eu | ø | deux | 二 | two
+œu | œ | sœur | 姐妹 | sister
+oi | wa | trois | 三 | three
+au, eau | o | eau | 水 | water
+[鼻化元音 | Nasal vowels | 气流从鼻子出来，后面的 n、m 不单独发音。 | Air goes through the nose and the n or m itself is not pronounced.]
+an, en | ɑ̃ | enfant | 孩子 | child
+on | ɔ̃ | bon | 好 | good
+in, ain | ɛ̃ | pain | 面包 | bread
+un | œ̃ | un | 一 | one
+[辅音 | Consonants | r 在喉咙后部摩擦；h 从不发音。 | The r is a soft friction at the back of the throat. The h is never pronounced.]
+r | ʁ | rue | 街道 | street
+j | ʒ | jour | 天 | day
+ch | ʃ | chat | 猫 | cat
+gn | ɲ | montagne | 山 | mountain
+ç | s | leçon | 课 | lesson
+ill | j | famille | 家庭 | family
+qu | k | quatre | 四 | four
+h | – | hôtel | 酒店 | hotel
+[词尾与联诵 | Endings and liaison | 词尾的 e、s、t、d、x 通常不读；后一个词以元音开头时会连起来。 | Final e, s, t, d and x are usually silent, but wake up before a vowel.]
+-s | – | trois | 三 | three
+-t | – | petit | 小的 | small
+s‿ | z | les amis | 朋友们 | the friends
+@@grammar
+## 2 | être：我是，你是 | The verb être, to be
+je *suis*，tu *es*，il/elle *est*，nous *sommes*，vous *êtes*，ils/elles *sont*。说职业时不加冠词。
+je *suis*, tu *es*, il/elle *est*, nous *sommes*, vous *êtes*, ils/elles *sont*. Professions take no article.
+- Elle est professeure. | 她是老师。 | She is a teacher.
+- Nous sommes amis. | 我们是朋友。 | We are friends.
+## 3 | avoir：有 | The verb avoir, to have
+j'*ai*，tu *as*，il/elle *a*，nous *avons*，vous *avez*，ils/elles *ont*。年龄、饿、渴、疼都用 avoir。
+j'*ai*, tu *as*, il/elle *a*, nous *avons*, vous *avez*, ils/elles *ont*. Age, hunger, thirst and pain also use avoir.
+- J'ai faim. | 我饿了。 | I am hungry.
+- Il a dix ans. | 他十岁。 | He is ten years old.
+## 4 | 冠词：le、un、du | Articles: le, un, du
+每个名词分阳性和阴性。特指用 *le / la / les*，不特指用 *un / une / des*，不可数的一部分用 *du / de la*。否定后都变成 *de*。
+Every noun is masculine or feminine. *le/la/les* is "the", *un/une/des* is "a, some", and *du/de la* is an uncounted amount. After a negative they all become *de*.
+- Je mange du pain. | 我吃面包。 | I'm eating some bread.
+- Je n'ai pas de voiture. | 我没有车。 | I don't have a car.
+## 5 | 否定：ne … pas | Saying no with ne … pas
+*ne* 和 *pas* 把动词夹在中间。口语里常把 ne 省掉。
+Put *ne* before the verb and *pas* after it. In casual speech the ne often disappears.
+- Je ne sais pas. | 我不知道。 | I don't know.
+## 7 | -er 动词变位 | Regular -er verbs
+去掉 -er，加 *-e, -es, -e, -ons, -ez, -ent*。其中 -e、-es、-ent 都不发音，听起来一样。
+Drop -er and add *-e, -es, -e, -ons, -ez, -ent*. The endings -e, -es and -ent are silent and sound the same.
+- Nous parlons français. | 我们说法语。 | We speak French.
+- Ils habitent à Paris. | 他们住在巴黎。 | They live in Paris.
+## 8 | 形容词的位置和性数 | Adjectives agree
+形容词要和名词保持性数一致：阴性加 *-e*，复数加 *-s*。多数放在名词后面，grand、petit、beau、bon 等常用词放前面。
+Add *-e* for feminine and *-s* for plural. Most adjectives follow the noun; common short ones such as grand, petit, beau and bon go before it.
+- une petite maison blanche | 一座白色的小房子 | a small white house
+## 10 | 三种提问方式 | Three ways to ask
+语调上扬：Tu viens ? 加 *est-ce que*：Est-ce que tu viens ? 主谓倒装：Viens-tu ? 越往后越正式。
+Raise your voice: Tu viens ? Add *est-ce que*. Or swap verb and subject: Viens-tu ? Each is more formal than the last.
+- Est-ce que vous parlez anglais ? | 您说英语吗？ | Do you speak English?
+## 12 | 最近将来：aller + 动词 | The near future
+*vais, vas, va, allons, allez, vont* 加动词原形，表示马上或打算要做的事。
+Use *vais, vas, va, allons, allez, vont* plus an infinitive for what is about to happen.
+- Je vais manger. | 我要去吃饭了。 | I'm going to eat.
+## 16 | savoir、pouvoir、vouloir | Know how, can, want
+*savoir* + 原形表示学会的技能；*pouvoir* 表示能力或许可；*vouloir* 表示想要，礼貌地说 je voudrais。
+*savoir* + infinitive is a learned skill, *pouvoir* is ability or permission, *vouloir* is want. The polite form is je voudrais.
+- Je sais conduire. | 我会开车。 | I know how to drive.
+- Je peux entrer ? | 我可以进来吗？ | May I come in?
+## 20 | 比较：plus、moins、aussi … que | Comparing
+*plus* … que 更，*moins* … que 不如，*aussi* … que 一样。bon 的比较级是 *meilleur*。
+*plus* … que more, *moins* … que less, *aussi* … que as. Good becomes *meilleur*.
+- Le train est plus rapide que le bus. | 火车比公交车快。 | The train is faster than the bus.
+## 22 | 复合过去时 | The passé composé
+*avoir* 现在时 + 过去分词。aller、venir、partir 等移动动词和自反动词用 *être*，这时分词要和主语一致。
+*avoir* + past participle. Verbs of movement such as aller, venir and partir, and reflexive verbs, take *être* and agree with the subject.
+- J'ai mangé une pomme. | 我吃了一个苹果。 | I ate an apple.
+- Elle est partie hier. | 她昨天走了。 | She left yesterday.
+## 24 | si 引导的假设 | Imagining with si
+与现实相反：*si* + 未完成过去时，主句用条件式。si 后面不用条件式。
+For an unreal present use *si* + imperfect, then the conditional. Never put the conditional after si.
+- Si j'étais riche, je voyagerais. | 如果我有钱，我就去旅行。 | If I were rich, I would travel.

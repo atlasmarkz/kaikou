@@ -1,0 +1,64 @@
+@@units
+# 1
+saluton | bonan matenon | bonan vesperon | ĝis revido | dankon | nedankinde | bonvolu | pardonon | jes | ne
+Kiel vi fartas?
+Mi fartas bone, dankon.
+Kiel vi nomiĝas?
+Mi nomiĝas Anna.
+Mi ĝojas renkonti vin.
+Ĝis morgaŭ!
+# 2
+mi | vi | li | ŝi | amiko | studento | instruisto | nomo | lando | lingvo
+Mi estas studento.
+Li estas mia amiko.
+De kie vi venas?
+Mi venas el Ĉinio.
+Mi iomete parolas Esperanton.
+Mi ne komprenas.
+# 3
+unu | du | tri | kvar | kvin | ses | sep | ok | naŭ | dek
+Kiom tio kostas?
+Ĝi estas tro multekosta.
+Mi ŝatus du.
+Mi havas tri amikojn.
+Mi havas dudek jarojn.
+Estas la kvina horo.
+# 4
+akvo | kafo | teo | pano | rizo | viando | fiŝo | frukto | ovo | lakto
+Mi volas trinki akvon.
+Unu kafon, mi petas.
+Mi ne manĝas viandon.
+Ĉi tio estas bongusta.
+La menuon, mi petas.
+La kalkulon, mi petas.
+# 5
+stacidomo | flughaveno | hotelo | necesejo | strato | maldekstre | dekstre | trajno | buso | bileto
+Kie estas la necesejo?
+Kie estas la stacidomo?
+Turnu maldekstren, mi petas.
+Mi ŝatus unu bileton.
+Ĉu ĝi estas malproksime de ĉi tie?
+Mi perdiĝis.
+@@sounds
+[要点 | Key sounds | 一个字母一个音，重音总在倒数第二音节。 | One letter, one sound. Stress is always on the second-to-last syllable.]
+ĉ | tʃ | ĉokolado | 巧克力 | chocolate
+ĝ | dʒ | ĝardeno | 花园 | garden
+ĥ | x | ĥoro | 合唱团 | choir
+ĵ | ʒ | ĵurnalo | 报纸 | newspaper
+ŝ | ʃ | ŝuo | 鞋 | shoe
+ŭ | w | antaŭ | 在……之前 | before
+c | ts | cent | 一百 | hundred
+j | j | jes | 是 | yes
+@@grammar
+## 2 | 词尾说明词性 | Endings show the part of speech
+名词 *-o*，形容词 *-a*，副词 *-e*，动词原形 *-i*。
+Nouns end in *-o*, adjectives in *-a*, adverbs in *-e*, infinitives in *-i*.
+- rapida trajno | 快的火车 | a fast train
+## 3 | 时态只有一套 | One set of tenses
+现在 *-as*，过去 *-is*，将来 *-os*，所有人称相同，没有例外。
+Present *-as*, past *-is*, future *-os*, the same for everyone, with no exceptions.
+- Mi manĝis. | 我吃了。 | I ate.
+## 4 | 宾语加 -n，复数加 -j | -n for objects, -j for plurals
+宾语 akvo → akvo*n*，复数 amiko → amiko*j*，两者可以叠加：amiko*jn*。
+Object akvo, akvo*n*; plural amiko, amiko*j*; both together, amiko*jn*.
+- Mi legas librojn. | 我读书。 | I read books.

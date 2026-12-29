@@ -1,0 +1,67 @@
+@@units
+# 1
+سلام = salām | صبح بخیر = sobh bekheyr | عصر بخیر = asr bekheyr | خداحافظ = khodāhāfez | ممنون = mamnun | خواهش می‌کنم = khāhesh mikonam | لطفاً = lotfan | ببخشید = bebakhshid | بله = bale | نه = na
+حال شما چطور است؟ = hāl-e shomā chetor ast?
+خوبم، ممنون. = khubam, mamnun.
+اسم شما چیست؟ = esm-e shomā chist?
+اسم من آنا است. = esm-e man Ānā ast.
+از آشنایی با شما خوشوقتم. = az āshnāyi bā shomā khoshvaghtam.
+فردا می‌بینمت! = fardā mibinamet!
+# 2
+من = man | تو = to | او = u | او = u | دوست = dust | دانشجو = dāneshju | معلم = mo'allem | اسم = esm | کشور = keshvar | زبان = zabān
+من دانشجو هستم. = man dāneshju hastam.
+او دوست من است. = u dust-e man ast.
+شما اهل کجا هستید؟ = shomā ahl-e kojā hastid?
+من اهل چین هستم. = man ahl-e chin hastam.
+من کمی فارسی صحبت می‌کنم. = man kami fārsi sohbat mikonam.
+نمی‌فهمم. = nemifahmam.
+# 3
+یک = yek | دو = do | سه = se | چهار = chahār | پنج = panj | شش = shesh | هفت = haft | هشت = hasht | نه = noh | ده = dah
+این چند است؟ = in chand ast?
+خیلی گران است. = kheyli gerān ast.
+دو تا می‌خواهم. = do tā mikhāham.
+من سه دوست دارم. = man se dust dāram.
+من بیست سال دارم. = man bist sāl dāram.
+ساعت پنج است. = sā'at panj ast.
+# 4
+آب = āb | قهوه = ghahve | چای = chāy | نان = nān | برنج = berenj | گوشت = gusht | ماهی = māhi | میوه = mive | تخم مرغ = tokhm-e morgh | شیر = shir
+می‌خواهم آب بنوشم. = mikhāham āb benusham.
+یک قهوه لطفاً. = yek ghahve lotfan.
+من گوشت نمی‌خورم. = man gusht nemikhoram.
+این خوشمزه است. = in khoshmaze ast.
+منو لطفاً. = meno lotfan.
+صورتحساب لطفاً. = surat-hesāb lotfan.
+# 5
+ایستگاه = istgāh | فرودگاه = forudgāh | هتل = hotel | دستشویی = dastshuyi | خیابان = khiyābān | چپ = chap | راست = rāst | قطار = ghatār | اتوبوس = otobus | بلیت = belit
+دستشویی کجاست؟ = dastshuyi kojāst?
+ایستگاه کجاست؟ = istgāh kojāst?
+لطفاً به چپ بپیچید. = lotfan be chap bepichid.
+یک بلیت می‌خواهم. = yek belit mikhāham.
+از اینجا دور است؟ = az injā dur ast?
+من گم شده‌ام. = man gom shode'am.
+@@sounds
+[波斯语自己的字母 | Letters Persian added | 在阿拉伯字母之外增加了四个。 | Four letters beyond the Arabic alphabet.]
+پ | p | پدر | 爸爸 | father
+چ | ch | چای | 茶 | tea
+ژ | zh | ژاله | 露水 | dew
+گ | g | گل | 花 | flower
+[要点 | Key sounds | 元音 a 与 ā 要分清，ā 靠后且圆。س ص ث 都读 s，ز ذ ض ظ 都读 z。 | Keep a and ā apart: ā is long and further back. س ص ث are all s, and ز ذ ض ظ are all z.]
+آ | ā | آب | 水 | water
+خ | kh | خانه | 房子 | house
+ق، غ | gh | قهوه | 咖啡 | coffee
+ش | sh | شب | 夜晚 | night
+و | v / u / o | دوست | 朋友 | friend
+ی | y / i | سیب | 苹果 | apple
+@@grammar
+## 2 | 用 -e 连接（ezafe） | Linking with -e
+名词和修饰语之间读一个 *-e*，通常不写出来：اسم من 读 esm-*e* man。
+A spoken *-e* links a noun to what describes it, usually unwritten: اسم من is esm-*e* man.
+- کتاب خوب = ketāb-e khub | 好书 | a good book
+## 4 | 动词在句尾 | The verb comes last
+现在时：*می* + 词干 + 人称词尾。否定把 می 变成 *نمی*。
+Present: *می* + stem + personal ending. For the negative *می* becomes *نمی*.
+- من چای می‌خورم. = man chāy mikhoram. | 我喝茶。 | I drink tea.
+## 5 | 没有性的区别 | No gender
+他和她都是 *او*，名词和形容词也不分性。
+He and she are both *او*, and nouns and adjectives have no gender.
+- او معلم است. = u mo'allem ast. | 他（她）是老师。 | He or she is a teacher.

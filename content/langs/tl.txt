@@ -1,0 +1,64 @@
+@@units
+# 1
+kumusta | magandang umaga | magandang gabi | paalam | salamat | walang anuman | pakiusap | pasensya na | oo | hindi
+Kumusta ka?
+Mabuti naman, salamat.
+Ano ang pangalan mo?
+Ako si Anna.
+Ikinagagalak kitang makilala.
+Hanggang bukas!
+# 2
+ako | ikaw | siya | siya | kaibigan | estudyante | guro | pangalan | bansa | wika
+Estudyante ako.
+Kaibigan ko siya.
+Taga-saan ka?
+Taga-Tsina ako.
+Marunong ako ng kaunting Filipino.
+Hindi ko naiintindihan.
+# 3
+isa | dalawa | tatlo | apat | lima | anim | pito | walo | siyam | sampu
+Magkano ito?
+Masyadong mahal.
+Gusto ko ng dalawa.
+May tatlo akong kaibigan.
+Dalawampung taong gulang ako.
+Alas singko na.
+# 4
+tubig | kape | tsaa | tinapay | kanin | karne | isda | prutas | itlog | gatas
+Gusto kong uminom ng tubig.
+Isang kape, please.
+Hindi ako kumakain ng karne.
+Masarap ito.
+Pahingi po ng menu.
+Pahingi po ng bill.
+# 5
+istasyon | paliparan | hotel | banyo | kalye | kaliwa | kanan | tren | bus | tiket
+Nasaan ang banyo?
+Nasaan ang istasyon?
+Kumaliwa po kayo.
+Gusto ko ng isang tiket.
+Malayo ba ito mula rito?
+Naliligaw ako.
+@@sounds
+[要点 | Key sounds | 重音位置会改变词义；ng 单独成词时读 nang。 | Stress can change meaning. The little word ng is said nang.]
+ng | ŋ | ngipin | 牙齿 | tooth
+mga | maˈŋa | mga | 复数标记 | plural marker
+ng | naŋ | ng | 的 | of
+r | ɾ | araw | 太阳，天 | sun, day
+ts | tʃ | tsaa | 茶 | tea
+ay | aɪ | bahay | 房子 | house
+aw | aʊ | ikaw | 你 | you
+' | ʔ | baba | 下来 | to go down
+@@grammar
+## 2 | 谓语在前 | The predicate comes first
+先说内容，再说主语：Estudyante *ako*（学生 我）。
+Say what something is, then who: Estudyante *ako*, "student I".
+- Maganda ang bahay. | 房子很漂亮。 | The house is beautiful.
+## 4 | po 和 opo | Politeness with po
+对长辈和陌生人加 *po*，“是”说成 *opo*。
+Add *po* for elders and strangers, and say *opo* for yes.
+- Salamat po. | 谢谢您。 | Thank you. (polite)
+## 5 | ang、ng、sa | Three small markers
+*ang* 标主题，*ng* 标宾语或所属，*sa* 标地点。人名前用 *si*。
+*ang* marks the topic, *ng* the object or owner, *sa* the place. Personal names take *si*.
+- Nasa bahay si Anna. | 安娜在家。 | Anna is at home.

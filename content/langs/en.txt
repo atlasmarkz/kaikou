@@ -1,0 +1,341 @@
+@@units
+# 1
+hello | good morning | good evening | goodbye | thank you | you're welcome | please | sorry | yes | no
+How are you?
+I'm fine, thank you.
+What's your name?
+My name is Anna.
+Nice to meet you.
+See you tomorrow!
+# 2
+I | you | he | she | friend | student | teacher | name | country | language
+I am a student.
+He is my friend.
+Where are you from?
+I am from China.
+I speak a little English.
+I don't understand.
+# 3
+one | two | three | four | five | six | seven | eight | nine | ten
+How much is this?
+It's too expensive.
+I would like two.
+I have three friends.
+I am twenty years old.
+It's five o'clock.
+# 4
+water | coffee | tea | bread | rice | meat | fish | fruit | egg | milk
+I want to drink water.
+A coffee, please.
+I don't eat meat.
+This is delicious.
+The menu, please.
+The bill, please.
+# 5
+station | airport | hotel | toilet | street | left | right | train | bus | ticket
+Where is the toilet?
+Where is the station?
+Turn left, please.
+I would like one ticket.
+Is it far from here?
+I am lost.
+# 6
+mother | father | brother | sister | son | daughter | child | husband | wife | family
+This is my family.
+I have an older sister.
+My mother is a doctor.
+Do you have children?
+Where do they live?
+I love my family.
+# 7
+today | tomorrow | yesterday | now | morning | night | week | month | year | hour
+What time is it?
+Today is Monday.
+Yesterday I was at home.
+I am free tomorrow.
+I drink coffee every morning.
+What time does the shop open?
+# 8
+red | blue | green | white | black | big | small | new | old | beautiful
+I like blue.
+This house is big.
+My car is new.
+This shirt is too small.
+This city is beautiful.
+What is your favourite colour?
+# 9
+house | room | door | window | table | chair | bed | kitchen | key | lamp
+My room is small.
+The key is on the table.
+Open the door, please.
+The cat is under the chair.
+I live in an apartment.
+Where is the kitchen?
+# 10
+to eat | to drink | to go | to come | to see | to listen | to speak | to read | to write | to sleep
+I read every day.
+She is listening to music.
+Where do you want to go?
+I get up at seven.
+Let's eat together.
+I go to bed late.
+# 11
+shop | market | money | clothes | shoes | shirt | bag | cheap | expensive | to buy
+I want to buy shoes.
+Can I pay by card?
+Do you have a bigger one?
+I'm just looking.
+Can you make it cheaper?
+I'll take this one.
+# 12
+sun | rain | snow | wind | hot | cold | spring | summer | autumn | winter
+What's the weather like today?
+It's hot today.
+It's raining outside.
+I like summer.
+It will snow tomorrow.
+Take an umbrella.
+# 13
+head | hand | foot | eye | stomach | doctor | hospital | medicine | pain | sick
+I have a headache.
+I need a doctor.
+I don't feel well.
+Do you have a fever?
+I am allergic to peanuts.
+Call an ambulance, please!
+# 14
+work | office | company | colleague | boss | meeting | computer | telephone | email | salary
+What do you do for work?
+I work at a bank.
+The meeting starts at nine.
+I am busy today.
+Please send me an email.
+I am looking for a job.
+# 15
+school | book | pen | paper | lesson | exam | question | answer | dictionary | to learn
+I am learning English.
+What does this word mean?
+How do you say this in English?
+I have a question.
+The exam is difficult.
+Please say that again.
+# 16
+music | film | sport | football | to swim | to dance | to sing | photo | game | to travel
+What are your hobbies?
+I like watching films.
+I can't swim.
+I play football at the weekend.
+Do you want to dance?
+I like travelling very much.
+# 17
+dog | cat | bird | horse | tree | flower | mountain | sea | river | sky
+I have a dog.
+There is a bird in the tree.
+The sea is beautiful.
+These flowers are for you.
+Cats don't like water.
+Let's go to the mountains.
+# 18
+happy | sad | tired | angry | fear | love | smile | worried | surprised | boring
+I am happy.
+Why are you sad?
+I am tired and want to sleep.
+Don't worry.
+I miss you.
+He is angry because I was late.
+# 19
+passport | suitcase | plane | map | beach | museum | reservation | tourist | departure | arrival
+I have booked a room.
+What time is breakfast?
+The flight is delayed.
+My luggage is lost.
+Can you take a photo of me?
+I am staying for three nights.
+# 20
+restaurant | breakfast | lunch | dinner | salt | sugar | soup | vegetables | cheese | wine
+I would like a table for two.
+What do you recommend?
+The soup is too salty.
+I am a vegetarian.
+Another beer, please.
+Does it contain nuts?
+# 21
+mobile phone | internet | password | website | message | news | battery | screen | app | video
+What is the Wi-Fi password?
+My phone battery is dead.
+I'll send you a message.
+Have you seen the news?
+This website is useful.
+The internet is not working.
+# 22
+to begin | to finish | to remember | to forget | to decide | plan | already | never | always | sometimes
+Last year I went to Japan.
+Have you already eaten?
+I am going to move next year.
+I forgot his name.
+I have never been there.
+We are meeting on Saturday.
+# 23
+to think | to know | to believe | important | easy | difficult | correct | wrong | possible | idea
+I think you are right.
+I don't agree.
+It depends on the weather.
+That's a good idea.
+Learning a language takes time.
+It's difficult, but interesting.
+# 24
+world | life | future | dream | freedom | peace | history | culture | society | environment
+My dream is to travel around the world.
+We must protect the environment.
+If I had time, I would learn more languages.
+Every culture has its own history.
+Thank you for your help.
+We never stop learning.
+# d1
+Hi! My name is Anna. And you?
+Hello, Anna. My name is Tom.
+Nice to meet you, Tom. Where are you from?
+I'm from Canada. Are you a student?
+No, I'm a teacher. You speak very well!
+Thank you! I study every day.
+# d2
+Good morning! What would you like?
+Good morning. A coffee with milk, please.
+Something to eat?
+Yes, a piece of cake. How much is it?
+That's seven euros in total.
+Here you are. Thank you!
+# d3
+Excuse me, where is the train station?
+Go straight ahead, then turn right.
+Is it far from here?
+No, ten minutes on foot.
+Is there a bus?
+Yes, bus number five. The stop is over there.
+# d4
+Hello, can I help you?
+I'm looking for a white shirt.
+How about this one?
+It's lovely. Can I try it on?
+Of course. The fitting room is on the left.
+It fits well. I'll take it.
+# d5
+What's the matter?
+I have a headache and a fever.
+Since when?
+Since yesterday.
+Take this medicine twice a day and drink a lot of water.
+Thank you, doctor.
+# d6
+Are you free on Saturday?
+Yes, why?
+Let's go to the cinema!
+Good idea! What time?
+At seven in the evening, in front of the cinema.
+All right, see you then!
+# d7
+Good evening. Do you have a reservation?
+Yes, a single room for two nights.
+Your passport, please.
+Here it is. Is breakfast included?
+Yes, from seven to ten in the morning.
+Great. What is the Wi-Fi password?
+# d8
+Why are you learning English?
+Because I want to work abroad.
+Is it difficult?
+Sometimes, but I like it a lot.
+What do you want to do in the future?
+I want to travel around the world and make new friends.
+@@sounds
+[长短元音 | Long and short vowels | 长短不只是时长，嘴型也不同。sheep 嘴角拉开，ship 放松。 | Length and mouth shape both change: spread your lips for sheep, relax for ship.]
+ee | iː | sheep | 绵羊 | 绵羊
+i | ɪ | ship | 船 | 船
+oo | uː | food | 食物 | 食物
+oo | ʊ | book | 书 | 书
+a | æ | cat | 猫 | 猫
+u | ʌ | cup | 杯子 | 杯子
+ar | ɑːr | car | 汽车 | 汽车
+or | ɔːr | door | 门 | 门
+er | ɜːr | bird | 鸟 | 鸟
+a | ə | about | 关于 | 关于
+[双元音 | Diphthongs | 从一个音滑到另一个音，不要读成两个字。 | Glide from one vowel to the next in a single beat.]
+a_e | eɪ | name | 名字 | 名字
+i_e | aɪ | time | 时间 | 时间
+o_e | oʊ | home | 家 | 家
+ou | aʊ | house | 房子 | 房子
+oy | ɔɪ | boy | 男孩 | 男孩
+[中文里没有的辅音 | Consonants Chinese does not have | th 要把舌尖放在牙齿之间；v 用上牙轻咬下唇，和 w 分开。 | For th, the tongue tip goes between the teeth. For v, the upper teeth touch the lower lip.]
+th | θ | think | 想 | 想
+th | ð | this | 这个 | 这个
+v | v | very | 非常 | 非常
+w | w | water | 水 | 水
+r | r | red | 红色 | 红色
+l | l | milk | 牛奶 | 牛奶
+z | z | zoo | 动物园 | 动物园
+sh | ʃ | she | 她 | 她
+ng | ŋ | sing | 唱歌 | 唱歌
+[不发音的字母 | Silent letters | 这些字母写出来但不读。 | Written but not spoken.]
+k | – | know | 知道 | 知道
+w | – | write | 写 | 写
+b | – | climb | 爬 | 爬
+gh | – | night | 夜晚 | 夜晚
+@@grammar
+## 2 | be 动词：am / is / are | The verb be
+“是”在英语里随主语变化：I *am*，he / she / it *is*，you / we / they *are*。口语里常缩写成 I'm、he's、they're。否定直接加 not：I'm not、he isn't。
+*Be* changes with the subject: I *am*, he/she/it *is*, you/we/they *are*. In speech it contracts: I'm, he's, they're. Add not for the negative.
+- They are teachers. | 他们是老师。 | 他们是老师。
+- She isn't a student. | 她不是学生。 | 她不是学生。
+## 4 | 可数与不可数，a / an | Countable nouns and a / an
+单数可数名词前面必须有限定词：*a* cup，*an* egg（元音音素开头用 an）。water、rice、bread、money 不可数，不加 a，也没有复数，用 a glass of、some 来数。
+A singular countable noun needs a determiner: *a* cup, *an* egg. Water, rice, bread and money are uncountable: use some, or a glass of.
+- I'd like an egg and some bread. | 我想要一个鸡蛋和一些面包。 | 我想要一个鸡蛋和一些面包。
+- A glass of water, please. | 请给我一杯水。 | 请给我一杯水。
+## 5 | the 与 a | the and a
+第一次提到、不特指用 a；双方都知道是哪一个用 the。中文没有冠词，最容易漏掉。检查方法：能说“那个”吗？能就用 the。
+Use a for something new or not specific; use the when both people know which one.
+- I see a hotel. The hotel is new. | 我看到一家酒店。那家酒店是新的。 | 我看到一家酒店。那家酒店是新的。
+## 7 | 一般现在时与第三人称 -s | Present simple
+习惯和事实用动词原形。主语是 he / she / it 时加 *-s*：she work*s*。疑问和否定用 do / does，这时动词变回原形：Does she work?
+Use the base verb for habits and facts. With he/she/it add *-s*. Questions and negatives use do/does with the base verb.
+- My father drinks tea every day. | 我爸爸每天喝茶。 | 我爸爸每天喝茶。
+- Does the train stop here? | 火车在这里停吗？ | 火车在这里停吗？
+## 9 | 时间和地点介词 in / on / at | in, on, at
+从大到小：*in* 用于月、年、城市、房间内；*on* 用于某一天、某个表面；*at* 用于几点、某个具体地点。
+From large to small: *in* for months, years, cities, rooms; *on* for days and surfaces; *at* for clock times and exact places.
+- The meeting is on Monday at nine. | 会议在星期一九点。 | 会议在星期一九点。
+- My phone is in my bag. | 我的手机在包里。 | 我的手机在包里。
+## 10 | 现在进行时 | Present continuous
+此刻正在发生：am / is / are + 动词*-ing*。也可以表示已安排好的近期计划。know、like、want 这类状态动词一般不用进行时。
+For actions happening now: am/is/are + verb*-ing*. It also covers arranged plans. State verbs such as know, like and want rarely take it.
+- I'm cooking dinner. | 我正在做晚饭。 | 我正在做晚饭。
+- We're leaving tomorrow. | 我们明天走。 | 我们明天走。
+## 12 | 将来：will 与 be going to | will and be going to
+当场决定或预测用 *will*；已有打算用 *be going to*。
+Use *will* for a decision made now or a prediction, *be going to* for an existing plan.
+- I'll help you. | 我来帮你。 | 我来帮你。
+- She's going to buy a car. | 她打算买一辆车。 | 她打算买一辆车。
+## 16 | to do 还是 doing | Infinitive or -ing
+want、need、decide、hope 后接 *to do*；enjoy、finish、mind 后接 *-ing*；like、love 两种都可以。介词后面一定用 -ing。
+Want, need, decide and hope take *to do*. Enjoy, finish and mind take *-ing*. Like and love take either. After a preposition always use -ing.
+- I enjoy reading. | 我喜欢读书。 | 我喜欢读书。
+- He decided to stay. | 他决定留下。 | 他决定留下。
+## 20 | 比较级与最高级 | Comparing things
+短词加 *-er / -est*：small, smaller, the smallest。长词用 *more / most*：more expensive。不规则：good, better, best；bad, worse, worst。
+Short words add *-er/-est*, long words use *more/most*. Irregular: good, better, best; bad, worse, worst.
+- This room is bigger than mine. | 这个房间比我的大。 | 这个房间比我的大。
+- It's the best soup here. | 这是这里最好的汤。 | 这是这里最好的汤。
+## 22 | 过去时与现在完成时 | Past simple and present perfect
+有明确的过去时间用过去时：I *went* yesterday。强调经历或对现在的影响、不说具体时间，用 have / has + 过去分词：I *have been* there。
+With a finished time use the past simple. For experience or a present result with no stated time, use have/has + past participle.
+- I saw him last week. | 我上周见到他了。 | 我上周见到他了。
+- I've lost my key. | 我把钥匙丢了（现在还没找到）。 | 我把钥匙丢了（现在还没找到）。
+## 23 | 用 that 说出想法 | Reporting thoughts with that
+think、know、believe 后面可以直接接一个完整的句子，that 常省略。否定习惯放在前面：I *don't think* it's true，而不是 I think it's not true。
+Think, know and believe can be followed by a whole sentence; that is often dropped. The negative usually goes on think: I don't think it's true.
+- I don't think he knows. | 我觉得他不知道。 | 我觉得他不知道。
+## 24 | 假设：if 从句 | Conditionals
+可能发生：If + 现在时，will。与现在事实相反：If + 过去时，*would*。if 从句里不用 will。
+Real possibility: if + present, will. Imagined present: if + past, *would*. Do not put will in the if part.
+- If it rains, we'll stay at home. | 如果下雨，我们就待在家。 | 如果下雨，我们就待在家。
+- If I were you, I would call her. | 如果我是你，我会给她打电话。 | 如果我是你，我会给她打电话。

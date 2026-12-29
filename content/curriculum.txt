@@ -1,0 +1,495 @@
+## 1 | 打招呼 | Greetings | 👋
+w 你好 | hello | 👋
+w 早上好 | good morning | 🌅
+w 晚上好 | good evening | 🌆
+w 再见 | goodbye
+w 谢谢 | thank you | 🙏
+w 不客气 | you're welcome
+w 请 | please
+w 对不起 | sorry
+w 是，对 | yes | ✅
+w 不，不是 | no | ❌
+s 你好吗？ | How are you?
+s 我很好，谢谢。 | I'm fine, thank you.
+s 你叫什么名字？ | What's your name?
+s 我叫安娜。 | My name is Anna.
+s 很高兴认识你。 | Nice to meet you.
+s 明天见！ | See you tomorrow!
+
+## 2 | 介绍自己 | About me | 🙋
+w 我 | I
+w 你 | you
+w 他 | he
+w 她 | she
+w 朋友 | friend | 🤝
+w 学生 | student | 🧑‍🎓
+w 老师 | teacher | 🧑‍🏫
+w 名字 | name | 📛
+w 国家 | country | 🗺️
+w 语言 | language | 🗣️
+s 我是学生。 | I am a student.
+s 他是我的朋友。 | He is my friend.
+s 你是哪里人？ | Where are you from?
+s 我来自中国。 | I am from China.
+s 我会说一点{L}。 | I speak a little {L}.
+s 我听不懂。 | I don't understand.
+
+## 3 | 数字与价钱 | Numbers and prices | 🔢
+w 一 | one | 1️⃣
+w 二 | two | 2️⃣
+w 三 | three | 3️⃣
+w 四 | four | 4️⃣
+w 五 | five | 5️⃣
+w 六 | six | 6️⃣
+w 七 | seven | 7️⃣
+w 八 | eight | 8️⃣
+w 九 | nine | 9️⃣
+w 十 | ten | 🔟
+s 这个多少钱？ | How much is this?
+s 太贵了。 | It's too expensive.
+s 我要两个。 | I would like two.
+s 我有三个朋友。 | I have three friends.
+s 我二十岁。 | I am twenty years old.
+s 现在五点。 | It's five o'clock.
+
+## 4 | 吃喝 | Food and drink | 🍞
+w 水 | water | 💧
+w 咖啡 | coffee | ☕
+w 茶 | tea | 🍵
+w 面包 | bread | 🍞
+w 米饭 | rice | 🍚
+w 肉 | meat | 🥩
+w 鱼 | fish | 🐟
+w 水果 | fruit | 🍎
+w 鸡蛋 | egg | 🥚
+w 牛奶 | milk | 🥛
+s 我想喝水。 | I want to drink water.
+s 请给我一杯咖啡。 | A coffee, please.
+s 我不吃肉。 | I don't eat meat.
+s 这个很好吃。 | This is delicious.
+s 请给我菜单。 | The menu, please.
+s 请结账。 | The bill, please.
+
+## 5 | 问路 | Getting around | 🧭
+w 车站 | station | 🚉
+w 机场 | airport | 🛫
+w 酒店 | hotel | 🏨
+w 厕所 | toilet | 🚻
+w 街道 | street | 🛣️
+w 左 | left | ⬅️
+w 右 | right | ➡️
+w 火车 | train | 🚆
+w 公交车 | bus | 🚌
+w 票 | ticket | 🎫
+s 厕所在哪里？ | Where is the toilet?
+s 车站在哪里？ | Where is the station?
+s 请向左转。 | Turn left, please.
+s 我要一张票。 | I would like one ticket.
+s 离这里远吗？ | Is it far from here?
+s 我迷路了。 | I am lost.
+
+## 6 | 家人 | Family | 👨‍👩‍👧
+w 妈妈 | mother | 👩
+w 爸爸 | father | 👨
+w 兄弟 | brother
+w 姐妹 | sister
+w 儿子 | son | 👦
+w 女儿 | daughter | 👧
+w 孩子 | child | 🧒
+w 丈夫 | husband
+w 妻子 | wife
+w 家庭 | family | 👨‍👩‍👧
+s 这是我的家人。 | This is my family.
+s 我有一个姐姐。 | I have an older sister.
+s 我妈妈是医生。 | My mother is a doctor.
+s 你有孩子吗？ | Do you have children?
+s 他们住在哪里？ | Where do they live?
+s 我爱我的家人。 | I love my family.
+
+## 7 | 时间 | Days and time | 🕐
+w 今天 | today
+w 明天 | tomorrow
+w 昨天 | yesterday
+w 现在 | now
+w 早上 | morning | 🌅
+w 夜晚 | night | 🌙
+w 星期 | week
+w 月份 | month | 🗓️
+w 年 | year
+w 小时 | hour | ⏳
+s 现在几点？ | What time is it?
+s 今天是星期一。 | Today is Monday.
+s 昨天我在家。 | Yesterday I was at home.
+s 我明天有空。 | I am free tomorrow.
+s 我每天早上喝咖啡。 | I drink coffee every morning.
+s 商店几点开门？ | What time does the shop open?
+
+## 8 | 颜色与外形 | Colours and looks | 🎨
+w 红色的 | red | 🟥
+w 蓝色的 | blue | 🟦
+w 绿色的 | green | 🟩
+w 白色的 | white | ⬜
+w 黑色的 | black | ⬛
+w 大的 | big | 🐘
+w 小的 | small | 🐜
+w 新的 | new
+w 旧的 | old (not new)
+w 漂亮的 | beautiful
+s 我喜欢蓝色。 | I like blue.
+s 这座房子很大。 | This house is big.
+s 我的车是新的。 | My car is new.
+s 这件衬衫太小了。 | This shirt is too small.
+s 这座城市很漂亮。 | This city is beautiful.
+s 你最喜欢什么颜色？ | What is your favourite colour?
+
+## 9 | 家里 | At home | 🏠
+w 房子 | house | 🏠
+w 房间 | room
+w 门 | door | 🚪
+w 窗户 | window | 🪟
+w 桌子 | table
+w 椅子 | chair | 🪑
+w 床 | bed | 🛏️
+w 厨房 | kitchen | 🍳
+w 钥匙 | key | 🔑
+w 灯 | lamp | 💡
+s 我的房间很小。 | My room is small.
+s 钥匙在桌子上。 | The key is on the table.
+s 请开门。 | Open the door, please.
+s 猫在椅子下面。 | The cat is under the chair.
+s 我住在公寓里。 | I live in an apartment.
+s 厨房在哪里？ | Where is the kitchen?
+
+## 10 | 日常动作 | Everyday verbs | 🏃
+w 吃 | to eat | 🍽️
+w 喝 | to drink | 🥤
+w 去 | to go
+w 来 | to come
+w 看见 | to see | 👀
+w 听 | to listen | 👂
+w 说话 | to speak | 💬
+w 阅读 | to read | 📖
+w 写 | to write | ✍️
+w 睡觉 | to sleep | 😴
+s 我每天读书。 | I read every day.
+s 她在听音乐。 | She is listening to music.
+s 你想去哪里？ | Where do you want to go?
+s 我七点起床。 | I get up at seven.
+s 我们一起吃饭吧。 | Let's eat together.
+s 我睡得很晚。 | I go to bed late.
+
+## 11 | 购物 | Shopping | 🛍️
+w 商店 | shop | 🏪
+w 市场 | market
+w 钱 | money | 💵
+w 衣服 | clothes | 👚
+w 鞋子 | shoes | 👞
+w 衬衫 | shirt | 👔
+w 包 | bag | 👜
+w 便宜的 | cheap
+w 贵的 | expensive | 💎
+w 买 | to buy | 🛒
+s 我想买鞋子。 | I want to buy shoes.
+s 可以刷卡吗？ | Can I pay by card?
+s 有大一点的吗？ | Do you have a bigger one?
+s 我只是看看。 | I'm just looking.
+s 可以便宜一点吗？ | Can you make it cheaper?
+s 我要这个。 | I'll take this one.
+
+## 12 | 天气与季节 | Weather and seasons | ⛅
+w 太阳 | sun | ☀️
+w 雨 | rain | 🌧️
+w 雪 | snow | ❄️
+w 风 | wind | 🌬️
+w 热的 | hot | 🥵
+w 冷的 | cold | 🥶
+w 春天 | spring | 🌸
+w 夏天 | summer | 🏖️
+w 秋天 | autumn | 🍂
+w 冬天 | winter | ⛄
+s 今天天气怎么样？ | What's the weather like today?
+s 今天很热。 | It's hot today.
+s 外面在下雨。 | It's raining outside.
+s 我喜欢夏天。 | I like summer.
+s 明天会下雪。 | It will snow tomorrow.
+s 带上雨伞。 | Take an umbrella.
+
+## 13 | 身体与健康 | Body and health | 🩺
+w 头 | head
+w 手 | hand | ✋
+w 脚 | foot | 🦶
+w 眼睛 | eye | 👁️
+w 肚子 | stomach
+w 医生 | doctor | 🧑‍⚕️
+w 医院 | hospital | 🏥
+w 药 | medicine | 💊
+w 疼痛 | pain
+w 生病的 | sick | 🤒
+s 我头疼。 | I have a headache.
+s 我需要看医生。 | I need a doctor.
+s 我觉得不舒服。 | I don't feel well.
+s 你发烧了吗？ | Do you have a fever?
+s 我对花生过敏。 | I am allergic to peanuts.
+s 请叫救护车！ | Call an ambulance, please!
+
+## 14 | 工作 | Work | 💼
+w 工作 | work | 💼
+w 办公室 | office | 🏢
+w 公司 | company
+w 同事 | colleague | 👥
+w 老板 | boss
+w 会议 | meeting
+w 电脑 | computer | 💻
+w 电话 | telephone | ☎️
+w 电子邮件 | email | 📧
+w 工资 | salary
+s 你做什么工作？ | What do you do for work?
+s 我在银行工作。 | I work at a bank.
+s 会议九点开始。 | The meeting starts at nine.
+s 我今天很忙。 | I am busy today.
+s 请给我发邮件。 | Please send me an email.
+s 我正在找工作。 | I am looking for a job.
+
+## 15 | 学习语言 | Studying | 📚
+w 学校 | school | 🏫
+w 书 | book | 📕
+w 笔 | pen | 🖊️
+w 纸 | paper | 📄
+w 课 | lesson
+w 考试 | exam | 📝
+w 问题 | question | ❓
+w 答案 | answer
+w 词典 | dictionary
+w 学习 | to learn
+s 我在学{L}。 | I am learning {L}.
+s 这个词是什么意思？ | What does this word mean?
+s 这个用{L}怎么说？ | How do you say this in {L}?
+s 我有一个问题。 | I have a question.
+s 考试很难。 | The exam is difficult.
+s 请再说一遍。 | Please say that again.
+
+## 16 | 爱好 | Hobbies | 🎸
+w 音乐 | music | 🎵
+w 电影 | film | 🎬
+w 运动 | sport | 🏅
+w 足球 | football | ⚽
+w 游泳 | to swim | 🏊
+w 跳舞 | to dance | 💃
+w 唱歌 | to sing | 🎤
+w 照片 | photo | 📷
+w 游戏 | game | 🎮
+w 旅行 | to travel | 🧳
+s 你有什么爱好？ | What are your hobbies?
+s 我喜欢看电影。 | I like watching films.
+s 我不会游泳。 | I can't swim.
+s 我周末踢足球。 | I play football at the weekend.
+s 你想跳舞吗？ | Do you want to dance?
+s 我非常喜欢旅行。 | I like travelling very much.
+
+## 17 | 动物与自然 | Animals and nature | 🌳
+w 狗 | dog | 🐕
+w 猫 | cat | 🐈
+w 鸟 | bird | 🐦
+w 马 | horse | 🐎
+w 树 | tree | 🌳
+w 花 | flower | 🌹
+w 山 | mountain | ⛰️
+w 大海 | sea | 🌊
+w 河 | river
+w 天空 | sky
+s 我有一只狗。 | I have a dog.
+s 树上有一只鸟。 | There is a bird in the tree.
+s 大海很美。 | The sea is beautiful.
+s 这些花是给你的。 | These flowers are for you.
+s 猫不喜欢水。 | Cats don't like water.
+s 我们去山里吧。 | Let's go to the mountains.
+
+## 18 | 心情 | Feelings | 😊
+w 高兴的 | happy | 😊
+w 难过的 | sad | 😢
+w 累的 | tired | 😩
+w 生气的 | angry | 😠
+w 恐惧 | fear | 😱
+w 爱 | love | ❤️
+w 微笑 | smile | 🙂
+w 担心的 | worried | 😟
+w 惊讶的 | surprised | 😲
+w 无聊的 | boring | 🥱
+s 我很高兴。 | I am happy.
+s 你为什么难过？ | Why are you sad?
+s 我累了，想睡觉。 | I am tired and want to sleep.
+s 别担心。 | Don't worry.
+s 我想你。 | I miss you.
+s 他生气了，因为我迟到了。 | He is angry because I was late.
+
+## 19 | 旅行住宿 | Travel and hotels | 🧳
+w 护照 | passport | 🛂
+w 行李箱 | suitcase | 🧳
+w 飞机 | plane | ✈️
+w 地图 | map | 🗺️
+w 海滩 | beach | 🏖️
+w 博物馆 | museum | 🏛️
+w 预订 | reservation
+w 游客 | tourist
+w 出发 | departure | 🛫
+w 到达 | arrival | 🛬
+s 我预订了房间。 | I have booked a room.
+s 早餐几点开始？ | What time is breakfast?
+s 航班晚点了。 | The flight is delayed.
+s 我的行李不见了。 | My luggage is lost.
+s 你能帮我拍张照吗？ | Can you take a photo of me?
+s 我要住三晚。 | I am staying for three nights.
+
+## 20 | 餐厅 | At the restaurant | 🍽️
+w 餐厅 | restaurant
+w 早餐 | breakfast | 🥐
+w 午餐 | lunch | 🍱
+w 晚餐 | dinner | 🍽️
+w 盐 | salt | 🧂
+w 糖 | sugar
+w 汤 | soup | 🍲
+w 蔬菜 | vegetables | 🥦
+w 奶酪 | cheese | 🧀
+w 葡萄酒 | wine | 🍷
+s 我想订一张两人桌。 | I would like a table for two.
+s 你推荐什么？ | What do you recommend?
+s 汤太咸了。 | The soup is too salty.
+s 我吃素。 | I am a vegetarian.
+s 请再来一杯啤酒。 | Another beer, please.
+s 里面有坚果吗？ | Does it contain nuts?
+
+## 21 | 手机与网络 | Phones and the internet | 📱
+w 手机 | mobile phone | 📱
+w 互联网 | internet | 🌐
+w 密码 | password | 🔒
+w 网站 | website
+w 消息 | message | 💬
+w 新闻 | news | 📰
+w 电池 | battery | 🔋
+w 屏幕 | screen | 🖥️
+w 应用 | app
+w 视频 | video | 📹
+s Wi-Fi 密码是什么？ | What is the Wi-Fi password?
+s 我的手机没电了。 | My phone battery is dead.
+s 我给你发消息。 | I'll send you a message.
+s 你看新闻了吗？ | Have you seen the news?
+s 这个网站很有用。 | This website is useful.
+s 网络用不了。 | The internet is not working.
+
+## 22 | 过去与计划 | Past and plans | 📅
+w 开始 | to begin | ▶️
+w 结束 | to finish | 🏁
+w 记得 | to remember
+w 忘记 | to forget
+w 决定 | to decide
+w 计划 | plan | 📋
+w 已经 | already
+w 从不 | never
+w 总是 | always
+w 有时 | sometimes
+s 去年我去了日本。 | Last year I went to Japan.
+s 你已经吃了吗？ | Have you already eaten?
+s 明年我要搬家。 | I am going to move next year.
+s 我忘了他的名字。 | I forgot his name.
+s 我从来没去过那里。 | I have never been there.
+s 我们星期六见面。 | We are meeting on Saturday.
+
+## 23 | 表达观点 | Opinions | 💭
+w 想，思考 | to think | 🤔
+w 知道 | to know
+w 相信 | to believe
+w 重要的 | important | ❗
+w 容易的 | easy
+w 困难的 | difficult
+w 正确的 | correct | ✔️
+w 错误的 | wrong | ✖️
+w 可能的 | possible
+w 主意 | idea | 💡
+s 我认为你是对的。 | I think you are right.
+s 我不同意。 | I don't agree.
+s 这取决于天气。 | It depends on the weather.
+s 这是个好主意。 | That's a good idea.
+s 学一门语言需要时间。 | Learning a language takes time.
+s 这很难，但是很有意思。 | It's difficult, but interesting.
+
+## 24 | 世界与梦想 | The wider world | 🌍
+w 世界 | world | 🌍
+w 生活 | life
+w 未来 | future | 🔮
+w 梦想 | dream | 💭
+w 自由 | freedom | 🗽
+w 和平 | peace | 🕊️
+w 历史 | history | 📜
+w 文化 | culture | 🎭
+w 社会 | society
+w 环境 | environment | ♻️
+s 我的梦想是环游世界。 | My dream is to travel around the world.
+s 我们必须保护环境。 | We must protect the environment.
+s 如果我有时间，我会学更多语言。 | If I had time, I would learn more languages.
+s 每种文化都有自己的历史。 | Every culture has its own history.
+s 谢谢你的帮助。 | Thank you for your help.
+s 我们永远不会停止学习。 | We never stop learning.
+
+@@ 1 | after 2 | 初次见面 | Meeting someone | 在语言交换活动上，两个人第一次见面。 | Two people meet at a language exchange. | 🤝
+A 你好！我叫安娜。你呢？ | Hi! My name is Anna. And you?
+B 你好，安娜。我叫汤姆。 | Hello, Anna. My name is Tom.
+A 很高兴认识你，汤姆。你是哪里人？ | Nice to meet you, Tom. Where are you from?
+B 我来自加拿大。你是学生吗？ | I'm from Canada. Are you a student?
+A 不，我是老师。你说得很好！ | No, I'm a teacher. You speak very well!
+B 谢谢！我每天都在学习。 | Thank you! I study every day.
+
+@@ 2 | after 4 | 在咖啡馆 | At the café | 点一杯喝的，再加点吃的，然后结账。 | Order a drink and something to eat, then pay. | ☕
+A 早上好！您要点什么？ | Good morning! What would you like?
+B 早上好。请给我一杯加奶的咖啡。 | Good morning. A coffee with milk, please.
+A 要吃点什么吗？ | Something to eat?
+B 好的，来一块蛋糕。多少钱？ | Yes, a piece of cake. How much is it?
+A 一共七欧元。 | That's seven euros in total.
+B 给您。谢谢！ | Here you are. Thank you!
+
+@@ 3 | after 5 | 问路 | Asking the way | 你在找火车站，路人来帮忙。 | You are looking for the station and a passer-by helps. | 🗺️
+A 打扰一下，火车站在哪里？ | Excuse me, where is the train station?
+B 一直走，然后向右转。 | Go straight ahead, then turn right.
+A 离这里远吗？ | Is it far from here?
+B 不远，走路十分钟。 | No, ten minutes on foot.
+A 有公交车吗？ | Is there a bus?
+B 有，五路公交车。车站在那边。 | Yes, bus number five. The stop is over there.
+
+@@ 4 | after 11 | 买衣服 | Buying clothes | 试一件衬衫，问颜色和价钱。 | Try on a shirt, ask about colour and price. | 👕
+A 您好，需要帮忙吗？ | Hello, can I help you?
+B 我想找一件白衬衫。 | I'm looking for a white shirt.
+A 这件怎么样？ | How about this one?
+B 很漂亮。我可以试穿吗？ | It's lovely. Can I try it on?
+A 当然可以。试衣间在左边。 | Of course. The fitting room is on the left.
+B 很合身。我买了。 | It fits well. I'll take it.
+
+@@ 5 | after 13 | 看医生 | At the doctor's | 向医生说明症状，听懂建议。 | Describe your symptoms and follow the advice. | 🩺
+A 您哪里不舒服？ | What's the matter?
+B 我头疼，还发烧。 | I have a headache and a fever.
+A 从什么时候开始的？ | Since when?
+B 从昨天开始。 | Since yesterday.
+A 每天吃两次这个药，多喝水。 | Take this medicine twice a day and drink a lot of water.
+B 谢谢您，医生。 | Thank you, doctor.
+
+@@ 6 | after 16 | 约朋友 | Making plans | 约朋友周末看电影，商量时间。 | Invite a friend to a film and agree on a time. | 🎬
+A 你星期六有空吗？ | Are you free on Saturday?
+B 有空，怎么了？ | Yes, why?
+A 我们去看电影吧！ | Let's go to the cinema!
+B 好主意！几点？ | Good idea! What time?
+A 晚上七点，在电影院门口。 | At seven in the evening, in front of the cinema.
+B 好的，到时候见！ | All right, see you then!
+
+@@ 7 | after 19 | 酒店入住 | Checking in | 办理入住，确认房间和早餐。 | Check in and ask about the room and breakfast. | 🏨
+A 晚上好。您有预订吗？ | Good evening. Do you have a reservation?
+B 有，两晚的单人间。 | Yes, a single room for two nights.
+A 请出示您的护照。 | Your passport, please.
+B 给您。含早餐吗？ | Here it is. Is breakfast included?
+A 含，早上七点到十点。 | Yes, from seven to ten in the morning.
+B 太好了。Wi-Fi 密码是什么？ | Great. What is the Wi-Fi password?
+
+@@ 8 | after 24 | 聊聊未来 | Talking about the future | 说说自己为什么学这门语言。 | Say why you are learning this language. | 🌅
+A 你为什么学{L}？ | Why are you learning {L}?
+B 因为我想在国外工作。 | Because I want to work abroad.
+A 很难吗？ | Is it difficult?
+B 有时很难，但是我很喜欢。 | Sometimes, but I like it a lot.
+A 你以后想做什么？ | What do you want to do in the future?
+B 我想环游世界，认识新朋友。 | I want to travel around the world and make new friends.

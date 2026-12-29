@@ -1,0 +1,50 @@
+# Kaikou 开口: design and plan
+
+## Intent
+A website where a person can pick any of 30+ human languages and learn it from zero, in Chinese or in English,
+with nothing to install, no account and no running cost. Deployed publicly on GitHub Pages.
+
+## Goals
+- 13 full courses: en ja ko fr de es it pt ru ar th vi zh (zh added so the English interface has it as a target).
+- 20+ starter courses that share the first five units of the same curriculum.
+- Bilingual interface. Meanings are shown in the interface language, except when it equals the target language.
+- Lessons (teach, then practise), spaced review, sounds, grammar, dialogues, word list, one-phrase-in-every-language page.
+- Progress in localStorage with export and import. Works offline after the first visit.
+
+## Non-goals
+Accounts, cloud sync, AI chat, paid audio, leaderboards.
+
+## Anti-goals
+- Marking a right answer wrong (same words in another order, missing accents, romanised typing are handled softly).
+- A listening question on a device that has no voice for that language.
+- Claiming native-speaker review that did not happen.
+
+## Approaches considered
+1. Shared concept curriculum + one plain-text file per language (chosen): meanings are written once in zh and en, every
+   language aligns to them by position, a validator checks counts and scripts.
+2. Independent course per language: more idiomatic, several times the work, no cross-language page.
+3. Runtime generation with an LLM: any language, but needs a key, a backend and money. Rejected by the user.
+
+## Shape
+- `content/curriculum.txt`: 24 units x (10 words + 6 sentences) + 8 dialogues x 6 lines, zh | en.
+- `content/langs/<code>.txt`: the same slots in the target language, plus sounds and grammar.
+- `scripts/build-content.ts`: parse, romanise, validate, write `src/generated/*.json`. Any mismatch fails the build.
+- `src/lib`: pure logic (exercise generator, answer checking, scheduling, progress). Unit tested.
+- `src/pages`: Home, Course, Lesson, Unit, Review, Sounds, Grammar, Talks, Words, Compare, Me, About.
+- Lessons per unit: words 1-5, words 6-10, sentences, checkpoint. Some units add a dialogue stop.
+- A locked unit can be reached by passing a jump test.
+
+## Look
+Station signage. White enamel signs on a cool platform grey, navy ink, tactile-paving yellow for the one main action,
+a line colour per language. The course is a line with stations. Type: Sofia Sans. Night mode.
+
+## Review focus (each has a test)
+1. Two concepts with the same word in a language (he/she in Turkish) never appear as competing options.
+2. A correct set of words in another order is not punished like a wrong answer.
+3. Typing without accents, or in romanisation, is accepted with a note.
+4. A corrupt or foreign backup file is refused and leaves current progress untouched.
+5. Streak survives "not studied yet today", and day boundaries use local time.
+
+## Order of work
+1. Content pipeline and validator. 2. Curriculum. 3. Logic with tests. 4. Interface. 5. Language files.
+6. Browser check on desktop, mobile, dark, RTL. 7. Deploy through GitHub Actions and verify the live URL.

@@ -1,0 +1,64 @@
+@@units
+# 1
+halo | selamat pagi | selamat malam | sampai jumpa | terima kasih | sama-sama | tolong | maaf | ya | tidak
+Apa kabar?
+Saya baik, terima kasih.
+Siapa nama Anda?
+Nama saya Anna.
+Senang bertemu dengan Anda.
+Sampai jumpa besok!
+# 2
+saya | kamu | dia | dia | teman | mahasiswa | guru | nama | negara | bahasa
+Saya mahasiswa.
+Dia teman saya.
+Anda berasal dari mana?
+Saya berasal dari Tiongkok.
+Saya bisa sedikit bahasa Indonesia.
+Saya tidak mengerti.
+# 3
+satu | dua | tiga | empat | lima | enam | tujuh | delapan | sembilan | sepuluh
+Berapa harganya?
+Terlalu mahal.
+Saya mau dua.
+Saya punya tiga teman.
+Umur saya dua puluh tahun.
+Sekarang jam lima.
+# 4
+air | kopi | teh | roti | nasi | daging | ikan | buah | telur | susu
+Saya mau minum air.
+Minta satu kopi.
+Saya tidak makan daging.
+Ini enak sekali.
+Minta menunya.
+Minta bonnya.
+# 5
+stasiun | bandara | hotel | toilet | jalan | kiri | kanan | kereta api | bus | tiket
+Di mana toilet?
+Di mana stasiun?
+Tolong belok kiri.
+Saya mau satu tiket.
+Apakah jauh dari sini?
+Saya tersesat.
+@@sounds
+[要点 | Key sounds | 读写一致。c 永远读 ch；e 有两种读法。 | Spelling matches sound. c is always ch, and e has two sounds.]
+c | tʃ | cinta | 爱 | love
+j | dʒ | jalan | 街道 | street
+ng | ŋ | dengan | 和，用 | with
+ngg | ŋɡ | tinggal | 居住 | to live
+ny | ɲ | nyamuk | 蚊子 | mosquito
+e | ə | enam | 六 | six
+e | e | meja | 桌子 | table
+r | r | roti | 面包 | bread
+@@grammar
+## 2 | 没有“是”，修饰语在后 | No "to be", describers follow
+身份句直接相连；“我的朋友”是 teman *saya*。
+Nothing links subject and noun; "my friend" is teman *saya*.
+- Dia guru saya. | 他（她）是我的老师。 | He or she is my teacher.
+## 4 | tidak 与 bukan | Two words for not
+动词和形容词用 *tidak*，名词用 *bukan*。
+*tidak* negates verbs and adjectives, *bukan* negates nouns.
+- Saya bukan dokter. | 我不是医生。 | I am not a doctor.
+## 5 | 时间靠单独的词 | Time words instead of tenses
+*sudah* 已经，*sedang* 正在，*akan* 将要。动词不变。
+*sudah* already, *sedang* right now, *akan* will. The verb never changes.
+- Saya sudah makan. | 我吃过了。 | I have eaten.

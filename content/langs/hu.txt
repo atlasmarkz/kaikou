@@ -1,0 +1,65 @@
+@@units
+# 1
+szia | jó reggelt | jó estét | viszontlátásra | köszönöm | szívesen | kérem | bocsánat | igen | nem
+Hogy van?
+Jól vagyok, köszönöm.
+Hogy hívják?
+Annának hívnak.
+Örülök, hogy megismerhetem.
+Holnap találkozunk!
+# 2
+én | te | ő | ő | a barát | a diák | a tanár | a név | az ország | a nyelv
+Diák vagyok.
+Ő a barátom.
+Honnan jött?
+Kínából jöttem.
+Beszélek egy kicsit magyarul.
+Nem értem.
+# 3
+egy | kettő | három | négy | öt | hat | hét | nyolc | kilenc | tíz
+Mennyibe kerül ez?
+Túl drága.
+Kettőt kérek.
+Három barátom van.
+Húsz éves vagyok.
+Öt óra van.
+# 4
+a víz | a kávé | a tea | a kenyér | a rizs | a hús | a hal | a gyümölcs | a tojás | a tej
+Vizet szeretnék inni.
+Egy kávét kérek.
+Nem eszem húst.
+Ez nagyon finom.
+Az étlapot kérem.
+A számlát kérem.
+# 5
+az állomás | a repülőtér | a szálloda | a mosdó | az utca | balra | jobbra | a vonat | a busz | a jegy
+Hol van a mosdó?
+Hol van az állomás?
+Forduljon balra, kérem.
+Egy jegyet kérek.
+Messze van innen?
+Eltévedtem.
+@@sounds
+[要点 | Key sounds | 重音永远在第一音节；s 读 sh，sz 才读 s。 | Stress is always on the first syllable. s sounds like sh, and sz is the plain s.]
+s | ʃ | és | 和 | and
+sz | s | szép | 漂亮 | beautiful
+cs | tʃ | csak | 只 | only
+gy | ɟ | magyar | 匈牙利的 | Hungarian
+ny | ɲ | nyár | 夏天 | summer
+zs | ʒ | rózsa | 玫瑰 | rose
+ö, ő | ø, øː | öt | 五 | five
+ü, ű | y, yː | fű | 草 | grass
+á | aː | ház | 房子 | house
+@@grammar
+## 2 | “是”何时省略 | When "is" disappears
+我、你要说 *vagyok, vagy*；第三人称说身份或性质时不用动词：Ő tanár。
+Say *vagyok* and *vagy* for I and you, but with he or she and a noun or adjective there is no verb: Ő tanár.
+- Ő orvos. | 他（她）是医生。 | He or she is a doctor.
+## 4 | 宾语加 -t | Objects take -t
+所有直接宾语都加 *-t*：kávé → kávé*t*。
+Every direct object takes *-t*: kávé becomes kávé*t*.
+- Kenyeret veszek. | 我买面包。 | I'm buying bread.
+## 5 | 元音和谐 | Vowel harmony
+后缀有两种形式：前元音词用 *-ben*，后元音词用 *-ban*。
+Suffixes come in pairs: *-ben* after front vowels, *-ban* after back vowels.
+- Budapesten lakom. | 我住在布达佩斯。 | I live in Budapest.

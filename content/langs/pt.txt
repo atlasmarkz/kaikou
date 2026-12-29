@@ -1,0 +1,326 @@
+@@units
+# 1
+olá | bom dia | boa noite | tchau | obrigado | de nada | por favor | desculpe | sim | não
+Como você está?
+Estou bem, obrigado.
+Qual é o seu nome?
+Meu nome é Anna.
+Prazer em conhecer você.
+Até amanhã!
+# 2
+eu | você | ele | ela | o amigo | o estudante | o professor | o nome | o país | a língua
+Eu sou estudante.
+Ele é meu amigo.
+De onde você é?
+Eu sou da China.
+Eu falo um pouco de português.
+Eu não entendo.
+# 3
+um | dois | três | quatro | cinco | seis | sete | oito | nove | dez
+Quanto custa isto?
+É muito caro.
+Eu queria dois.
+Eu tenho três amigos.
+Eu tenho vinte anos.
+São cinco horas.
+# 4
+a água | o café | o chá | o pão | o arroz | a carne | o peixe | a fruta | o ovo | o leite
+Eu quero beber água.
+Um café, por favor.
+Eu não como carne.
+Está delicioso.
+O cardápio, por favor.
+A conta, por favor.
+# 5
+a estação | o aeroporto | o hotel | o banheiro | a rua | esquerda | direita | o trem | o ônibus | a passagem
+Onde fica o banheiro?
+Onde fica a estação?
+Vire à esquerda, por favor.
+Eu queria uma passagem.
+Fica longe daqui?
+Estou perdido.
+# 6
+a mãe | o pai | o irmão | a irmã | o filho | a filha | a criança | o marido | a esposa | a família
+Esta é a minha família.
+Eu tenho uma irmã mais velha.
+Minha mãe é médica.
+Você tem filhos?
+Onde eles moram?
+Eu amo a minha família.
+# 7
+hoje | amanhã | ontem | agora | a manhã | a noite | a semana | o mês | o ano | a hora
+Que horas são?
+Hoje é segunda-feira.
+Ontem eu estava em casa.
+Estou livre amanhã.
+Eu bebo café todas as manhãs.
+A que horas a loja abre?
+# 8
+vermelho | azul | verde | branco | preto | grande | pequeno | novo | velho | bonito
+Eu gosto de azul.
+Esta casa é grande.
+Meu carro é novo.
+Esta camisa é pequena demais.
+Esta cidade é bonita.
+Qual é a sua cor favorita?
+# 9
+a casa | o quarto | a porta | a janela | a mesa | a cadeira | a cama | a cozinha | a chave | a luminária
+Meu quarto é pequeno.
+A chave está em cima da mesa.
+Abra a porta, por favor.
+O gato está debaixo da cadeira.
+Eu moro em um apartamento.
+Onde fica a cozinha?
+# 10
+comer | beber | ir | vir | ver | ouvir | falar | ler | escrever | dormir
+Eu leio todos os dias.
+Ela está ouvindo música.
+Aonde você quer ir?
+Eu me levanto às sete.
+Vamos comer juntos.
+Eu durmo tarde.
+# 11
+a loja | o mercado | o dinheiro | a roupa | os sapatos | a camisa | a bolsa | barato | caro | comprar
+Eu quero comprar sapatos.
+Posso pagar com cartão?
+Você tem um maior?
+Estou só olhando.
+Pode fazer mais barato?
+Vou levar este.
+# 12
+o sol | a chuva | a neve | o vento | quente | frio | a primavera | o verão | o outono | o inverno
+Como está o tempo hoje?
+Hoje está quente.
+Está chovendo lá fora.
+Eu gosto do verão.
+Vai nevar amanhã.
+Leve um guarda-chuva.
+# 13
+a cabeça | a mão | o pé | o olho | a barriga | o médico | o hospital | o remédio | a dor | doente
+Estou com dor de cabeça.
+Eu preciso de um médico.
+Não estou me sentindo bem.
+Você está com febre?
+Eu sou alérgico a amendoim.
+Chame uma ambulância, por favor!
+# 14
+o trabalho | o escritório | a empresa | o colega | o chefe | a reunião | o computador | o telefone | o e-mail | o salário
+O que você faz?
+Eu trabalho em um banco.
+A reunião começa às nove.
+Estou ocupado hoje.
+Por favor, me mande um e-mail.
+Estou procurando emprego.
+# 15
+a escola | o livro | a caneta | o papel | a aula | a prova | a pergunta | a resposta | o dicionário | aprender
+Estou aprendendo português.
+O que significa esta palavra?
+Como se diz isto em português?
+Eu tenho uma pergunta.
+A prova é difícil.
+Repita, por favor.
+# 16
+a música | o filme | o esporte | o futebol | nadar | dançar | cantar | a foto | o jogo | viajar
+Quais são os seus hobbies?
+Eu gosto de ver filmes.
+Eu não sei nadar.
+Eu jogo futebol no fim de semana.
+Você quer dançar?
+Eu gosto muito de viajar.
+# 17
+o cachorro | o gato | o pássaro | o cavalo | a árvore | a flor | a montanha | o mar | o rio | o céu
+Eu tenho um cachorro.
+Há um pássaro na árvore.
+O mar é bonito.
+Estas flores são para você.
+Gatos não gostam de água.
+Vamos para as montanhas.
+# 18
+feliz | triste | cansado | bravo | o medo | o amor | o sorriso | preocupado | surpreso | chato
+Eu estou feliz.
+Por que você está triste?
+Estou cansado e quero dormir.
+Não se preocupe.
+Estou com saudade de você.
+Ele está bravo porque eu me atrasei.
+# 19
+o passaporte | a mala | o avião | o mapa | a praia | o museu | a reserva | o turista | a partida | a chegada
+Eu reservei um quarto.
+A que horas é o café da manhã?
+O voo está atrasado.
+Minha bagagem foi extraviada.
+Você pode tirar uma foto minha?
+Vou ficar três noites.
+# 20
+o restaurante | o café da manhã | o almoço | o jantar | o sal | o açúcar | a sopa | os legumes | o queijo | o vinho
+Eu queria uma mesa para dois.
+O que você recomenda?
+A sopa está salgada demais.
+Eu sou vegetariano.
+Mais uma cerveja, por favor.
+Isto contém nozes?
+# 21
+o celular | a internet | a senha | o site | a mensagem | as notícias | a bateria | a tela | o aplicativo | o vídeo
+Qual é a senha do Wi-Fi?
+Meu celular está sem bateria.
+Vou te mandar uma mensagem.
+Você viu as notícias?
+Este site é útil.
+A internet não está funcionando.
+# 22
+começar | terminar | lembrar | esquecer | decidir | o plano | já | nunca | sempre | às vezes
+No ano passado eu fui ao Japão.
+Você já comeu?
+Vou me mudar no ano que vem.
+Eu esqueci o nome dele.
+Eu nunca estive lá.
+Nós vamos nos encontrar no sábado.
+# 23
+pensar | saber | acreditar | importante | fácil | difícil | certo | errado | possível | a ideia
+Eu acho que você tem razão.
+Eu não concordo.
+Depende do tempo.
+É uma boa ideia.
+Aprender uma língua leva tempo.
+É difícil, mas interessante.
+# 24
+o mundo | a vida | o futuro | o sonho | a liberdade | a paz | a história | a cultura | a sociedade | o meio ambiente
+Meu sonho é viajar pelo mundo.
+Nós precisamos proteger o meio ambiente.
+Se eu tivesse tempo, aprenderia mais línguas.
+Cada cultura tem a sua própria história.
+Obrigado pela sua ajuda.
+Nós nunca paramos de aprender.
+# d1
+Oi! Meu nome é Anna. E o seu?
+Olá, Anna. Meu nome é Tom.
+Prazer, Tom. De onde você é?
+Eu sou do Canadá. Você é estudante?
+Não, eu sou professora. Você fala muito bem!
+Obrigado! Eu estudo todos os dias.
+# d2
+Bom dia! O que você deseja?
+Bom dia. Um café com leite, por favor.
+Alguma coisa para comer?
+Sim, um pedaço de bolo. Quanto é?
+São sete euros no total.
+Aqui está. Obrigado!
+# d3
+Com licença, onde fica a estação de trem?
+Siga em frente e depois vire à direita.
+Fica longe daqui?
+Não, dez minutos a pé.
+Tem ônibus?
+Sim, o ônibus número cinco. O ponto fica ali.
+# d4
+Olá, posso ajudar?
+Estou procurando uma camisa branca.
+Que tal esta?
+É linda. Posso experimentar?
+Claro. O provador fica à esquerda.
+Ficou bem. Vou levar.
+# d5
+O que você está sentindo?
+Estou com dor de cabeça e febre.
+Desde quando?
+Desde ontem.
+Tome este remédio duas vezes por dia e beba muita água.
+Obrigado, doutor.
+# d6
+Você está livre no sábado?
+Sim, por quê?
+Vamos ao cinema!
+Boa ideia! A que horas?
+Às sete da noite, em frente ao cinema.
+Combinado, até lá!
+# d7
+Boa noite. Você tem uma reserva?
+Sim, um quarto de solteiro para duas noites.
+Seu passaporte, por favor.
+Aqui está. O café da manhã está incluído?
+Sim, das sete às dez da manhã.
+Ótimo. Qual é a senha do Wi-Fi?
+# d8
+Por que você está aprendendo português?
+Porque eu quero trabalhar no exterior.
+É difícil?
+Às vezes, mas eu gosto muito.
+O que você quer fazer no futuro?
+Eu quero viajar pelo mundo e fazer novos amigos.
+@@sounds
+[鼻元音 | Nasal vowels | 气流从鼻子出来，字母上的 ~ 或后面的 m、n 是标志。 | Air passes through the nose. Look for ~ or a following m or n.]
+ão | ɐ̃w̃ | pão | 面包 | bread
+ã | ɐ̃ | irmã | 姐妹 | sister
+em | ẽj̃ | bem | 好 | well
+õe | õj̃ | lições | 课（复数） | lessons
+im | ĩ | sim | 是 | yes
+[巴西读法 | Brazilian sounds | d、t 在 i 或词尾 e 前读成“吉、奇”；词尾的 l 读成 w；词尾 o 读 u。 | Before i or a final e, d and t become "jee" and "chee". A final l sounds like w, and a final o like oo.]
+di, de | dʒi | dia | 天 | day
+ti, te | tʃi | noite | 夜晚 | night
+-l | w | Brasil | 巴西 | Brazil
+-o | u | livro | 书 | book
+r-, rr | h / x | rua | 街道 | street
+-r- | ɾ | caro | 贵的 | expensive
+[字母组合 | Letter pairs | lh 像“利耶”连读，nh 像 ny。 | lh is like lli in million, nh is like ny in canyon.]
+lh | ʎ | filho | 儿子 | son
+nh | ɲ | banheiro | 厕所 | bathroom
+ch | ʃ | chuva | 雨 | rain
+x | ʃ | peixe | 鱼 | fish
+ç | s | cabeça | 头 | head
+j, ge, gi | ʒ | hoje | 今天 | today
+[开口与闭口元音 | Open and closed vowels | 尖音符 ´ 开口，扬抑符 ^ 闭口。 | An acute accent opens the vowel, a circumflex closes it.]
+é | ɛ | café | 咖啡 | coffee
+ê | e | você | 你 | you
+ó | ɔ | avó | 奶奶 | grandmother
+ô | o | avô | 爷爷 | grandfather
+@@grammar
+## 2 | ser 与 estar | Two verbs for "to be"
+*ser*（sou, é, somos, são）用于身份、来源、本质；*estar*（estou, está, estamos, estão）用于临时状态和位置。
+*ser* (sou, é, somos, são) is for identity, origin and nature. *estar* (estou, está, estamos, estão) is for temporary states and location.
+- Ela é brasileira. | 她是巴西人。 | She is Brazilian.
+- Estou cansada. | 我累了。 | I am tired.
+## 3 | ter：有 | The verb ter, to have
+*tenho, tem, temos, têm*。年龄用 ter。口语中 tem 也表示“有、存在”。
+*tenho, tem, temos, têm*. Age uses ter. In speech tem also means "there is".
+- Ele tem dez anos. | 他十岁。 | He is ten years old.
+- Tem um banco aqui? | 这里有银行吗？ | Is there a bank here?
+## 4 | 性与冠词 | Gender and articles
+*o / um* 阳性，*a / uma* 阴性，复数 *os / as*。介词与冠词合并：de + o = *do*，em + a = *na*，a + o = *ao*。
+*o/um* masculine, *a/uma* feminine, plural *os/as*. They merge with prepositions: de + o = *do*, em + a = *na*, a + o = *ao*.
+- o livro do professor | 老师的书 | the teacher's book
+## 6 | você 的用法 | Using você
+巴西日常用 *você* 表示“你”，动词用第三人称单数，所以变位只需记四种。a gente 在口语里表示“我们”，动词也用单数。
+Brazilians mostly say *você* for "you" with the he/she verb form, so four forms are enough. *a gente* means "we" in speech, also with a singular verb.
+- A gente mora aqui. | 我们住在这里。 | We live here.
+## 7 | 现在时变位 | Present tense endings
+-ar：*-o, -a, -amos, -am*。-er：*-o, -e, -emos, -em*。-ir：*-o, -e, -imos, -em*。
+-ar: *-o, -a, -amos, -am*. -er: *-o, -e, -emos, -em*. -ir: *-o, -e, -imos, -em*.
+- Eles falam português. | 他们说葡萄牙语。 | They speak Portuguese.
+## 8 | gostar de：喜欢 | Liking with gostar de
+gostar 后面一定要有 *de*，会和冠词合并：gosto *do* café。
+gostar always needs *de*, which merges with the article: gosto *do* café.
+- Eu gosto de dançar. | 我喜欢跳舞。 | I like dancing.
+## 10 | estar + -ndo：正在 | Happening now
+*estou, está, estamos, estão* + *-ando, -endo, -indo*。巴西口语使用非常频繁。
+*estou, está, estamos, estão* + *-ando, -endo, -indo*. Very common in Brazil.
+- Estou trabalhando. | 我正在工作。 | I am working.
+## 12 | ir + 动词：将来 | The future with ir
+*vou, vai, vamos, vão* + 动词原形。
+*vou, vai, vamos, vão* + infinitive.
+- Vou viajar amanhã. | 我明天去旅行。 | I'm travelling tomorrow.
+## 14 | poder、querer、precisar | Can, want, need
+*posso* 能，*quero* 想要，*preciso* 需要。precisar 后接名词时加 de。
+*posso* can, *quero* want, *preciso* need. Before a noun precisar takes de.
+- Preciso de ajuda. | 我需要帮助。 | I need help.
+## 20 | 比较级 | Comparing
+*mais … (do) que* 更，*menos … (do) que* 不如，*tão … quanto* 一样。melhor 更好，maior 更大。
+*mais … (do) que* more, *menos … (do) que* less, *tão … quanto* as. Better is melhor, bigger is maior.
+- O trem é mais rápido do que o ônibus. | 火车比公交车快。 | The train is faster than the bus.
+## 22 | 简单过去时 | The simple past
+-ar：*-ei, -ou, -amos, -aram*。-er：*-i, -eu, -emos, -eram*。ir 和 ser 的过去时相同：*fui, foi, fomos, foram*。
+-ar: *-ei, -ou, -amos, -aram*. -er: *-i, -eu, -emos, -eram*. ir and ser share one past: *fui, foi, fomos, foram*.
+- Ontem eu comi peixe. | 昨天我吃了鱼。 | Yesterday I ate fish.
+## 24 | se 假设句 | Imagining with se
+可能发生：*se* + 将来虚拟式：se chover。与现实相反：*se* + 过去虚拟式，主句用条件式。
+Likely: *se* + future subjunctive, se chover. Unreal: *se* + imperfect subjunctive, then the conditional.
+- Se chover, vou ficar em casa. | 如果下雨，我就待在家。 | If it rains, I'll stay at home.

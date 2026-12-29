@@ -1,0 +1,329 @@
+@@units
+# 1
+hallo | guten Morgen | guten Abend | auf Wiedersehen | danke | gern geschehen | bitte | Entschuldigung | ja | nein
+Wie geht es Ihnen?
+Mir geht es gut, danke.
+Wie heißen Sie?
+Ich heiße Anna.
+Freut mich, Sie kennenzulernen.
+Bis morgen!
+# 2
+ich | du | er | sie | der Freund | der Student | der Lehrer | der Name | das Land | die Sprache
+Ich bin Student.
+Er ist mein Freund.
+Woher kommen Sie?
+Ich komme aus China.
+Ich spreche ein bisschen Deutsch.
+Ich verstehe nicht.
+# 3
+eins | zwei | drei | vier | fünf | sechs | sieben | acht | neun | zehn
+Wie viel kostet das?
+Das ist zu teuer.
+Ich möchte zwei.
+Ich habe drei Freunde.
+Ich bin zwanzig Jahre alt.
+Es ist fünf Uhr.
+# 4
+das Wasser | der Kaffee | der Tee | das Brot | der Reis | das Fleisch | der Fisch | das Obst | das Ei | die Milch
+Ich möchte Wasser trinken.
+Einen Kaffee, bitte.
+Ich esse kein Fleisch.
+Das ist lecker.
+Die Speisekarte, bitte.
+Die Rechnung, bitte.
+# 5
+der Bahnhof | der Flughafen | das Hotel | die Toilette | die Straße | links | rechts | der Zug | der Bus | die Fahrkarte
+Wo ist die Toilette?
+Wo ist der Bahnhof?
+Bitte biegen Sie links ab.
+Ich möchte eine Fahrkarte.
+Ist es weit von hier?
+Ich habe mich verlaufen.
+# 6
+die Mutter | der Vater | der Bruder | die Schwester | der Sohn | die Tochter | das Kind | der Ehemann | die Ehefrau | die Familie
+Das ist meine Familie.
+Ich habe eine ältere Schwester.
+Meine Mutter ist Ärztin.
+Haben Sie Kinder?
+Wo wohnen sie?
+Ich liebe meine Familie.
+# 7
+heute | morgen | gestern | jetzt | der Morgen | die Nacht | die Woche | der Monat | das Jahr | die Stunde
+Wie spät ist es?
+Heute ist Montag.
+Gestern war ich zu Hause.
+Ich habe morgen Zeit.
+Ich trinke jeden Morgen Kaffee.
+Wann öffnet das Geschäft?
+# 8
+rot | blau | grün | weiß | schwarz | groß | klein | neu | alt | schön
+Ich mag Blau.
+Dieses Haus ist groß.
+Mein Auto ist neu.
+Dieses Hemd ist zu klein.
+Diese Stadt ist schön.
+Was ist Ihre Lieblingsfarbe?
+# 9
+das Haus | das Zimmer | die Tür | das Fenster | der Tisch | der Stuhl | das Bett | die Küche | der Schlüssel | die Lampe
+Mein Zimmer ist klein.
+Der Schlüssel liegt auf dem Tisch.
+Öffnen Sie bitte die Tür.
+Die Katze ist unter dem Stuhl.
+Ich wohne in einer Wohnung.
+Wo ist die Küche?
+# 10
+essen | trinken | gehen | kommen | sehen | hören | sprechen | lesen | schreiben | schlafen
+Ich lese jeden Tag.
+Sie hört Musik.
+Wohin möchten Sie gehen?
+Ich stehe um sieben Uhr auf.
+Lass uns zusammen essen.
+Ich gehe spät ins Bett.
+# 11
+das Geschäft | der Markt | das Geld | die Kleidung | die Schuhe | das Hemd | die Tasche | billig | teuer | kaufen
+Ich möchte Schuhe kaufen.
+Kann ich mit Karte zahlen?
+Haben Sie das in größer?
+Ich schaue mich nur um.
+Geht es etwas billiger?
+Ich nehme das hier.
+# 12
+die Sonne | der Regen | der Schnee | der Wind | heiß | kalt | der Frühling | der Sommer | der Herbst | der Winter
+Wie ist das Wetter heute?
+Heute ist es heiß.
+Draußen regnet es.
+Ich mag den Sommer.
+Morgen wird es schneien.
+Nehmen Sie einen Regenschirm mit.
+# 13
+der Kopf | die Hand | der Fuß | das Auge | der Bauch | der Arzt | das Krankenhaus | das Medikament | der Schmerz | krank
+Ich habe Kopfschmerzen.
+Ich brauche einen Arzt.
+Ich fühle mich nicht gut.
+Haben Sie Fieber?
+Ich bin allergisch gegen Erdnüsse.
+Rufen Sie bitte einen Krankenwagen!
+# 14
+die Arbeit | das Büro | die Firma | der Kollege | der Chef | die Besprechung | der Computer | das Telefon | die E-Mail | das Gehalt
+Was machen Sie beruflich?
+Ich arbeite bei einer Bank.
+Die Besprechung beginnt um neun Uhr.
+Ich bin heute beschäftigt.
+Bitte schicken Sie mir eine E-Mail.
+Ich suche eine Arbeit.
+# 15
+die Schule | das Buch | der Stift | das Papier | die Lektion | die Prüfung | die Frage | die Antwort | das Wörterbuch | lernen
+Ich lerne Deutsch.
+Was bedeutet dieses Wort?
+Wie sagt man das auf Deutsch?
+Ich habe eine Frage.
+Die Prüfung ist schwierig.
+Bitte sagen Sie das noch einmal.
+# 16
+die Musik | der Film | der Sport | der Fußball | schwimmen | tanzen | singen | das Foto | das Spiel | reisen
+Was sind Ihre Hobbys?
+Ich sehe gern Filme.
+Ich kann nicht schwimmen.
+Am Wochenende spiele ich Fußball.
+Möchten Sie tanzen?
+Ich reise sehr gern.
+# 17
+der Hund | die Katze | der Vogel | das Pferd | der Baum | die Blume | der Berg | das Meer | der Fluss | der Himmel
+Ich habe einen Hund.
+Im Baum sitzt ein Vogel.
+Das Meer ist schön.
+Diese Blumen sind für Sie.
+Katzen mögen kein Wasser.
+Lass uns in die Berge fahren.
+# 18
+glücklich | traurig | müde | wütend | die Angst | die Liebe | das Lächeln | besorgt | überrascht | langweilig
+Ich bin glücklich.
+Warum sind Sie traurig?
+Ich bin müde und möchte schlafen.
+Machen Sie sich keine Sorgen.
+Ich vermisse dich.
+Er ist wütend, weil ich zu spät gekommen bin.
+# 19
+der Reisepass | der Koffer | das Flugzeug | die Karte | der Strand | das Museum | die Reservierung | der Tourist | die Abfahrt | die Ankunft
+Ich habe ein Zimmer reserviert.
+Um wie viel Uhr gibt es Frühstück?
+Der Flug hat Verspätung.
+Mein Gepäck ist weg.
+Können Sie ein Foto von mir machen?
+Ich bleibe drei Nächte.
+# 20
+das Restaurant | das Frühstück | das Mittagessen | das Abendessen | das Salz | der Zucker | die Suppe | das Gemüse | der Käse | der Wein
+Ich hätte gern einen Tisch für zwei.
+Was empfehlen Sie?
+Die Suppe ist zu salzig.
+Ich bin Vegetarier.
+Noch ein Bier, bitte.
+Sind da Nüsse drin?
+# 21
+das Handy | das Internet | das Passwort | die Webseite | die Nachricht | die Nachrichten | der Akku | der Bildschirm | die App | das Video
+Wie lautet das WLAN-Passwort?
+Mein Akku ist leer.
+Ich schicke Ihnen eine Nachricht.
+Haben Sie die Nachrichten gesehen?
+Diese Webseite ist nützlich.
+Das Internet funktioniert nicht.
+# 22
+beginnen | beenden | sich erinnern | vergessen | entscheiden | der Plan | schon | nie | immer | manchmal
+Letztes Jahr bin ich nach Japan gereist.
+Haben Sie schon gegessen?
+Nächstes Jahr ziehe ich um.
+Ich habe seinen Namen vergessen.
+Ich war noch nie dort.
+Wir treffen uns am Samstag.
+# 23
+denken | wissen | glauben | wichtig | einfach | schwierig | richtig | falsch | möglich | die Idee
+Ich denke, Sie haben recht.
+Ich bin nicht einverstanden.
+Das hängt vom Wetter ab.
+Das ist eine gute Idee.
+Eine Sprache zu lernen braucht Zeit.
+Es ist schwierig, aber interessant.
+# 24
+die Welt | das Leben | die Zukunft | der Traum | die Freiheit | der Frieden | die Geschichte | die Kultur | die Gesellschaft | die Umwelt
+Mein Traum ist es, um die Welt zu reisen.
+Wir müssen die Umwelt schützen.
+Wenn ich Zeit hätte, würde ich mehr Sprachen lernen.
+Jede Kultur hat ihre eigene Geschichte.
+Danke für Ihre Hilfe.
+Man lernt nie aus.
+# d1
+Hallo! Ich heiße Anna. Und du?
+Hallo, Anna. Ich heiße Tom.
+Freut mich, Tom. Woher kommst du?
+Ich komme aus Kanada. Bist du Studentin?
+Nein, ich bin Lehrerin. Du sprichst sehr gut!
+Danke! Ich lerne jeden Tag.
+# d2
+Guten Morgen! Was möchten Sie?
+Guten Morgen. Einen Kaffee mit Milch, bitte.
+Etwas zu essen?
+Ja, ein Stück Kuchen. Was kostet das?
+Das macht zusammen sieben Euro.
+Bitte schön. Danke!
+# d3
+Entschuldigung, wo ist der Bahnhof?
+Gehen Sie geradeaus und dann rechts.
+Ist es weit von hier?
+Nein, zehn Minuten zu Fuß.
+Gibt es einen Bus?
+Ja, den Bus Nummer fünf. Die Haltestelle ist dort drüben.
+# d4
+Guten Tag, kann ich Ihnen helfen?
+Ich suche ein weißes Hemd.
+Wie gefällt Ihnen dieses hier?
+Es ist schön. Kann ich es anprobieren?
+Natürlich. Die Umkleidekabine ist links.
+Es passt gut. Ich nehme es.
+# d5
+Was fehlt Ihnen?
+Ich habe Kopfschmerzen und Fieber.
+Seit wann?
+Seit gestern.
+Nehmen Sie dieses Medikament zweimal am Tag und trinken Sie viel Wasser.
+Danke, Herr Doktor.
+# d6
+Hast du am Samstag Zeit?
+Ja, warum?
+Lass uns ins Kino gehen!
+Gute Idee! Um wie viel Uhr?
+Um sieben Uhr abends, vor dem Kino.
+In Ordnung, bis dann!
+# d7
+Guten Abend. Haben Sie eine Reservierung?
+Ja, ein Einzelzimmer für zwei Nächte.
+Ihren Reisepass, bitte.
+Hier, bitte. Ist das Frühstück inklusive?
+Ja, von sieben bis zehn Uhr morgens.
+Sehr gut. Wie lautet das WLAN-Passwort?
+# d8
+Warum lernst du Deutsch?
+Weil ich im Ausland arbeiten möchte.
+Ist es schwierig?
+Manchmal, aber es gefällt mir sehr.
+Was möchtest du später machen?
+Ich möchte um die Welt reisen und neue Freunde finden.
+@@sounds
+[变元音 | Umlauts | ä 接近“哎”；ö 先发 e 再收圆嘴唇；ü 先发 i 再收圆嘴唇。 | For ö say "ay" with rounded lips, for ü say "ee" with rounded lips.]
+ä | ɛ | Käse | 奶酪 | cheese
+ö | ø / œ | schön | 漂亮 | beautiful
+ü | y / ʏ | Tür | 门 | door
+ie | iː | sieben | 七 | seven
+ei | aɪ | drei | 三 | three
+eu, äu | ɔʏ | neun | 九 | nine
+au | aʊ | Haus | 房子 | house
+[ch 与 sch | ch and sch | i、e 和辅音之后 ch 读得靠前、像轻轻的“嘻”；a、o、u 之后在喉咙后部摩擦。 | After i, e and consonants ch is a soft hiss at the front. After a, o and u it is a rasp at the back.]
+ich | ç | ich | 我 | I
+ach | x | Buch | 书 | book
+sch | ʃ | Schule | 学校 | school
+st-, sp- | ʃt, ʃp | Straße | 街道 | street
+[和英语读法不同的字母 | Letters that differ from English | w 读 v，v 多读 f，z 读 ts，词首的 s 在元音前读 z。 | w is v, v is usually f, z is ts, and s before a vowel is z.]
+w | v | Wasser | 水 | water
+v | f | Vater | 爸爸 | father
+z | ts | zehn | 十 | ten
+s- | z | Sonne | 太阳 | sun
+ß | s | heiß | 热 | hot
+j | j | ja | 是 | yes
+r | ʁ | rot | 红色 | red
+-er | ɐ | Mutter | 妈妈 | mother
+-d, -b, -g | t, p, k | Hund | 狗 | dog
+@@grammar
+## 2 | sein：是 | The verb sein, to be
+ich *bin*，du *bist*，er/sie/es *ist*，wir *sind*，ihr *seid*，sie/Sie *sind*。Sie 大写表示“您”。
+ich *bin*, du *bist*, er/sie/es *ist*, wir *sind*, ihr *seid*, sie/Sie *sind*. Capital Sie is the polite "you".
+- Wir sind Freunde. | 我们是朋友。 | We are friends.
+- Bist du müde? | 你累了吗？ | Are you tired?
+## 3 | 动词变位 | Verb endings
+去掉 -en，加 *-e, -st, -t, -en, -t, -en*。有些动词在 du 和 er 时变元音：sprechen → du sprichst。
+Drop -en and add *-e, -st, -t, -en, -t, -en*. Some verbs change their vowel with du and er: sprechen, du sprichst.
+- Er wohnt in Berlin. | 他住在柏林。 | He lives in Berlin.
+## 4 | 三个性与第四格 | Gender and the accusative
+名词分 *der*（阳）、*die*（阴）、*das*（中）。作宾语时只有阳性变：der → *den*，ein → *einen*。
+Nouns are *der*, *die* or *das*. As a direct object only the masculine changes: der becomes *den*, ein becomes *einen*.
+- Ich sehe den Mann. | 我看见那个男人。 | I see the man.
+- Ich kaufe einen Apfel. | 我买一个苹果。 | I'm buying an apple.
+## 5 | 动词永远在第二位 | The verb comes second
+陈述句里变位动词占第二个位置。如果句首放了时间，主语就移到动词后面。
+In a statement the conjugated verb is the second element. Start with a time word and the subject moves behind the verb.
+- Morgen fahre ich nach Hause. | 明天我回家。 | Tomorrow I'm going home.
+## 7 | nicht 与 kein | nicht and kein
+否定名词（带 ein 或不带冠词）用 *kein*，其他情况用 *nicht*。
+Use *kein* to negate a noun with ein or no article, and *nicht* for everything else.
+- Ich habe keine Zeit. | 我没有时间。 | I have no time.
+- Das ist nicht gut. | 这不好。 | That is not good.
+## 9 | 第三格与地点 | The dative and location
+in、auf、unter 等介词：表示“在哪里”用第三格，表示“往哪里去”用第四格。第三格冠词：*dem, der, dem, den*。
+With in, auf, unter and others, location takes the dative and movement takes the accusative. Dative articles: *dem, der, dem, den*.
+- Das Buch liegt auf dem Tisch. | 书在桌子上。 | The book is on the table.
+- Ich lege das Buch auf den Tisch. | 我把书放到桌子上。 | I put the book on the table.
+## 10 | 可分动词 | Separable verbs
+aufstehen、anrufen、mitnehmen 等动词的前缀会跑到句尾。
+In verbs like aufstehen, anrufen and mitnehmen the prefix goes to the end of the sentence.
+- Ich rufe dich morgen an. | 我明天给你打电话。 | I'll call you tomorrow.
+## 11 | 情态动词 | Modal verbs
+können 能，müssen 必须，wollen 想要，dürfen 可以，möchten 想（礼貌）。另一个动词用原形，放在句尾。
+können can, müssen must, wollen want, dürfen may, möchten would like. The other verb goes to the end as an infinitive.
+- Ich muss heute arbeiten. | 我今天必须工作。 | I have to work today.
+- Darf ich hier parken? | 我可以在这里停车吗？ | May I park here?
+## 16 | gern：喜欢做 | Liking with gern
+动词后加 *gern* 表示喜欢做这件事，更喜欢用 *lieber*，最喜欢用 *am liebsten*。
+Add *gern* after a verb to say you like doing it. Prefer is *lieber*, like best is *am liebsten*.
+- Ich koche gern. | 我喜欢做饭。 | I like cooking.
+- Ich trinke lieber Tee. | 我更喜欢喝茶。 | I prefer tea.
+## 18 | weil 和 dass 从句 | Clauses with weil and dass
+*weil*（因为）、*dass*、*wenn* 引导的从句，变位动词放到最后。
+After *weil* (because), *dass* (that) and *wenn* (if, when) the conjugated verb goes to the very end.
+- Ich bleibe zu Hause, weil es regnet. | 因为下雨，我待在家里。 | I'm staying home because it's raining.
+## 22 | 现在完成时 | The perfect tense
+口语讲过去多用 *haben / sein* + 过去分词（句尾）。移动和状态变化用 sein。
+Spoken German tells the past with *haben* or *sein* + participle at the end. Movement and change of state take sein.
+- Ich habe Pizza gegessen. | 我吃了披萨。 | I ate pizza.
+- Sie ist nach Hause gegangen. | 她回家了。 | She went home.
+## 24 | 虚拟式：hätte、wäre、würde | Imagining: hätte, wäre, würde
+假设用 *hätte*（有）、*wäre*（是），其他动词用 *würde* + 原形。
+For unreal ideas use *hätte* (had), *wäre* (were), and *würde* + infinitive for other verbs.
+- Wenn ich reich wäre, würde ich reisen. | 如果我有钱，我就去旅行。 | If I were rich, I would travel.

@@ -1,0 +1,336 @@
+@@units
+# 1
+你好 | 早上 好 | 晚上 好 | 再见 | 谢谢 | 不 客气 | 请 | 对不起 | 是 | 不
+你 好 吗？
+我 很 好， 谢谢。
+你 叫 什么 名字？
+我 叫 安娜。
+很 高兴 认识 你。
+明天 见！
+# 2
+我 | 你 | 他 | 她 | 朋友 | 学生 | 老师 | 名字 | 国家 | 语言
+我 是 学生。
+他 是 我 的 朋友。
+你 是 哪里 人？
+我 来自 中国。
+我 会 说 一点 中文。
+我 听 不 懂。
+# 3
+一 | 二 | 三 | 四 | 五 | 六 | 七 | 八 | 九 | 十
+这个 多少 钱？
+太 贵 了。
+我 要 两 个。
+我 有 三 个 朋友。
+我 二十 岁。
+现在 五 点。
+# 4
+水 | 咖啡 | 茶 | 面包 | 米饭 | 肉 | 鱼 | 水果 | 鸡蛋 | 牛奶
+我 想 喝 水。
+请 给 我 一 杯 咖啡。
+我 不 吃 肉。
+这个 很 好吃。
+请 给 我 菜单。
+请 结账。
+# 5
+车站 | 机场 | 酒店 | 厕所 | 街道 | 左 | 右 | 火车 | 公交车 | 票
+厕所 在 哪里？
+车站 在 哪里？
+请 向 左 转。
+我 要 一 张 票。
+离 这里 远 吗？
+我 迷路 了。
+# 6
+妈妈 | 爸爸 | 兄弟 | 姐妹 | 儿子 | 女儿 | 孩子 | 丈夫 | 妻子 | 家庭
+这 是 我 的 家人。
+我 有 一 个 姐姐。
+我 妈妈 是 医生。
+你 有 孩子 吗？
+他们 住 在 哪里？
+我 爱 我 的 家人。
+# 7
+今天 | 明天 | 昨天 | 现在 | 早上 | 夜晚 | 星期 | 月 | 年 | 小时
+现在 几 点？
+今天 是 星期一。
+昨天 我 在 家。
+我 明天 有 空。
+我 每天 早上 喝 咖啡。
+商店 几 点 开门？
+# 8
+红色 | 蓝色 | 绿色 | 白色 | 黑色 | 大 | 小 | 新 | 旧 | 漂亮
+我 喜欢 蓝色。
+这 座 房子 很 大。
+我 的 车 是 新 的。
+这 件 衬衫 太 小 了。
+这 座 城市 很 漂亮。
+你 最 喜欢 什么 颜色？
+# 9
+房子 | 房间 | 门 | 窗户 | 桌子 | 椅子 | 床 | 厨房 | 钥匙 | 灯
+我 的 房间 很 小。
+钥匙 在 桌子 上。
+请 开门。
+猫 在 椅子 下面。
+我 住 在 公寓 里。
+厨房 在 哪里？
+# 10
+吃 | 喝 | 去 | 来 | 看见 | 听 | 说话 | 阅读 | 写 | 睡觉
+我 每天 读书。
+她 在 听 音乐。
+你 想 去 哪里？
+我 七 点 起床。
+我们 一起 吃饭 吧。
+我 睡 得 很 晚。
+# 11
+商店 | 市场 | 钱 | 衣服 | 鞋子 | 衬衫 | 包 | 便宜 | 贵 | 买
+我 想 买 鞋子。
+可以 刷卡 吗？
+有 大 一点 的 吗？
+我 只是 看看。
+可以 便宜 一点 吗？
+我 要 这个。
+# 12
+太阳 | 雨 | 雪 | 风 | 热 | 冷 | 春天 | 夏天 | 秋天 | 冬天
+今天 天气 怎么样？
+今天 很 热。
+外面 在 下雨。
+我 喜欢 夏天。
+明天 会 下雪。
+带上 雨伞。
+# 13
+头 | 手 | 脚 | 眼睛 | 肚子 | 医生 | 医院 | 药 | 疼痛 | 生病
+我 头疼。
+我 需要 看 医生。
+我 觉得 不 舒服。
+你 发烧 了 吗？
+我 对 花生 过敏。
+请 叫 救护车！
+# 14
+工作 | 办公室 | 公司 | 同事 | 老板 | 会议 | 电脑 | 电话 | 电子邮件 | 工资
+你 做 什么 工作？
+我 在 银行 工作。
+会议 九 点 开始。
+我 今天 很 忙。
+请 给 我 发 邮件。
+我 正在 找 工作。
+# 15
+学校 | 书 | 笔 | 纸 | 课 | 考试 | 问题 | 答案 | 词典 | 学习
+我 在 学 中文。
+这个 词 是 什么 意思？
+这个 用 中文 怎么 说？
+我 有 一 个 问题。
+考试 很 难。
+请 再 说 一 遍。
+# 16
+音乐 | 电影 | 运动 | 足球 | 游泳 | 跳舞 | 唱歌 | 照片 | 游戏 | 旅行
+你 有 什么 爱好？
+我 喜欢 看 电影。
+我 不 会 游泳。
+我 周末 踢 足球。
+你 想 跳舞 吗？
+我 非常 喜欢 旅行。
+# 17
+狗 | 猫 | 鸟 | 马 | 树 | 花 | 山 | 大海 | 河 | 天空
+我 有 一 只 狗。
+树 上 有 一 只 鸟。
+大海 很 美。
+这些 花 是 给 你 的。
+猫 不 喜欢 水。
+我们 去 山 里 吧。
+# 18
+高兴 | 难过 | 累 | 生气 | 恐惧 | 爱 | 微笑 | 担心 | 惊讶 | 无聊
+我 很 高兴。
+你 为什么 难过？
+我 累 了， 想 睡觉。
+别 担心。
+我 想 你。
+他 生气 了， 因为 我 迟到 了。
+# 19
+护照 | 行李箱 | 飞机 | 地图 | 海滩 | 博物馆 | 预订 | 游客 | 出发 | 到达
+我 预订 了 房间。
+早餐 几 点 开始？
+航班 晚点 了。
+我 的 行李 不见 了。
+你 能 帮 我 拍 张 照 吗？
+我 要 住 三 晚。
+# 20
+餐厅 | 早餐 | 午餐 | 晚餐 | 盐 | 糖 | 汤 | 蔬菜 | 奶酪 | 葡萄酒
+我 想 订 一 张 两 人 桌。
+你 推荐 什么？
+汤 太 咸 了。
+我 吃素。
+请 再 来 一 杯 啤酒。
+里面 有 坚果 吗？
+# 21
+手机 | 互联网 | 密码 | 网站 | 消息 | 新闻 | 电池 | 屏幕 | 应用 | 视频
+Wi-Fi 密码 是 什么？
+我 的 手机 没 电 了。
+我 给 你 发 消息。
+你 看 新闻 了 吗？
+这个 网站 很 有用。
+网络 用不了。
+# 22
+开始 | 结束 | 记得 | 忘记 | 决定 | 计划 | 已经 | 从不 | 总是 | 有时
+去年 我 去 了 日本。
+你 已经 吃 了 吗？
+明年 我 要 搬家。
+我 忘 了 他 的 名字。
+我 从来 没 去 过 那里。
+我们 星期六 见面。
+# 23
+想 | 知道 | 相信 | 重要 | 容易 | 困难 | 正确 | 错误 | 可能 | 主意
+我 认为 你 是 对 的。
+我 不 同意。
+这 取决 于 天气。
+这 是 个 好 主意。
+学 一 门 语言 需要 时间。
+这 很 难， 但是 很 有意思。
+# 24
+世界 | 生活 | 未来 | 梦想 | 自由 | 和平 | 历史 | 文化 | 社会 | 环境
+我 的 梦想 是 环游 世界。
+我们 必须 保护 环境。
+如果 我 有 时间， 我 会 学 更 多 语言。
+每 种 文化 都 有 自己 的 历史。
+谢谢 你 的 帮助。
+我们 永远 不 会 停止 学习。
+# d1
+你好！ 我 叫 安娜。 你 呢？
+你好， 安娜。 我 叫 汤姆。
+很 高兴 认识 你， 汤姆。 你 是 哪里 人？
+我 来自 加拿大。 你 是 学生 吗？
+不， 我 是 老师。 你 说 得 很 好！
+谢谢！ 我 每天 都 在 学习。
+# d2
+早上 好！ 您 要 点 什么？
+早上 好。 请 给 我 一 杯 加 奶 的 咖啡。
+要 吃 点 什么 吗？
+好 的， 来 一 块 蛋糕。 多少 钱？
+一共 七 欧元。
+给 您。 谢谢！
+# d3
+打扰 一下， 火车站 在 哪里？
+一直 走， 然后 向 右 转。
+离 这里 远 吗？
+不 远， 走路 十 分钟。
+有 公交车 吗？
+有， 五 路 公交车。 车站 在 那边。
+# d4
+您好， 需要 帮忙 吗？
+我 想 找 一 件 白 衬衫。
+这 件 怎么样？
+很 漂亮。 我 可以 试穿 吗？
+当然 可以。 试衣间 在 左边。
+很 合身。 我 买 了。
+# d5
+您 哪里 不 舒服？
+我 头疼， 还 发烧。
+从 什么 时候 开始 的？
+从 昨天 开始。
+每天 吃 两 次 这个 药， 多 喝 水。
+谢谢 您， 医生。
+# d6
+你 星期六 有 空 吗？
+有 空， 怎么 了？
+我们 去 看 电影 吧！
+好 主意！ 几 点？
+晚上 七 点， 在 电影院 门口。
+好 的， 到 时候 见！
+# d7
+晚上 好。 您 有 预订 吗？
+有， 两 晚 的 单人间。
+请 出示 您 的 护照。
+给 您。 含 早餐 吗？
+含， 早上 七 点 到 十 点。
+太 好 了。 Wi-Fi 密码 是 什么？
+# d8
+你 为什么 学 中文？
+因为 我 想 在 国外 工作。
+很 难 吗？
+有时 很 难， 但是 我 很 喜欢。
+你 以后 想 做 什么？
+我 想 环游 世界， 认识 新 朋友。
+@@sounds
+[四个声调 | The four tones | 同一个音节，声调不同意思就不同。 | The same syllable means different things depending on its pitch.]
+ā | 55 high, level | 妈 | 妈妈 | mother
+á | 35 rising | 麻 | 麻 | hemp
+ǎ | 214 dips low | 马 | 马 | horse
+à | 51 falls sharply | 骂 | 骂 | to scold
+a | neutral, short | 吗 | 吗 | question particle
+[声母：送气成对 | Initials in pairs, breath off and on | p、t、k 送气，b、d、g 不送气，但都是清音。 | b, d and g are not voiced as in English: they are p, t and k without the puff of air.]
+b | p | 八 | 八 | eight
+p | pʰ | 怕 | 怕 | to fear
+d | t | 大 | 大 | big
+t | tʰ | 他 | 他 | he
+g | k | 高 | 高 | tall
+k | kʰ | 看 | 看 | to look
+[三组容易混的音 | Three rows that sound alike | j q x 舌面抬起、嘴角拉开；zh ch sh r 舌尖上翘；z c s 舌尖抵下齿。 | For j q x the tongue is flat and the lips spread. For zh ch sh r it curls back. For z c s it stays behind the teeth.]
+j | tɕ | 家 | 家 | home
+q | tɕʰ | 七 | 七 | seven
+x | ɕ | 小 | 小 | small
+zh | ʈʂ | 中 | 中 | middle
+ch | ʈʂʰ | 吃 | 吃 | to eat
+sh | ʂ | 书 | 书 | book
+r | ɻ | 人 | 人 | person
+z | ts | 走 | 走 | to walk
+c | tsʰ | 菜 | 菜 | dish
+s | s | 三 | 三 | three
+[特别的韵母 | Tricky finals | ü 先发 i 再把嘴唇收圆；e 类似嘴形放松的“呃”。 | For ü say "ee" and round your lips. The vowel e is a relaxed "uh" further back.]
+ü | y | 女 | 女 | woman
+e | ɤ | 喝 | 喝 | to drink
+-n | n | 山 | 山 | mountain
+-ng | ŋ | 上 | 上 | up
+er | ɚ | 二 | 二 | two
+@@grammar
+## 2 | “是”连接名词 | 是 joins nouns
+“是”用在两个名词之间。形容词作谓语时不用“是”，而用“很”等副词：我很好。
+Use 是 between two nouns: I 是 student. With adjectives leave 是 out and use 很 instead: 我很好, literally "I very good".
+- 她 是 老师。 | 她是老师。 | She is a teacher.
+- 她 很 高。 | 她很高。 | She is tall.
+## 3 | 量词 | Measure words
+数字和名词之间要有量词。“个”最常用；“杯”用于饮料，“张”用于平的东西，“只”用于动物，“件”用于衣服。“二”在量词前变成“两”。
+A number needs a measure word before the noun. 个 is the default; 杯 is for cups, 张 for flat things, 只 for animals, 件 for clothes. Two becomes 两 before a measure word.
+- 两 杯 茶 | 两杯茶 | two cups of tea
+- 三 只 猫 | 三只猫 | three cats
+## 4 | “不”和“没” | 不 and 没
+“不”否定现在、将来和习惯；“没”否定过去发生的事，以及动词“有”。
+不 negates the present, the future and habits. 没 negates past events and the verb 有.
+- 我 不 喝 咖啡。 | 我不喝咖啡。 | I don't drink coffee.
+- 我 没 有 钱。 | 我没有钱。 | I don't have money.
+## 5 | “在”表示位置 | Saying where with 在
+主语 + 在 + 地点。动作发生的地点放在动词前面：我在家吃饭。
+Subject + 在 + place. When something happens somewhere, the place goes before the verb: "I at home eat".
+- 我 在 家 吃饭。 | 我在家吃饭。 | I eat at home.
+- 酒店 在 车站 右边。 | 酒店在车站右边。 | The hotel is to the right of the station.
+## 6 | “的”表示所属 | Possession with 的
+“的”放在所有者和事物之间。亲属和家前面常常省略：我妈妈。
+的 works like 's. It is often dropped with family members: 我妈妈.
+- 老师 的 书 | 老师的书 | the teacher's book
+## 7 | 时间词的位置 | Where time goes
+时间词放在动词前面，大单位在前：明天早上七点。
+Time comes before the verb, from the largest unit to the smallest: tomorrow, morning, seven o'clock.
+- 我 明天 早上 七 点 起床。 | 我明天早上七点起床。 | I get up at seven tomorrow morning.
+## 10 | 提问：“吗”和疑问词 | Asking questions
+是非问句在句末加“吗”，语序不变。用“什么、哪里、几”提问时，疑问词留在答案的位置，不加“吗”。
+Add 吗 to the end for a yes/no question. Question words stay where the answer would be, with no 吗.
+- 你 喝 茶 吗？ | 你喝茶吗？ | Do you drink tea?
+- 你 喝 什么？ | 你喝什么？ | What are you drinking?
+## 12 | “了”表示变化和完成 | 了 for change and completion
+动词后的“了”表示动作完成；句末的“了”表示情况有变化。它不等于过去时。
+After a verb, 了 marks a completed action. At the end of a sentence it marks a new situation. It is not a past tense.
+- 我 买 了 一 本 书。 | 我买了一本书。 | I bought a book.
+- 下雨 了。 | 下雨了。 | It has started to rain.
+## 16 | “会、能、可以” | Three ways to say can
+“会”是学来的技能，“能”是能力或条件，“可以”是许可。
+会 is a learned skill, 能 is ability or circumstances, 可以 is permission.
+- 我 会 开车。 | 我会开车。 | I can drive.
+- 我 可以 进来 吗？ | 我可以进来吗？ | May I come in?
+## 20 | 用“比”作比较 | Comparing with 比
+A 比 B + 形容词。不能加“很”，可以说“比……大得多”或“大一点”。
+A 比 B + adjective. Never add 很 here.
+- 今天 比 昨天 热。 | 今天比昨天热。 | Today is hotter than yesterday.
+## 22 | “过”表示经历 | Experience with 过
+动词 + 过，说明曾经有过这种经历。否定用“没……过”。
+Verb + 过 says you have had the experience at least once. The negative is 没 … 过.
+- 我 去 过 北京。 | 我去过北京。 | I have been to Beijing.
+## 24 | 如果……就…… | If … then …
+“如果”引出条件，“就”放在第二个分句的主语后面。
+如果 opens the condition; 就 goes after the subject of the second part.
+- 如果 下雨， 我 就 不 去。 | 如果下雨，我就不去。 | If it rains, I won't go.

@@ -1,0 +1,64 @@
+@@units
+# 1
+ahoj | dobré ráno | dobrý večer | na shledanou | děkuji | není zač | prosím | promiňte | ano | ne
+Jak se máte?
+Mám se dobře, děkuji.
+Jak se jmenujete?
+Jmenuji se Anna.
+Těší mě.
+Uvidíme se zítra!
+# 2
+já | ty | on | ona | přítel | student | učitel | jméno | země | jazyk
+Jsem student.
+On je můj přítel.
+Odkud jste?
+Jsem z Číny.
+Mluvím trochu česky.
+Nerozumím.
+# 3
+jeden | dva | tři | čtyři | pět | šest | sedm | osm | devět | deset
+Kolik to stojí?
+Je to moc drahé.
+Chtěl bych dva.
+Mám tři přátele.
+Je mi dvacet let.
+Je pět hodin.
+# 4
+voda | káva | čaj | chléb | rýže | maso | ryba | ovoce | vejce | mléko
+Chci pít vodu.
+Kávu, prosím.
+Nejím maso.
+Je to výborné.
+Jídelní lístek, prosím.
+Účet, prosím.
+# 5
+nádraží | letiště | hotel | toaleta | ulice | vlevo | vpravo | vlak | autobus | jízdenka
+Kde je toaleta?
+Kde je nádraží?
+Odbočte vlevo, prosím.
+Chtěl bych jednu jízdenku.
+Je to odsud daleko?
+Ztratil jsem se.
+@@sounds
+[要点 | Key sounds | 重音永远在第一音节；尖音符表示元音读长，和重音无关。 | Stress is always on the first syllable. The acute accent means a long vowel, not stress.]
+ř | r̝ | řeka | 河 | river
+č | tʃ | čaj | 茶 | tea
+š | ʃ | škola | 学校 | school
+ž | ʒ | žena | 女人 | woman
+ě | jɛ | město | 城市 | city
+ch | x | chléb | 面包 | bread
+c | ts | cena | 价格 | price
+ů, ú | uː | dům | 房子 | house
+@@grammar
+## 2 | být：是 | The verb být, to be
+*jsem, jsi, je, jsme, jste, jsou*。主语代词通常省略。
+*jsem, jsi, je, jsme, jste, jsou*. Subject pronouns are usually dropped.
+- Jsme doma. | 我们在家。 | We are at home.
+## 4 | ne- 直接加在动词前 | Negation with ne-
+否定前缀 *ne-* 和动词连写：mám → *ne*mám。
+Attach *ne-* to the verb: mám becomes *ne*mám.
+- Nemám čas. | 我没有时间。 | I don't have time.
+## 5 | 宾语变格 | The object form
+阴性 -a 作宾语变 *-u*：káva → káv*u*，voda → vod*u*。
+Feminine -a becomes *-u* as an object: káva, káv*u*; voda, vod*u*.
+- Vidím ženu. | 我看见一个女人。 | I see a woman.

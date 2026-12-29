@@ -1,0 +1,72 @@
+@@units
+# 1
+নমস্কার = nomoshkar | সুপ্রভাত = shuprobhat | শুভ সন্ধ্যা = shubho shondha | বিদায় = biday | ধন্যবাদ = dhonnobad | স্বাগতম = shagotom | দয়া করে = doya kore | দুঃখিত = dukkhito | হ্যাঁ = hyã | না = na
+আপনি কেমন আছেন? = apni kemon achhen?
+আমি ভালো আছি, ধন্যবাদ। = ami bhalo achhi, dhonnobad.
+আপনার নাম কী? = apnar nam ki?
+আমার নাম আনা। = amar nam Ana.
+আপনার সাথে দেখা হয়ে ভালো লাগল। = apnar shathe dækha hoye bhalo laglo.
+কাল দেখা হবে! = kal dækha hobe!
+# 2
+আমি = ami | তুমি = tumi | সে = she | সে = she | বন্ধু = bondhu | ছাত্র = chhatro | শিক্ষক = shikkhok | নাম = nam | দেশ = desh | ভাষা = bhasha
+আমি ছাত্র। = ami chhatro.
+সে আমার বন্ধু। = she amar bondhu.
+আপনি কোথা থেকে এসেছেন? = apni kotha theke eshechhen?
+আমি চীন থেকে এসেছি। = ami chin theke eshechhi.
+আমি একটু বাংলা বলতে পারি। = ami ektu bangla bolte pari.
+আমি বুঝতে পারছি না। = ami bujhte parchhi na.
+# 3
+এক = æk | দুই = dui | তিন = tin | চার = char | পাঁচ = pãch | ছয় = chhoy | সাত = shat | আট = at | নয় = noy | দশ = dosh
+এটার দাম কত? = etar dam koto?
+খুব বেশি দাম। = khub beshi dam.
+আমার দুটো চাই। = amar duto chai.
+আমার তিনজন বন্ধু আছে। = amar tinjon bondhu achhe.
+আমার বয়স কুড়ি বছর। = amar boyosh kuṛi bochhor.
+এখন পাঁচটা বাজে। = ækhon pãchta baje.
+# 4
+জল = jol | কফি = kofi | চা = cha | রুটি = ruti | ভাত = bhat | মাংস = mangsho | মাছ = machh | ফল = phol | ডিম = ḍim | দুধ = dudh
+আমি জল খেতে চাই। = ami jol khete chai.
+একটা কফি দিন। = ekta kofi din.
+আমি মাংস খাই না। = ami mangsho khai na.
+এটা খুব সুস্বাদু। = eta khub shushshadu.
+মেনুটা দিন। = menuta din.
+বিলটা দিন। = bilta din.
+# 5
+স্টেশন = steshon | বিমানবন্দর = bimanbondor | হোটেল = hoṭel | শৌচাগার = shouchagar | রাস্তা = rasta | বাম = bam | ডান = ḍan | ট্রেন = ṭren | বাস = bash | টিকিট = ṭikiṭ
+শৌচাগার কোথায়? = shouchagar kothay?
+স্টেশন কোথায়? = steshon kothay?
+দয়া করে বামে ঘুরুন। = doya kore bame ghurun.
+আমার একটা টিকিট চাই। = amar ekta ṭikiṭ chai.
+এখান থেকে কি দূরে? = ekhan theke ki dure?
+আমি পথ হারিয়েছি। = ami poth hariyechhi.
+@@sounds
+[元音 | Vowels | অ 多读 o。 | The letter অ is usually an open o.]
+অ | o | অনেক | 很多 | many
+আ | a | আম | 芒果 | mango
+ই | i | ইট | 砖 | brick
+উ | u | উট | 骆驼 | camel
+এ | e / æ | এক | 一 | one
+ও | o | ওজন | 重量 | weight
+[辅音 | Consonants | শ、ষ、স 在多数词里都读 sh。 | শ, ষ and স are all "sh" in most words.]
+ক | k | কলম | 笔 | pen
+খ | kh | খবর | 新闻 | news
+চ | ch | চা | 茶 | tea
+জ | j | জল | 水 | water
+ত | t (dental) | তিন | 三 | three
+ট | ṭ (curled) | টাকা | 钱 | money
+ব | b | বই | 书 | book
+ভ | bh | ভাত | 米饭 | cooked rice
+শ | sh | শহর | 城市 | city
+@@grammar
+## 2 | 现在时没有“是” | No "to be" in the present
+主语和表语直接相连。否定用 *নই / নয়*。
+Subject and description stand side by side. The negative uses *নই* or *নয়*.
+- সে শিক্ষক। = she shikkhok. | 他（她）是老师。 | He or she is a teacher.
+## 4 | 否定词在动词后 | Not comes after the verb
+*না* 放在动词后面，通常在句尾。
+*না* follows the verb, usually at the very end.
+- আমি জানি না। = ami jani na. | 我不知道。 | I don't know.
+## 5 | 我有：আমার … আছে | Saying "I have"
+字面是“我的……存在”。没有用 *নেই*。
+Literally "my … exists". For not having use *নেই*.
+- আমার সময় নেই। = amar shomoy nei. | 我没有时间。 | I don't have time.

@@ -1,0 +1,64 @@
+@@units
+# 1
+salve | bonum mane | bonum vesperum | vale | gratias | libenter | quaeso | ignosce | ita | non
+Quid agis?
+Bene me habeo, gratias.
+Quod nomen tibi est?
+Nomen mihi est Anna.
+Gaudeo te convenire.
+Cras te videbo!
+# 2
+ego | tu | is | ea | amicus | discipulus | magister | nomen | patria | lingua
+Discipulus sum.
+Is amicus meus est.
+Unde es?
+E Sinis venio.
+Paulum Latine loquor.
+Non intellego.
+# 3
+unus | duo | tres | quattuor | quinque | sex | septem | octo | novem | decem
+Quanti hoc constat?
+Nimis carum est.
+Duo volo.
+Tres amicos habeo.
+Viginti annos natus sum.
+Hora quinta est.
+# 4
+aqua | caffea | thea | panis | oryza | caro | piscis | fructus | ovum | lac
+Aquam bibere volo.
+Unam caffeam, quaeso.
+Carnem non edo.
+Hoc sapidum est.
+Indicem ciborum, quaeso.
+Rationem, quaeso.
+# 5
+statio | aeroportus | deversorium | latrina | via | sinistra | dextra | tramen | autoraeda | tessera
+Ubi est latrina?
+Ubi est statio?
+Verte ad sinistram, quaeso.
+Unam tesseram volo.
+Estne longe hinc?
+Aberravi.
+@@sounds
+[古典发音 | Classical pronunciation | c 和 g 永远读硬音，v 读 w。教会发音不同。 | c and g are always hard and v is w. Church Latin sounds different.]
+c | k | circus | 圆形竞技场 | circle, arena
+v | w | via | 道路 | road
+ae | ai | aes | 铜 | bronze
+oe | oi | poena | 惩罚 | penalty
+qu | kw | aqua | 水 | water
+g | ɡ | gens | 氏族 | clan
+i | j | iam | 已经 | already
+ph | pʰ | philosophia | 哲学 | philosophy
+@@grammar
+## 2 | esse：是 | The verb esse, to be
+*sum, es, est, sumus, estis, sunt*。主语通常省略，没有冠词。
+*sum, es, est, sumus, estis, sunt*. The subject is usually dropped, and there are no articles.
+- Amici sumus. | 我们是朋友。 | We are friends.
+## 4 | 格代替语序 | Cases instead of word order
+词尾标出作用：主语 aqu*a*，宾语 aqu*am*；amic*us*，amic*um*。因此语序很自由，动词常在句尾。
+The ending shows the role: subject aqu*a*, object aqu*am*; amic*us*, amic*um*. Word order is therefore free, with the verb often last.
+- Puella canem amat. | 女孩爱狗。 | The girl loves the dog.
+## 5 | -ne：是非问句 | Yes/no questions with -ne
+在第一个词后加 *-ne*。
+Attach *-ne* to the first word.
+- Venisne mecum? | 你跟我来吗？ | Are you coming with me?
