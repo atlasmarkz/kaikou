@@ -1,5 +1,5 @@
 import { useCallback, useMemo, useState } from 'react';
-import type { Course, Entry } from '../lib/types.ts';
+import type { Course, Entry, Item } from '../lib/types.ts';
 import { lesson, question, shuffle, type Ex } from '../lib/exercises.ts';
 import { gloss, nameOf, nextStop } from '../lib/course.ts';
 import { T, courseState, finish, get, type Result } from '../lib/store.ts';
@@ -36,7 +36,7 @@ export function Lesson({ c, id }: { c: Course; id: string }) {
   }, [c, code, id, jump, n, test]);
   if (!valid) return <div className="empty"><h1>{T('没有这一课', 'There is no such lesson')}</h1><a className="btn" href={`#/c/${code}`}>{T('回到课程', 'Back to the course')}</a></div>;
   if (!jump && n > courseState(code).open && !res) return <div className="empty"><h1>{T('这一站还没有开放', 'This station is still locked')}</h1><p>{T('先通过上一站的出站小测，或做一次跳站测试。', 'Pass the previous checkpoint first, or take the skip test.')}</p><div className="row center"><a className="btn" href={`#/c/${code}/lesson/j${n}`}>{T('做跳站测试', 'Take the skip test')}</a><a className="btn plain" href={`#/c/${code}`}>{T('回到课程', 'Back to the course')}</a></div></div>;
-  if (res) return <Arrive c={c} {...res} test={test} title={c.units[n - 1][get().ui]} again={() => { setRes(null); setRound(round + 1); }} />;
+  if (res) return <Arrive c={c} {...res} test={test} title={c.units[n - 1][get().ui]} name={c.units[n - 1].words[0].it} again={() => { setRes(null); setRound(round + 1); }} />;
   return <Ready key={round} c={c} make={(v) => lesson(c, id, options(v))}>{(exs) => <Player c={c} exs={exs} onDone={done} onQuit={() => go(`c/${code}`)} />}</Ready>;
 }
 
@@ -60,13 +60,13 @@ export function Review({ c }: { c: Course }) {
 }
 const due = (c: Course, max = 20) => Object.entries(courseState(c.meta.code).cards).filter(([, k]) => isDue(k)).sort((a, b) => a[1][0] - b[1][0]).slice(0, max).map(([id]) => c.byId.get(id)).filter((x): x is Entry => !!x);
 
-export function Arrive({ c, o, r, passed, test, title, left, again }: { c: Course; o: Outcome; r: Result; passed: boolean; test: boolean; title: string; left?: number; again: () => void }) {
+export function Arrive({ c, o, r, passed, test, title, name, left, again }: { c: Course; o: Outcome; r: Result; passed: boolean; test: boolean; title: string; name?: Item; left?: number; again: () => void }) {
   const code = c.meta.code; const ui = get().ui; const nxt = nextStop(c, courseState(code));
   const hard = useMemo(() => Object.entries(o.marks).filter(([, m]) => m === 'again').map(([id]) => c.byId.get(id)).filter((x): x is Entry => !!x), [o, c]);
   return (
     <div className="arrive" style={lineStyle(c.meta)}>
       <h1>{passed ? (test ? T('通过，下一站已开放', 'Passed. The next station is open') : T('到站', 'You have arrived')) : T(`这次 ${o.accuracy}%，需要 ${PASS}%`, `${o.accuracy}% this time. You need ${PASS}%`)}</h1>
-      <div className="sign"><div className="sign-main"><span className="lg target">{title}</span></div><div className="sign-band"><span>{T(`正确率 ${o.accuracy}%`, `${o.accuracy}% correct`)}</span><span>+{r.xp} XP</span></div></div>
+      <div className="sign intro"><div className="sign-main">{name && <Target it={name} code={code} className="xl" />}<span className="lg target">{title}</span></div><div className="sign-band"><span>{T(`正确率 ${o.accuracy}%`, `${o.accuracy}% correct`)}</span><span>+{r.xp} XP</span></div></div>
       {r.earned.map((b) => <p key={b.id} className="earned"><span aria-hidden="true">{b.icon}</span><strong>{T('获得成就：', 'New badge: ')}{b[ui]}</strong><span>{ui === 'zh' ? b.dzh : b.den}</span></p>)}
       {hard.length > 0 && <section><h2>{T('再看一眼这些', 'Look at these once more')}</h2><ul className="wordlist">{hard.map((e) => <li key={e.id}><Say text={e.it.t} code={code} /><Target it={e.it} code={code} /><span className="muted">{gloss(e, code, ui)}</span></li>)}</ul></section>}
       <div className="row center">

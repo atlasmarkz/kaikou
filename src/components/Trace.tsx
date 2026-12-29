@@ -22,7 +22,7 @@ export function Trace({ glyphs, start, code, tag, onClose }: { glyphs: Glyph[]; 
   const step = (d: number) => setI((n) => (n + d + glyphs.length) % glyphs.length);
   return (
     <Dialog title={T('描写练习', 'Trace the letter')} onClose={onClose}>
-      <p className="trace-info"><strong>{cur.s}</strong><Say text={cur.say} code={code} /><span className="muted">{i + 1} / {glyphs.length}</span></p>
+      <p className="trace-info"><strong className="read">{cur.s}</strong><Say text={cur.say} code={code} /><span className="muted">{i + 1} / {glyphs.length}</span></p>
       <div className="trace">
         {model && <span className="trace-model" lang={tag} aria-hidden="true" style={{ fontSize: `${Math.min(220, 330 / Math.max(1, [...cur.g].length * 0.75))}px` }}>{cur.g}</span>}
         <canvas ref={cv} width={600} height={600} aria-label={T(`书写区：${cur.g}`, `Writing area: ${cur.g}`)}

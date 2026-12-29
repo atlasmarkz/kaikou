@@ -18,6 +18,7 @@ export function review(prev: Stored | undefined, mark: Mark, now = Date.now()): 
   const card = prev ? toCard(prev) : createEmptyCard(new Date(now));
   return pack(engine.next(card, new Date(now), RATE[mark]).card, now);
 }
-export const isDue = (s: Stored, now = Date.now()) => s[0] <= now;
+/** Due any time on its day, so yesterday evening's lesson is ready to review this morning. */
+export const isDue = (s: Stored, now = Date.now()) => s[0] <= new Date(now).setHours(23, 59, 59, 999);
 /** new -> learning -> known, for the word list */
 export const strength = (s?: Stored): 0 | 1 | 2 | 3 => (!s ? 0 : s[2] < 7 ? 1 : s[2] < 30 ? 2 : 3);

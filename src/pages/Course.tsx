@@ -10,7 +10,7 @@ export function CourseHome({ c }: { c: Course }) {
   const { meta } = c; const code = meta.code; const s = get(); const ui = s.ui; const st = courseState(code);
   const nxt = nextStop(c, st);
   const [open, setOpen] = useState<number | null>(nxt?.unit ?? null);
-  useEffect(() => { if (nxt && nxt.unit > 2) document.getElementById(`unit-${nxt.unit}`)?.scrollIntoView({ block: 'center' }); }, []);
+  useEffect(() => { if (nxt && nxt.unit > 2 && innerWidth > 900) document.getElementById(`unit-${nxt.unit}`)?.scrollIntoView({ block: 'center' }); }, []);
   const due = Object.values(st.cards).filter((k) => isDue(k)).length;
   const today = s.days[dayKey()]?.xp ?? 0; const run = streak(s.days);
   const nu = nxt && c.units[nxt.unit - 1];

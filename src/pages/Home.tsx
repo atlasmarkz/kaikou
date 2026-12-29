@@ -70,7 +70,7 @@ function Board({ list }: { list: LangInfo[] }) {
     <div className="board" style={lineStyle(l)} onPointerEnter={() => setAuto(false)} onFocus={() => setAuto(false)}>
       <div className="board-main" key={l.code}>
         <p className={`board-hello${l.hello.t.length > 11 ? ' long' : ''}`}><Hello l={l} /></p>
-        <p className="board-read">{l.hello.r && <span>{l.hello.r}</span>}<Say text={l.hello.t} code={l.code} /></p>
+        <p className="board-read">{l.hello.r && <span className="read">{l.hello.r}</span>}<Say text={l.hello.t} code={l.code} /></p>
       </div>
       <div className="board-band">
         <button onClick={() => step(-1)} aria-label={T(`上一门：${prev.zh}`, `Previous: ${prev.en}`)}><Icon name="left" /><span>{nameOf(prev, ui, true)}</span></button>

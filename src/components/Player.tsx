@@ -6,10 +6,11 @@ import { checkBuilt, checkTyped, isRight, similarity, tokenReadings, tokens, typ
 import { canListen, chime, hush, listen, speak } from '../lib/speech.ts';
 import { T, get } from '../lib/store.ts';
 import type { Mark } from '../lib/srs.ts';
-import { Icon, Say, Target, lineStyle } from './ui.tsx';
+import { Icon, Ruby, Say, Target, lineStyle } from './ui.tsx';
 
 export interface Outcome { accuracy: number; marks: Record<string, Mark>; asked: number }
-interface Turn { ex: Ex; retry: boolean }
+/** `retry` counts how often this question has come back; after three it is left to the review plan. */
+interface Turn { ex: Ex; retry: number }
 type Answer = { v: Verdict; said?: string };
 
 const quiet = (x: Ex): Ex | null => {
@@ -22,7 +23,7 @@ const graded = (x: Ex) => x.t !== 'intro' && x.t !== 'speak';
 
 export function Player({ c, exs, onDone, onQuit }: { c: Course; exs: Ex[]; onDone: (o: Outcome) => void; onQuit: () => void }) {
   const code = c.meta.code;
-  const [queue, setQueue] = useState<Turn[]>(() => exs.map((ex) => ({ ex, retry: false })));
+  const [queue, setQueue] = useState<Turn[]>(() => exs.map((ex) => ({ ex, retry: 0 })));
   const [at, setAt] = useState(0);
   const [ans, setAns] = useState<Answer | null>(null);
   const [leaving, setLeaving] = useState(false);
@@ -44,7 +45,7 @@ export function Player({ c, exs, onDone, onQuit }: { c: Course; exs: Ex[]; onDon
         const was = t.marks[e.id];
         t.marks[e.id] = was === 'again' || (was === 'hard' && now === 'good') ? was : now;
       }
-      if (!ok) setQueue((q) => [...q, { ex, retry: true }]);
+      if (!ok && retry < 3) setQueue((q) => [...q, { ex, retry: retry + 1 }]);
     }
   }, [ans, at, queue]);
 
@@ -89,7 +90,7 @@ export function Player({ c, exs, onDone, onQuit }: { c: Course; exs: Ex[]; onDon
         </div>
       ) : (
         <div className="stage" ref={box} tabIndex={-1} key={at}>
-          {turn.retry && <p className="again">{T('再试一次', 'Once more')}</p>}
+          {turn.retry > 0 && <p className="again">{T('再试一次', 'Once more')}</p>}
           <View c={c} ex={turn.ex} ans={ans} answer={answer} next={next} />
           {usesAudio && !ans && <button className="link quiet" onClick={mute}>{T('现在不方便听或说', "Can't listen or speak now")}</button>}
         </div>
@@ -203,6 +204,13 @@ function Match({ c, ex, answer }: V<'match'>) {
   return <><h1 className="ask">{T('配对', 'Match the pairs')}</h1><div className="match"><div>{ex.pairs.map((e) => cell('a', e))}</div><div>{right.map((e) => cell('b', e))}</div></div></>;
 }
 
+/** Readings for the words of a sentence and its unit, so tiles and options can show them. */
+function wordReadings(c: Course, e: Entry): Map<string, string> {
+  const m = new Map<string, string>();
+  if (get().reading) for (const s of [e, ...c.units.flatMap((u) => (u.n === e.unit ? [...u.sents, ...u.words] : []))]) { const r = tokenReadings(s.it); if (r) tokens(s.it).forEach((w, i) => { if (!m.has(w) && r[i] && r[i] !== w) m.set(w, r[i]); }); }
+  return m;
+}
+
 function Build({ c, ex, ans, answer }: V<'build'>) {
   const code = c.meta.code; const { e, listen: aud, tiles } = ex;
   const [picked, setPicked] = useState<number[]>([]);
@@ -213,10 +221,10 @@ function Build({ c, ex, ans, answer }: V<'build'>) {
     addEventListener('keydown', on, true); return () => removeEventListener('keydown', on, true);
   });
   const l = c.meta;
-  const reads = useMemo(() => { const r = tokenReadings(e.it); const m = new Map<string, string>(); if (r && get().reading) tokens(e.it).forEach((w, i) => m.set(w, r[i])); if (get().reading) c.units[e.unit - 1].sents.forEach((s) => { const rr = tokenReadings(s.it); if (rr) tokens(s.it).forEach((w, i) => m.has(w) || m.set(w, rr[i])); }); return m; }, [e, c]);
+  const reads = useMemo(() => wordReadings(c, e), [c, e]);
   const tile = (i: number, inBank: boolean) => (
     <button key={i} className={`tile${inBank && picked.includes(i) ? ' used' : ''}`} disabled={!!ans || (inBank && picked.includes(i))} lang={l.tag}
-      onClick={() => setPicked((p) => (inBank ? [...p, i] : p.filter((x) => x !== i)))}>{tiles[i]}{reads.get(tiles[i]) && reads.get(tiles[i]) !== tiles[i] && <small dir="ltr">{reads.get(tiles[i])}</small>}</button>
+      onClick={() => setPicked((p) => (inBank ? [...p, i] : p.filter((x) => x !== i)))}>{tiles[i]}{reads.get(tiles[i]) && <small className="read" dir="ltr">{reads.get(tiles[i])}</small>}</button>
   );
   return (
     <>
@@ -232,15 +240,16 @@ function Build({ c, ex, ans, answer }: V<'build'>) {
 function Cloze({ c, ex, ans, answer }: V<'cloze'>) {
   const code = c.meta.code; const l = c.meta; const { e, at, options } = ex;
   const [pick, setPick] = useState<string | null>(null);
-  const toks = tokens(e.it);
+  const toks = tokens(e.it); const reads = useMemo(() => wordReadings(c, e), [c, e]);
+  const word = (w: string) => (reads.get(w) ? <Ruby base={w} read={reads.get(w)!} code={code} /> : w);
   const choose = useCallback((o: string) => { if (!pick) { setPick(o); speak(e.it.t, code); answer(o === toks[at] ? 'ok' : 'wrong'); } }, [pick, e, code, answer, toks, at]);
   useEffect(() => { const on = (k: KeyboardEvent) => { const o = options[+k.key - 1]; if (o && !ans) choose(o); }; addEventListener('keydown', on); return () => removeEventListener('keydown', on); }, [options, choose, ans]);
   const gap = ['ja', 'zh', 'yue', 'th'].includes(code) ? '' : ' ';
   return (
     <>
       <h1 className="ask">{T('填上缺的词', 'Fill the gap')}</h1>
-      <div className="prompt col"><p className="target lg"><span className="tt" lang={l.tag} dir={l.rtl ? 'rtl' : 'ltr'}>{toks.map((w, i) => <span key={i}>{i === at ? <span className={`gap${pick ? ' filled' : ''}`}>{pick ? w : '\u00a0'}</span> : w}{gap}</span>)}</span></p><G e={e} code={code} className="muted" /></div>
-      <div className="options two">{options.map((o, i) => <button key={o} disabled={!!pick} onClick={() => choose(o)} className={`opt${pick ? (o === toks[at] ? ' right' : o === pick ? ' wrong' : ' dim') : ''}`}><kbd>{i + 1}</kbd><span className="tt" lang={l.tag}>{o}</span></button>)}</div>
+      <div className="prompt col"><p className="target lg"><span className="tt" lang={l.tag} dir={l.rtl ? 'rtl' : 'ltr'}>{toks.map((w, i) => <span key={i}>{i === at ? <span className={`gap${pick ? ' filled' : ''}`}>{pick ? word(w) : '\u00a0'}</span> : word(w)}{gap}</span>)}</span></p><G e={e} code={code} className="muted" /></div>
+      <div className="options two">{options.map((o, i) => <button key={o} disabled={!!pick} onClick={() => choose(o)} className={`opt${pick ? (o === toks[at] ? ' right' : o === pick ? ' wrong' : ' dim') : ''}`}><kbd>{i + 1}</kbd><span className="target"><span className="tt" lang={l.tag}>{o}</span>{reads.get(o) && <small className="roman" dir="ltr">{reads.get(o)}</small>}</span></button>)}</div>
     </>
   );
 }

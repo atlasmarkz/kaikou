@@ -26,7 +26,7 @@ export function Sounds({ c }: { c: Course }) {
       {c.sounds.map((g) => (
         <section key={g.en} className="sgroup"><h2>{g[ui]}</h2>{(ui === 'zh' ? g.nzh : g.nen) && <p>{ui === 'zh' ? g.nzh : g.nen}</p>}
           <ul className={`sgrid${g.items.some((x) => x.ex) ? '' : ' kana'}`}>{g.items.map((x, i) => { at++; const me = at; return (
-            <li key={i}><button className="snd" disabled={!voice && !SCRIPT.has(code)} onClick={() => { if (!speak(x.ex ?? x.g, code) && SCRIPT.has(code)) setTrace(me); }}><span className="snd-g" lang={c.meta.tag}>{x.g}</span><span className="snd-s">{x.s}</span>{x.ex && <span className="snd-ex"><span lang={c.meta.tag}>{x.ex}</span><span className="muted">{gloss(x, code, ui)}</span></span>}</button></li>); })}</ul>
+            <li key={i}><button className="snd" disabled={!voice && !SCRIPT.has(code)} onClick={() => { if (!speak(x.ex ?? x.g, code) && SCRIPT.has(code)) setTrace(me); }}><span className="snd-g" lang={c.meta.tag}>{x.g}</span><span className="snd-s read">{x.s}</span>{x.ex && <span className="snd-ex"><span lang={c.meta.tag}>{x.ex}</span><span className="muted">{gloss(x, code, ui)}</span></span>}</button></li>); })}</ul>
         </section>))}
       {trace !== null && <Trace glyphs={glyphs} start={trace} code={code} tag={c.meta.tag} onClose={() => setTrace(null)} />}
     </div>
@@ -44,7 +44,7 @@ function LetterQuiz({ c, onClose, onAgain }: { c: Course; onClose: () => void; o
   const { x, opts } = qs[i];
   return (
     <div className="quiz"><p className="muted">{i + 1} / {qs.length}{T('，这个字母怎么读？', '. What sound is this?')}</p><p className="quiz-g" lang={c.meta.tag}>{x.g}</p>
-      <div className="options four">{opts.map((o) => <button key={o} disabled={!!pick} className={`opt${pick ? (o === x.s ? ' right' : o === pick ? ' wrong' : ' dim') : ''}`} onClick={() => { setPick(o); if (o === x.s) setOk(ok + 1); speak(x.ex ?? x.g, code); }}>{o}</button>)}</div>
+      <div className="options four">{opts.map((o) => <button key={o} disabled={!!pick} className={`opt read${pick ? (o === x.s ? ' right' : o === pick ? ' wrong' : ' dim') : ''}`} onClick={() => { setPick(o); if (o === x.s) setOk(ok + 1); speak(x.ex ?? x.g, code); }}>{o}</button>)}</div>
       <div className="row">{pick && <button className="btn" autoFocus onClick={() => { setPick(''); setI(i + 1); }}>{T('继续', 'Continue')}</button>}<button className="link" onClick={onClose}>{T('结束测验', 'End the quiz')}</button></div></div>
   );
 }

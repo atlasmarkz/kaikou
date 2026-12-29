@@ -1,6 +1,5 @@
 import { createRoot } from 'react-dom/client';
-import '@fontsource-variable/sofia-sans/wght.css';
-import '@fontsource-variable/sofia-sans-condensed/wght.css';
+import './styles/fonts.css';
 import './styles/base.css';
 import './styles/pages.css';
 import { App } from './App.tsx';

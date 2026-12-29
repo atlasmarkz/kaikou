@@ -32,7 +32,7 @@ export function kanaToRomaji(kana: string): string {
   }
   return out;
 }
-const JA_WORD: Record<string, string> = { は: 'wa', へ: 'e', を: 'o', こんにちは: 'konnichiwa', こんばんは: 'konbanwa', では: 'dewa', には: 'niwa', とは: 'towa', じゃあ: 'jaa' };
+const JA_WORD: Record<string, string> = { は: 'wa', へ: 'e', を: 'o', こんにちは: 'konnichiwa', こんばんは: 'konbanwa', では: 'dewa', には: 'niwa', とは: 'towa', じゃあ: 'jaa', おはようございます: 'ohayou gozaimasu', どういたしまして: 'dou itashimashite' };
 export function jaTokenRomaji(reading: string): string {
   const m = reading.match(/^(.*?)([。、？！…・]*)$/u)!;
   const punct: Record<string, string> = { '。': '.', '、': ',', '？': '?', '！': '!' };
