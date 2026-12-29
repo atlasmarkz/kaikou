@@ -86,7 +86,8 @@ export function checkBuilt(picked: string[], it: Item, code: string): Verdict {
   const want = tokens(it);
   const j = (x: string[]) => norm(x.join(' '), code);
   if (j(picked) === j(want)) return 'ok';
-  if (picked.length === want.length && j([...picked].sort()) === j([...want].sort())) return 'order';
+  const bag = (x: string[]) => x.map((w) => norm(w, code)).sort().join(' ');
+  if (picked.length === want.length && bag(picked) === bag(want)) return 'order';
   return 'wrong';
 }
 
