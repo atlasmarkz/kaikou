@@ -21,7 +21,7 @@ END = re.compile(r'[.!?。！？؟।…]$')
 # ---------------------------------------------------------------- sound
 def tidy(a, sr):
     """Cut silence, set an even loudness, soften the ends. Returns nothing when there is no voice in it."""
-    if len(a) < sr // 5 or np.abs(a).max() < .04: return a[:0]
+    if len(a) < sr // 10 or np.abs(a).max() < .04: return a[:0]
     w = sr // 100; n = len(a) // w; e = np.sqrt((a[:n * w].reshape(n, w) ** 2).mean(1) + 1e-12)
     on = np.where(e > max(e.max() * .02, 1e-4))[0]
     a = a[max(0, on[0] * w - int(.05 * sr)):min(len(a), (on[-1] + 1) * w + int(.12 * sr))].copy()
@@ -40,7 +40,7 @@ def pieces(a, sr):
             quiet += 1
             if quiet >= 6: out.append((start, i - quiet + 1)); start = None; quiet = 0
     if start is not None: out.append((start, n))
-    return [a[max(0, s - 3) * w:(t + 3) * w] for s, t in out if t - s >= 8]
+    return [a[max(0, s - 3) * w:(t + 3) * w] for s, t in out if t - s >= 6]
 
 def mp3(a, sr, path):
     tmp = str(path) + '.part'
@@ -51,7 +51,7 @@ def mp3(a, sr, path):
 def expect(t):
     """Seconds a line should take."""
     h = len(HAN.findall(t)); return .45 + h * .21 + len(re.sub(r'[\W_]', '', HAN.sub('', t))) * .075
-def fits(a, sr, t): d = len(a) / sr - .17; e = expect(t); return .12 < d < (.9 if one(t) else e * 2.1 + .5)
+def fits(a, sr, t): d = len(a) / sr - .17; e = expect(t); return .05 < d < .9 if one(t) else .12 < d < e * 2.1 + .5  # 책 or 역 is over in a moment
 
 # ---------------------------------------------------------------- listening
 SIMPLE = str.maketrans(json.loads((HERE / 'hans.json').read_text()))
