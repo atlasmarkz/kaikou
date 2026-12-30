@@ -26,6 +26,54 @@ units.forEach((u, i) => { if (u.words.length !== 10 || u.sents.length !== 6) err
 talks.forEach((d, i) => { if (d.lines.length !== 6) errors.push(`curriculum dialogue ${i + 1}: ${d.lines.length} lines`); });
 writeFileSync(out + 'curriculum.json', JSON.stringify({ units, talks }));
 
+// ---------- conversations ----------
+type Turn = { say: string; replies: { id: string; to: string }[]; end?: { zh: string; en: string } };
+type Scene = { id: string; unit: number; zh: string; en: string; dzh: string; den: string; icon: string; wzh: string; wen: string; voice: string; nodes: Record<string, Turn> };
+const lines: Record<string, { zh: string; en: string }> = {}; // new lines only, by id
+const perBlock: Record<string, { n: number; starter: number }> = {};
+const quick: { q: string; a: string[] }[][] = [];
+const scenes: Scene[] = [];
+{
+  let block = ''; let scene: Scene | null = null; let node: Turn | null = null; let qUnit = 0;
+  const bad = (w: string, m: string) => errors.push(`scenes ${w}: ${m}`);
+  const newLine = (raw: string, w: string) => {
+    const [zh, en] = split(raw); if (!zh || !en) bad(w, `needs both languages: ${raw}`);
+    const c = (perBlock[block] ??= { n: 0, starter: 0 }); c.n++;
+    if (block === 'h' || (block === 'q' ? qUnit <= 5 : scene!.unit <= 5)) c.starter = c.n;
+    const id = block[0] === 's' ? `${block}n${c.n}` : `${block}${c.n}`; lines[id] = { zh, en }; return id;
+  };
+  const ref = (raw: string, w: string) => (/^@\d+$/.test(raw) ? `${block}n${raw.slice(1)}` : raw.startsWith('@') ? raw.slice(1) : newLine(raw, w));
+  readFileSync(root + 'content/scenes.txt', 'utf8').split('\n').forEach((l0, i) => {
+    const l = l0.trim(); const w = `line ${i + 1}`;
+    if (!l || l.startsWith('//')) return;
+    if (l.startsWith('# ')) {
+      const h = split(l.slice(2)); block = h[0]; scene = null; node = null;
+      if (block[0] === 's') { const [id, u, zh, en, dzh, den, icon, wzh, wen, voice] = h; if (!/^[fgm]$/.test(voice ?? '')) bad(w, 'scene head'); scene = { id, unit: +u.replace('unit ', ''), zh, en, dzh, den, icon, wzh, wen, voice, nodes: {} }; scenes.push(scene); }
+    } else if (block === 'h') newLine(l.slice(2), w);
+    else if (block === 'q') {
+      if (l.startsWith('@ ')) { qUnit = +l.slice(2); quick.push([]); if (quick.length !== qUnit) bad(w, 'unit order'); }
+      else if (l.startsWith('Q ')) quick.at(-1)!.push({ q: ref(l.slice(2), w), a: [] });
+      else if (l.startsWith('A ')) quick.at(-1)!.at(-1)!.a.push(ref(l.slice(2), w)); else bad(w, l);
+    } else if (l.startsWith(':')) scene!.nodes[l.slice(1)] = node = { say: '', replies: [] };
+    else if (l.startsWith('N ')) node!.say = ref(l.slice(2), w);
+    else if (l.startsWith('R ')) { const m = l.slice(2).match(/^(.*?)\s+>\s+(\w+)$/); if (!m) bad(w, l); else node!.replies.push({ id: ref(m[1], w), to: m[2] }); }
+    else if (l.startsWith('* ')) { const [zh, en] = split(l.slice(2)); node!.end = { zh, en }; } else bad(w, l);
+  });
+  const known = (id: string, starter: boolean) => { if (lines[id]) return true; const u = id.match(/^u(\d+)[ws]\d+$/); if (u) return +u[1] <= (starter ? 5 : 24); const d = id.match(/^d(\d)l[0-5]$/); return !!d && +d[1] <= (starter ? 3 : 8); };
+  quick.forEach((qs, i) => qs.forEach((x) => { if (!x.a.length) bad(`unit ${i + 1}`, `no answer to ${x.q}`); [x.q, ...x.a].forEach((id) => { if (!known(id, i < 5)) bad(`unit ${i + 1}`, `unknown line ${id}`); }); }));
+  if (quick.length !== units.length) bad('quick', `${quick.length} units`);
+  for (const s of scenes) {
+    const seen = new Set<string>(); const go = (k: string) => { if (seen.has(k)) return; seen.add(k); const t = s.nodes[k]; if (!t) return bad(s.id, `no node ${k}`); if (!t.say || !known(t.say, s.unit <= 5)) bad(s.id, `${k}: line ${t.say}`); if (!t.end === !t.replies.length) bad(s.id, `${k} needs either replies or an ending`); t.replies.forEach((r) => { if (!known(r.id, s.unit <= 5)) bad(s.id, `${k}: line ${r.id}`); go(r.to); }); };
+    go('start'); for (const k of Object.keys(s.nodes)) if (!seen.has(k)) bad(s.id, `${k} cannot be reached`);
+    if (Object.values(s.nodes).filter((t) => t.end).length < 2) bad(s.id, 'needs two endings');
+    const ends = new Set(Object.keys(s.nodes).filter((k) => s.nodes[k].end));
+    for (let n = -1; n !== ends.size;) { n = ends.size; for (const [k, t] of Object.entries(s.nodes)) if (t.replies.some((r) => ends.has(r.to))) ends.add(k); }
+    for (const k of Object.keys(s.nodes)) if (!ends.has(k)) bad(s.id, `no ending can be reached from ${k}`);
+  }
+}
+writeFileSync(out + 'scenes.json', JSON.stringify({ lines, quick, scenes }));
+export const conversation = { lines, quick, scenes, talks };
+
 // ---------- languages ----------
 const NOSPACE = new Set(['ja', 'zh', 'th', 'yue']);
 const P = `\\s\\d.,!?;:'"’‘“”„«»()¿¡…\\-–—/%`;
@@ -92,13 +140,24 @@ function parseItem(raw: string, code: string, where: string, spaced = true): Ite
   return r ? { t: text, r } : { t: text };
 }
 
+// content/resources.txt: shows and learning sites per language
+const watch: Record<string, object[]> = {}; let wcode = '';
+readFileSync(root + 'content/resources.txt', 'utf8').split('\n').forEach((line, i) => {
+  if (!line.trim() || line.startsWith('#')) return;
+  if (line.startsWith('@@')) { wcode = line.slice(2).trim(); watch[wcode] = []; return; }
+  const [kind, level, url, t, zh, en, year, where, nzh, nen, more] = line.split('|').map((x) => x.trim());
+  if (!/^(tv|site)$/.test(kind) || !/^[AB][12]$/.test(level) || !/^https?:\/\/[^ ]+$/.test(url) || !t || !zh || !en || !/^(\d{4})?$/.test(year ?? '') || !where || !nzh || !nen || more !== undefined) errors.push(`resources line ${i + 1}: ${line}`);
+  watch[wcode].push({ kind, level, url, t, zh, en, ...(year ? { year: +year } : {}), where, nzh, nen });
+});
+
 const compareItems: Record<string, { w: Item[][]; s: Item[][] }> = {};
-const stats: Record<string, { units: number; words: number; sents: number; talks: number; notes: number }> = {};
+const stats: Record<string, { units: number; words: number; sents: number; talks: number; scenes: number; chats: number; notes: number }> = {};
 for (const lang of languages) {
   const { code } = lang;
   const file = root + `content/langs/${code}.txt`;
   if (!existsSync(file)) { errors.push(`${code}: no content file`); continue; }
-  const res = { units: [] as { w: Item[]; s: Item[] }[], talks: [] as Item[][], sounds: [] as unknown[], grammar: [] as unknown[] };
+  const res = { units: [] as { w: Item[]; s: Item[] }[], talks: [] as Item[][], sounds: [] as unknown[], grammar: [] as unknown[], extra: {} as Record<string, Item & { zh?: string; en?: string }>, watch: watch[code] ?? [] };
+  const blocks: Record<string, number> = {}; let block = '';
   let mode = ''; let cur: { w: Item[]; s: Item[] } | null = null; let talk: Item[] | null = null;
   let sound: { zh: string; en: string; nzh: string; nen: string; items: unknown[] } | null = null;
   let gram: { u: number; zh: string; en: string; bzh: string; ben: string; ex: unknown[] } | null = null;
@@ -112,6 +171,11 @@ for (const lang of languages) {
       else if (talk) talk.push(parseItem(line, code, where));
       else if (cur && !cur.w.length) cur.w = split(line).map((x) => parseItem(x, code, where));
       else cur!.s.push(parseItem(line, code, where));
+    } else if (mode === 'talk') {
+      if (/^# d\d/.test(line)) { talk = []; res.talks.push(talk); }
+      else if (line.startsWith('# ')) { talk = null; block = line.slice(2); blocks[block] = 0; }
+      else if (talk) talk.push(parseItem(line, code, where));
+      else { const [text, own] = line.split(' ~ '); const n = ++blocks[block]; const [zh, en] = own ? split(own) : []; res.extra[block[0] === 's' ? `${block}n${n}` : `${block}${n}`] = { ...parseItem(text, code, where), ...(own ? { zh, en } : {}) }; }
     } else if (mode === 'sounds') {
       if (line.startsWith('[')) { const [zh, en, nzh = '', nen = ''] = split(line.replace(/^\[|\]$/g, '')); sound = { zh, en, nzh, nen, items: [] }; res.sounds.push(sound); }
       else { const [g, s, ex = '', zh = '', en = ''] = split(line); if (!g || !s) errors.push(`${code} ${where}: sound row: ${line}`); sound!.items.push({ g, s, ...(ex ? { ex, zh, en } : {}) }); }
@@ -124,16 +188,18 @@ for (const lang of languages) {
   const want = lang.full ? 24 : 5;
   if (res.units.length !== want) errors.push(`${code}: ${res.units.length} units, want ${want}`);
   res.units.forEach((u, i) => { if (u.w.length !== 10 || u.s.length !== 6) errors.push(`${code} unit ${i + 1}: ${u.w.length} words, ${u.s.length} sentences`); });
-  if (res.talks.length !== (lang.full ? 8 : 0)) errors.push(`${code}: ${res.talks.length} dialogues`);
+  if (res.talks.length !== (lang.full ? 8 : 3)) errors.push(`${code}: ${res.talks.length} dialogues`);
   res.talks.forEach((d, i) => { if (d.length !== 6) errors.push(`${code} dialogue ${i + 1}: ${d.length} lines`); });
+  for (const [b, c] of Object.entries(perBlock)) { const n = lang.full ? c.n : c.starter; if ((blocks[b] ?? 0) !== n) errors.push(`${code} # ${b}: ${blocks[b] ?? 0} lines, want ${n}`); }
   if (!res.sounds.length) errors.push(`${code}: no sounds`);
   if (!res.grammar.length) errors.push(`${code}: no grammar`);
+  for (const k of ['tv', 'site']) if (!res.watch.some((x) => (x as { kind: string }).kind === k)) errors.push(`${code}: no ${k} in resources.txt`);
   writeFileSync(out + `lang/${code}.json`, JSON.stringify(res));
   compareItems[code] = { w: res.units.slice(0, 5).map((u) => u.w.map(({ t, r }) => ({ t, r }))), s: res.units.slice(0, 5).map((u) => u.s.map(({ t, r }) => ({ t, r }))) };
-  stats[code] = { units: res.units.length, words: res.units.length * 10, sents: res.units.length * 6 + res.talks.length * 6, talks: res.talks.length, notes: res.grammar.length };
+  stats[code] = { units: res.units.length, words: res.units.length * 10, sents: res.units.length * 6 + res.talks.length * 6 + Object.keys(res.extra).length, talks: res.talks.length, scenes: scenes.filter((s) => s.unit <= want).length, chats: want, notes: res.grammar.length };
 }
 writeFileSync(out + 'compare.json', JSON.stringify(compareItems));
-writeFileSync(out + 'languages.json', JSON.stringify(languages.map((l) => ({ ...l, stats: stats[l.code], hello: compareItems[l.code]?.w[0][0] }))));
+writeFileSync(out + 'languages.json', JSON.stringify(languages.map((l) => ({ ...l, stats: stats[l.code], hello: compareItems[l.code]?.w[0][0], show: ((x) => x && { t: x.t, zh: x.zh, en: x.en })((watch[l.code] as { kind: string; t: string; zh: string; en: string }[])?.find((x) => x.kind === 'tv')) }))));
 const extra = readdirSync(root + 'content/langs').filter((f) => !languages.some((l) => f === l.code + '.txt'));
 if (extra.length) errors.push(`files without a language entry: ${extra}`);
 if (errors.length) { console.error(errors.slice(0, 60).join('\n') + `\n${errors.length} content errors`); process.exit(1); }

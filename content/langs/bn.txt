@@ -70,3 +70,77 @@ Subject and description stand side by side. The negative uses *নই* or *ন�
 字面是“我的……存在”。没有用 *নেই*。
 Literally "my … exists". For not having use *নেই*.
 - আমার সময় নেই। = amar shomoy nei. | 我没有时间。 | I don't have time.
+@@talk
+# d1
+হাই! আমার নাম আনা। আর তোমার? = hai! amar nam Ana. ar tomar?
+হ্যালো, আনা। আমার নাম টম। = hyalo, Ana. amar nam ṭom.
+দেখা হয়ে ভালো লাগল, টম। তুমি কোথা থেকে এসেছ? = dækha hoye bhalo laglo, ṭom. tumi kotha theke eshechho?
+আমি কানাডা থেকে এসেছি। তুমি কি ছাত্রী? = ami kanaḍa theke eshechhi. tumi ki chhatri?
+না, আমি শিক্ষক। তুমি খুব ভালো বলো! = na, ami shikkhok. tumi khub bhalo bolo!
+ধন্যবাদ! আমি প্রতিদিন পড়ি। = dhonnobad! ami protidin poṛi.
+# d2
+সুপ্রভাত! আপনার কী চাই? = shuprobhat! apnar ki chai?
+সুপ্রভাত। একটা দুধ কফি দিন। = shuprobhat. ekta dudh kofi din.
+কিছু খাবেন? = kichhu khaben?
+হ্যাঁ, এক টুকরো কেক। দাম কত? = hæ̃, æk ṭukro kek. dam koto?
+মোট সাত ইউরো। = moṭ shat iuro.
+এই নিন। ধন্যবাদ! = ei nin. dhonnobad!
+# d3
+মাফ করবেন, রেল স্টেশন কোথায়? = maf korben, rel steshon kothay?
+সোজা যান, তারপর ডানে ঘুরুন। = shoja jan, tarpor ḍane ghurun.
+এখান থেকে কি দূরে? = ekhan theke ki dure?
+না, হেঁটে দশ মিনিট। = na, hẽṭe dosh miniṭ.
+কোনো বাস আছে? = kono bas achhe?
+হ্যাঁ, পাঁচ নম্বর বাস। স্টপ ওখানে। = hæ̃, pãch nombor bas. stop okhane.
+# h
+মাফ করবেন, শুনতে পাইনি। = maf korben, shunte paini.
+আবার বলবেন? = abar bolben?
+একটু ধীরে বলুন। = ektu dhire bolun.
+অবশ্যই। = oboshshoi.
+# q
+তুমি কি ছাত্র? = tumi ki chhatro?
+তুমি কি বাংলা বলতে পারো? = tumi ki bangla bolte paro?
+সে কে? = she ke?
+আপনার কয়টা চাই? = apnar koyṭa chai?
+তোমার বয়স কত? = tomar boyosh koto?
+এখন কয়টা বাজে? = ækhon koyṭa baje?
+এটার দাম কুড়ি ইউরো। = eṭar dam kuṛi iuro.
+এটা কি সুস্বাদু? = eṭa ki shushshadu?
+তুমি কি মাংস খাও? = tumi ki mangsho khao?
+আর কিছু? = ar kichhu?
+সাহায্য লাগবে? = shahajjo lagbe?
+আপনার কয়টা টিকিট চাই? = apnar koyṭa ṭikiṭ chai?
+# s1
+সত্যি? আমি চীনে যেতে চাই! = shotti? ami chine jete chai!
+তোমার আসা উচিত! = tomar asha uchit!
+আর তুমি? তুমি কোথা থেকে এসেছ? = ar tumi? tumi kotha theke eshechho?
+আমি এখানকার মানুষ। = ami ekhankar manush.
+জায়গাটা আমার খুব ভালো লাগে। = jaygaṭa amar khub bhalo lage.
+কফি খাবে? = kofi khabe?
+হ্যাঁ, চলো! = hæ̃, cholo!
+আজ না, দুঃখিত। = aj na, dukkhito.
+দারুণ! = darun!
+# s2
+একটা চা দিন। = ekta cha din.
+এই নিন। আজ চকলেট কেক আছে। = ei nin. aj chokoleṭ kek achhe.
+না, ধন্যবাদ। = na, dhonnobad.
+দুঃখিত, কেক শেষ। বিস্কুট নেবেন? = dukkhito, kek shesh. biskuṭ neben?
+হ্যাঁ, একটা দিন। = hæ̃, ekta din.
+তিন ইউরো। = tin iuro.
+কার্ডে দাম দিতে পারি? = karḍe dam dite pari?
+দুঃখিত, আমরা শুধু নগদ নিই। = dukkhito, amra shudhu nogod nii.
+কোনো সমস্যা নেই, এই নিন। = kono shomoshsha nei, ei nin.
+ইশ, আমার কাছে নগদ টাকা নেই! = ish, amar kachhe nogod ṭaka nei!
+ধন্যবাদ, দিনটা ভালো কাটুক! = dhonnobad, dinṭa bhalo kaṭuk!
+কোনো ব্যাপার না, কাল দেবেন। = kono bæpar na, kal deben.
+# s3
+হ্যালো, পথ হারিয়েছেন? = hyalo, poth hariyechhen?
+স্টেশনের ভেতরে আছে। = steshoner bhetore achhe.
+বামে ঘুরব, ঠিক তো? = bame ghurbo, ṭhik to?
+না, ডানে ঘুরুন। = na, ḍane ghurun.
+বুঝেছি, ধন্যবাদ! = bujhechhi, dhonnobad!
+আমি হেঁটে যাব। = ami hẽṭe jabo.
+টিকিট কোথায় কিনব? = ṭikiṭ kothay kinbo?
+বাসে কিনতে পারবেন। = bashe kinte parben.
+যাত্রা শুভ হোক! = jatra shubho hok!
+বাস আসছে, দৌড়ান! = bas ashchhe, douṛan!

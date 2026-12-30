@@ -8,16 +8,18 @@ import { Home } from './pages/Home.tsx';
 import { CourseHome } from './pages/Course.tsx';
 import { Lesson, Review } from './pages/Session.tsx';
 import { TalkPage, Talks } from './pages/Talks.tsx';
+import { ChatPage } from './pages/Chat.tsx';
 import { Compare, Grammar, Sounds, UnitGuide, Words } from './pages/Reference.tsx';
+import { Watch } from './pages/Watch.tsx';
 import { About, Me } from './pages/Me.tsx';
 
 export function App() {
   const s = useStore(); const r = useRoute(); const path = r.join('/');
   const [page, code, sub, arg] = r; const l = page === 'c' ? lang(code) : undefined;
-  const focus = page === 'c' && (sub === 'lesson' || sub === 'review');
+  const focus = page === 'c' && (sub === 'lesson' || sub === 'review' || sub === 'chat');
   useEffect(() => { const d = document.documentElement; d.lang = s.ui === 'zh' ? 'zh-CN' : 'en'; if (s.theme === 'auto') delete d.dataset.theme; else d.dataset.theme = s.theme; }, [s.ui, s.theme]);
   useEffect(() => { window.scrollTo(0, 0); }, [path]);
-  useEffect(() => { const site = T('开口 Kaikou', 'Kaikou 开口'); document.title = l ? T(`学${nameOf(l, 'zh', true)}｜${site}`, `Learn ${nameOf(l, 'en', true)} | ${site}`) : page === 'compare' ? T(`35 种说法｜${site}`, `35 ways | ${site}`) : page === 'me' ? T(`我的学习｜${site}`, `My learning | ${site}`) : T(`${site}｜选一门语言，从第一句话开始`, `${site} | Learn 35 languages from the first sentence`); }, [path, s.ui, l, page]);
+  useEffect(() => { const site = T('开口 Kaikou', 'Kaikou 开口'); document.title = l ? T(`学${nameOf(l, 'zh', true)}｜${site}`, `Learn ${nameOf(l, 'en', true)} | ${site}`) : page === 'compare' ? T(`35 种说法｜${site}`, `35 ways | ${site}`) : page === 'me' ? T(`我的学习｜${site}`, `My learning | ${site}`) : T(`${site}｜选一门语言，现在就聊起来`, `${site} | Learn 35 languages by talking`); }, [path, s.ui, l, page]);
 
   let view;
   if (!page) view = <Home />;
@@ -32,8 +34,10 @@ export function App() {
         case 'review': return <Review c={c} />;
         case 'sounds': return <Sounds c={c} />;
         case 'grammar': return <Grammar c={c} />;
+        case 'chat': return <ChatPage key={arg} c={c} id={arg ?? ''} />;
         case 'talks': return <Talks c={c} />;
         case 'talk': return <TalkPage key={arg} c={c} n={+arg} />;
+        case 'watch': return <Watch c={c} />;
         case 'words': return <Words c={c} />;
         case 'unit': return <UnitGuide c={c} n={+arg} />;
         default: return <Lost />;

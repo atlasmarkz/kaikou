@@ -339,3 +339,199 @@ Think, know and believe can be followed by a whole sentence; that is often dropp
 Real possibility: if + present, will. Imagined present: if + past, *would*. Do not put will in the if part.
 - If it rains, we'll stay at home. | 如果下雨，我们就待在家。 | 如果下雨，我们就待在家。
 - If I were you, I would call her. | 如果我是你，我会给她打电话。 | 如果我是你，我会给她打电话。
+@@talk
+# h
+Sorry, I didn't catch that.
+Could you say that again?
+More slowly, please.
+Of course.
+# q
+Are you a student?
+Do you speak English?
+Who is he?
+How many would you like?
+How old are you?
+What time is it now?
+This one is twenty euros.
+Does it taste good?
+Do you eat meat?
+Anything else?
+Do you need help?
+How many tickets would you like?
+Do you have any brothers or sisters?
+What does your mother do?
+Who is in the photo?
+What day is it today?
+Where were you yesterday?
+Are you free tomorrow?
+Does this shirt fit?
+What do you think of this city?
+Where is the key?
+Where do you live?
+Where is the cat?
+What time do you get up?
+What is she doing?
+I'm hungry.
+How would you like to pay?
+Which season do you like best?
+Are you allergic to anything?
+When does the meeting start?
+Do you have time today?
+What are you learning?
+How is the exam?
+Any questions?
+Let's go swimming!
+Do you have a pet?
+What shall we do at the weekend?
+Who are these flowers for?
+What's wrong?
+Why is he angry?
+How many nights are you staying?
+Where is your luggage?
+Welcome! How many people?
+How is the soup?
+Is there anything you don't eat?
+Would you like another drink?
+Why didn't you answer the phone?
+How can I reach you?
+Where did you go last year?
+What's his name?
+Have you been there?
+When are you meeting?
+Are we going to the mountains tomorrow?
+I think this is wrong. What do you think?
+Let's practise together!
+What is your dream?
+Do you want to learn other languages?
+# s1
+Really? I want to go to China!
+You should come!
+And you? Where are you from?
+I'm from here.
+I like it here a lot.
+Would you like a coffee?
+Yes, let's go!
+Not today, sorry.
+Great!
+# s2
+A tea, please.
+Here you are. We have chocolate cake today.
+No, thank you.
+Sorry, the cake is sold out. Would you like a biscuit?
+Yes, one please.
+That's three euros.
+Can I pay by card?
+Sorry, we only take cash.
+No problem, here you are.
+Oh no, I have no cash!
+Thank you, have a nice day!
+Never mind, pay tomorrow.
+# s3
+Hello, are you lost?
+It's inside the station.
+Turn left, is that right?
+No, turn right.
+I understand, thank you!
+I'll walk.
+Where do I buy a ticket?
+You can buy it on the bus.
+Have a good trip!
+The bus is coming, run!
+# s4
+Welcome! Come in!
+Thank you for inviting me.
+How beautiful! Thank you!
+Are you hungry? Dinner is ready.
+Yes! It smells good.
+Can I help?
+No, please sit down.
+There is fish and there is chicken. What would you like?
+Fish, please.
+How is it?
+It's a bit spicy.
+Have some water!
+A little more?
+Yes, a little more!
+No, thank you, I'm full.
+I'm glad you like it!
+You must come again!
+# s5
+No problem. There is a sale today.
+Do you have it in blue?
+Yes, this one is a large.
+No, only white and black.
+That's forty euros.
+All right, thirty-five euros.
+Of course. Would you like a bag?
+Yes, please.
+No, I have one.
+Thank you, goodbye!
+Sorry, I can't go any lower.
+# s6
+My stomach hurts.
+For three days.
+What did you eat yesterday?
+I ate a lot of fish.
+I don't remember.
+Are you allergic to any medicine?
+No, I'm not.
+Yes, to penicillin.
+All right, I'll give you a different medicine.
+Before or after meals?
+After meals. Get some rest.
+Get well soon!
+# s7
+Not Saturday, but Sunday works.
+Sunday it is, then!
+What shall we do?
+I don't really feel like a film.
+Then dinner, or the park?
+Dinner, I'm hungry.
+The park, the weather is nice.
+Could it be a bit earlier?
+Six o'clock, then?
+I know a very good restaurant.
+Great, I'll bring food!
+Don't be late!
+# s8
+No. Do you have a free room?
+Yes, eighty euros a night.
+Fine, I'll take it.
+The hotel next door is cheaper.
+Oh no, I can't find my passport!
+Don't worry, look in your bag.
+I found it! Here you are.
+Your room is number ten. Here is the key.
+Is there a lift?
+It's written on this card.
+Yes, on the left.
+Enjoy your stay!
+# s9
+Here is your chicken soup.
+Excuse me, I didn't order this.
+Thank you, it looks delicious!
+Wait, this is for another table!
+No problem.
+I'm so sorry! What did you order?
+I ordered the vegetable soup.
+It will take ten minutes. Is that all right?
+Yes, I'm not in a hurry.
+That's too long, I have to go.
+You get a free dessert.
+That's very kind of you!
+There are no nuts, don't worry.
+Then the drinks are free.
+Enjoy your meal!
+We hope to see you again!
+# s10
+Because I like your TV series.
+Really? Which one is your favourite?
+It's hard to choose, I like them all.
+I want to open a small café.
+I'll be your first customer!
+Where will you go first?
+To visit you, of course!
+I haven't decided yet.
+Let's stay in touch.
+Yes, and thank you for practising with me.
+Your English is really good!

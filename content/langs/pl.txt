@@ -63,3 +63,77 @@ Order with *poproszę* + accusative: kawa becomes kaw*ę*. proszę means please,
 在句首加 *czy*，语序不变。
 Put *czy* at the front and leave the rest alone.
 - Czy mówisz po angielsku? | 你说英语吗？ | Do you speak English?
+@@talk
+# d1
+Cześć! Mam na imię Anna. A ty?
+Cześć, Anno. Mam na imię Tom.
+Miło mi cię poznać, Tom. Skąd jesteś?
+Jestem z Kanady. Jesteś studentką?
+Nie, jestem nauczycielką. Mówisz bardzo dobrze!
+Dziękuję! Uczę się codziennie.
+# d2
+Dzień dobry! Co podać?
+Dzień dobry. Poproszę kawę z mlekiem.
+Coś do jedzenia?
+Tak, kawałek ciasta. Ile to kosztuje?
+Razem siedem euro.
+Proszę. Dziękuję!
+# d3
+Przepraszam, gdzie jest dworzec kolejowy?
+Proszę iść prosto, a potem skręcić w prawo.
+Czy to daleko stąd?
+Nie, dziesięć minut pieszo.
+Czy jest autobus?
+Tak, autobus numer pięć. Przystanek jest tam.
+# h
+Przepraszam, nie dosłyszałem.
+Czy może pan powtórzyć?
+Proszę mówić wolniej.
+Oczywiście.
+# q
+Jesteś studentem?
+Mówisz po polsku?
+Kim on jest?
+Ile pan chce?
+Ile masz lat?
+Która jest teraz godzina?
+To kosztuje dwadzieścia euro.
+Smakuje ci?
+Jesz mięso?
+Coś jeszcze?
+Czy potrzebuje pan pomocy?
+Ile biletów pan chce?
+# s1
+Naprawdę? Chcę pojechać do Chin!
+Powinnaś przyjechać!
+A ty? Skąd jesteś?
+Jestem stąd.
+Bardzo mi się tu podoba.
+Masz ochotę na kawę?
+Tak, chodźmy!
+Nie dzisiaj, przepraszam.
+Świetnie!
+# s2
+Poproszę herbatę.
+Proszę bardzo. Dziś mamy ciasto czekoladowe.
+Nie, dziękuję.
+Przepraszam, ciasto się skończyło. Może ciastko?
+Tak, poproszę jedno.
+To będzie trzy euro.
+Czy mogę zapłacić kartą?
+Przepraszam, przyjmujemy tylko gotówkę.
+Nie ma problemu, proszę.
+O nie, nie mam gotówki!
+Dziękuję, miłego dnia!
+Nic nie szkodzi, proszę zapłacić jutro.
+# s3
+Dzień dobry, zgubił się pan?
+Jest na dworcu.
+W lewo, prawda?
+Nie, proszę skręcić w prawo.
+Rozumiem, dziękuję!
+Pójdę pieszo.
+Gdzie mogę kupić bilet?
+Można go kupić w autobusie.
+Szerokiej drogi!
+Autobus jedzie, proszę biec!

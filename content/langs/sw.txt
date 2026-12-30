@@ -62,3 +62,77 @@ Hours are counted from sunrise, so 7 a.m. is "hour one", and five o'clock is saa
 名词按前缀分类，复数换前缀：*m*tu → *wa*tu，*ki*tabu → *vi*tabu。
 Nouns belong to classes, and the prefix changes for the plural: *m*tu, *wa*tu; *ki*tabu, *vi*tabu.
 - kitabu kimoja, vitabu viwili | 一本书，两本书 | one book, two books
+@@talk
+# d1
+Habari! Jina langu ni Anna. Na wewe?
+Habari, Anna. Jina langu ni Tom.
+Nimefurahi kukutana nawe, Tom. Unatoka wapi?
+Ninatoka Kanada. Je, wewe ni mwanafunzi?
+Hapana, mimi ni mwalimu. Unazungumza vizuri sana!
+Asante! Ninajifunza kila siku.
+# d2
+Habari za asubuhi! Ungependa nini?
+Nzuri. Kahawa moja yenye maziwa, tafadhali.
+Ungependa kula kitu?
+Ndiyo, kipande cha keki. Ni bei gani?
+Jumla ni euro saba.
+Hii hapa. Asante!
+# d3
+Samahani, stesheni ya treni iko wapi?
+Nenda moja kwa moja, kisha geuka kulia.
+Je, ni mbali kutoka hapa?
+Hapana, dakika kumi kwa miguu.
+Je, kuna basi?
+Ndiyo, basi namba tano. Kituo kiko pale.
+# h
+Samahani, sikusikia.
+Tafadhali sema tena.
+Polepole zaidi, tafadhali.
+Bila shaka.
+# q
+Je, wewe ni mwanafunzi?
+Je, unazungumza Kiswahili?
+Yeye ni nani?
+Unataka ngapi?
+Una umri gani?
+Sasa ni saa ngapi?
+Hii ni euro ishirini.
+Je, ni kitamu?
+Je, unakula nyama?
+Kitu kingine?
+Je, unahitaji msaada?
+Unataka tiketi ngapi?
+# s1
+Kweli? Ninataka kwenda China!
+Unapaswa kuja!
+Na wewe? Unatoka wapi?
+Mimi ni wa hapa.
+Ninapenda sana hapa.
+Ungependa kunywa kahawa?
+Ndiyo, twende!
+Si leo, samahani.
+Vizuri sana!
+# s2
+Chai moja, tafadhali.
+Karibu. Leo tuna keki ya chokoleti.
+Hapana, asante.
+Samahani, keki imeisha. Ungependa biskuti?
+Ndiyo, moja, tafadhali.
+Ni euro tatu.
+Je, ninaweza kulipa kwa kadi?
+Samahani, tunapokea pesa taslimu tu.
+Hakuna shida, hizi hapa.
+Lo, sina pesa taslimu!
+Asante, uwe na siku njema!
+Si kitu, lipa kesho.
+# s3
+Habari, je, umepotea?
+Kiko ndani ya stesheni.
+Nigeuke kushoto, sivyo?
+Hapana, geuka kulia.
+Nimeelewa, asante!
+Nitatembea kwa miguu.
+Ninunue tiketi wapi?
+Unaweza kuinunua ndani ya basi.
+Safari njema!
+Basi linakuja, kimbia!

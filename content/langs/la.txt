@@ -62,3 +62,77 @@ The ending shows the role: subject aqu*a*, object aqu*am*; amic*us*, amic*um*. W
 在第一个词后加 *-ne*。
 Attach *-ne* to the first word.
 - Venisne mecum? | 你跟我来吗？ | Are you coming with me?
+@@talk
+# d1
+Salve! Nomen mihi est Anna. Et tibi?
+Salve, Anna. Nomen mihi est Thomas.
+Gaudeo te convenire, Thoma. Unde es?
+E Canada venio. Esne discipula?
+Non, magistra sum. Optime loqueris!
+Gratias! Cotidie studeo.
+# d2
+Salve! Quid vis?
+Salve. Unam caffeam cum lacte, quaeso.
+Visne aliquid edere?
+Ita, partem placentae. Quanti constat?
+Septem nummis constat.
+Ecce. Gratias!
+# d3
+Ignosce mihi, ubi est statio?
+I recta via, deinde verte ad dextram.
+Estne longe hinc?
+Non, decem minuta pedibus.
+Estne raeda publica?
+Ita, raeda numero quinque. Statio illic est.
+# h
+Ignosce mihi, non audivi.
+Dic iterum, quaeso.
+Lentius, quaeso.
+Certe.
+# q
+Esne discipulus?
+Loquerisne Latine?
+Quis est ille?
+Quot vis?
+Quot annos natus es?
+Quota hora nunc est?
+Hoc viginti nummis constat.
+Estne sapidum?
+Edisne carnem?
+Visne aliquid aliud?
+Egesne auxilio?
+Quot tesseras vis?
+# s1
+Vere? Ad Sinas ire volo!
+Venire debes!
+Et tu? Unde es?
+Hic habito.
+Hic locus mihi valde placet.
+Visne caffeam bibere?
+Ita, eamus!
+Non hodie, ignosce mihi.
+Euge!
+# s2
+Unam theam, quaeso.
+Ecce. Hodie placentam habemus.
+Non, gratias.
+Ignosce, placenta non iam est. Visne crustulum?
+Ita, unum, quaeso.
+Tribus nummis constat.
+Licetne charta solvere?
+Ignosce, tantum nummos accipimus.
+Bene est, ecce.
+Eheu, nummos non habeo!
+Gratias, bonum diem!
+Nihil refert, cras solve.
+# s3
+Salve, aberravistine?
+Intra stationem est.
+Ad sinistram verto, nonne?
+Non, verte ad dextram.
+Intellego, gratias!
+Pedibus ibo.
+Ubi tesseram emere possum?
+In raeda emere potes.
+Bonum iter!
+Raeda venit, curre!

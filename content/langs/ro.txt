@@ -62,3 +62,77 @@ Masculine and neuter add *-ul* or *-le*; feminine nouns usually end in *-a*: tre
 *vreau să* + 动词变位形式，两个动词都随人称变化。
 *vreau să* + conjugated verb. Both verbs show the person.
 - Vreau să dorm. | 我想睡觉。 | I want to sleep.
+@@talk
+# d1
+Bună! Mă numesc Anna. Și tu?
+Bună, Anna. Mă numesc Tom.
+Îmi pare bine, Tom. De unde ești?
+Sunt din Canada. Ești studentă?
+Nu, sunt profesoară. Vorbești foarte bine!
+Mulțumesc! Învăț în fiecare zi.
+# d2
+Bună dimineața! Ce doriți?
+Bună dimineața. O cafea cu lapte, vă rog.
+Ceva de mâncare?
+Da, o felie de tort. Cât costă?
+În total, șapte euro.
+Poftiți. Mulțumesc!
+# d3
+Scuzați-mă, unde este gara?
+Mergeți drept înainte, apoi virați la dreapta.
+Este departe de aici?
+Nu, zece minute pe jos.
+Există un autobuz?
+Da, autobuzul numărul cinci. Stația este acolo.
+# h
+Scuzați-mă, nu am înțeles.
+Puteți repeta, vă rog?
+Mai rar, vă rog.
+Desigur.
+# q
+Ești student?
+Vorbești română?
+Cine este el?
+Câte doriți?
+Câți ani ai?
+Cât este ceasul acum?
+Aceasta costă douăzeci de euro.
+Este bun?
+Mănânci carne?
+Mai doriți ceva?
+Aveți nevoie de ajutor?
+Câte bilete doriți?
+# s1
+Serios? Vreau să merg în China!
+Ar trebui să vii!
+Și tu? De unde ești?
+Sunt de aici.
+Îmi place foarte mult aici.
+Vrei să bem o cafea?
+Da, hai să mergem!
+Nu astăzi, îmi pare rău.
+Minunat!
+# s2
+Un ceai, vă rog.
+Poftiți. Astăzi avem tort de ciocolată.
+Nu, mulțumesc.
+Îmi pare rău, tortul s-a terminat. Doriți un biscuit?
+Da, unul, vă rog.
+Costă trei euro.
+Pot plăti cu cardul?
+Îmi pare rău, acceptăm doar numerar.
+Nicio problemă, poftiți.
+Vai, nu am numerar!
+Mulțumesc, o zi bună!
+Nu-i nimic, plătiți mâine.
+# s3
+Bună ziua, v-ați rătăcit?
+Este în gară.
+La stânga, corect?
+Nu, virați la dreapta.
+Am înțeles, mulțumesc!
+Merg pe jos.
+De unde cumpăr un bilet?
+Îl puteți cumpăra din autobuz.
+Drum bun!
+Vine autobuzul, fugiți!

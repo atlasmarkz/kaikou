@@ -1,0 +1,232 @@
+# Shows, films and learning sites for every language. Links checked on 2026-12-30.
+# kind | level | url | title | zh title | en title | year | where | zh note | en note
+# kind: tv (series, films, cartoons) or site (lessons, news, podcasts, channels)
+@@ en
+tv | A1 | https://www.youtube.com/@PeppaPigOfficial | Peppa Pig | 小猪佩奇 | Peppa Pig | 2004 | YouTube | 句子短，说得慢，五分钟一集，先看这个。 | Short sentences, slow speech, five minutes each. Start here.
+tv | B1 | https://www.netflix.com/title/70153404 | Friends | 老友记 | Friends | 1994 | Netflix | 都是朋友之间的日常聊天，一句台词学一种语气。 | Everyday talk between friends, with a tone to copy in every line.
+tv | B1 | https://www.netflix.com/title/70143858 | Modern Family | 摩登家庭 | Modern Family | 2009 | Netflix | 家里的对话最多，每集二十多分钟。 | Mostly family conversations, about twenty minutes each.
+tv | B2 | https://www.netflix.com/title/80238565 | Derry Girls | 德里女孩 | Derry Girls | 2018 | Netflix | 北爱尔兰口音，适合听惯标准音以后再挑战。 | Northern Irish accents, for when standard speech feels easy.
+site | A2 | https://www.bbc.co.uk/learningenglish/ | BBC Learning English | BBC 学英语 | BBC Learning English | | bbc.co.uk | 六分钟短节目配文字稿，每周更新。 | Six-minute programmes with transcripts, updated every week.
+site | A2 | https://learningenglish.voanews.com/ | VOA Learning English | VOA 慢速英语 | VOA Learning English | | voanews.com | 放慢语速的新闻和故事，都有原文。 | News and stories read slowly, with the full text.
+site | A2 | https://www.youtube.com/@EasyEnglishVideos | Easy English | 街头采访英语 | Easy English | | YouTube | 在英国街头随机采访，双字幕，听真人怎么回答。 | Street interviews in Britain with subtitles: real people, real answers.
+site | A2 | https://elllo.org/ | ELLLO | 各国口音听力库 | ELLLO | | elllo.org | 几千段不同国家的人的对话，带文字和小测验。 | Thousands of conversations with speakers from many countries, with text and quizzes.
+@@ zh
+tv | A1 | https://www.youtube.com/@PeppaPigChineseOfficial | 小猪佩奇 | 小猪佩奇 | Peppa Pig in Chinese | 2004 | YouTube | 普通话配音，短句多，重复多。 | Dubbed in Mandarin, full of short, repeated sentences.
+tv | B1 | https://www.netflix.com/title/81678236 | 去有风的地方 | 去有风的地方 | Meet Yourself | 2023 | Netflix | 云南小院里的慢生活，对话日常，语速不快。 | Slow days in a Yunnan courtyard. Everyday talk at an easy pace.
+tv | B2 | https://www.youtube.com/playlist?list=PLtt_YYUGi1gXRt2XVJZrHDBkZECcfmuAJ | 琅琊榜 | 琅琊榜 | Nirvana in Fire | 2015 | YouTube | 古装权谋剧，台词文雅，适合进阶以后看。 | A costume drama with elegant, formal lines, for later on.
+tv | B2 | https://www.youtube.com/watch?v=KLcvFT8WGRI | 舌尖上的中国 | 舌尖上的中国 | A Bite of China | 2012 | CCTV · YouTube | 美食纪录片，旁白发音标准，词汇集中在吃。 | A food documentary with a very clear narrator.
+site | A1 | https://mandarinbean.com/ | Mandarin Bean | 分级短文 | Mandarin Bean | | mandarinbean.com | 按 HSK 等级分的短文，可以听，也可以切换拼音。 | Short texts by HSK level, with audio and pinyin you can switch off.
+site | A2 | https://www.youtube.com/@MandarinCorner2 | Mandarin Corner | 真实中文对话 | Mandarin Corner | | YouTube | 真实的聊天和街头采访，中英字幕加拼音。 | Real conversations and street interviews with pinyin and English.
+site | A2 | https://duchinese.net/ | Du Chinese | 分级阅读 | Du Chinese | | duchinese.net | 点一下就能查词的分级故事，部分免费。 | Graded stories with tap-to-translate. Some are free.
+site | B1 | https://resources.allsetlearning.com/chinese/grammar/ | Chinese Grammar Wiki | 中文语法维基 | Chinese Grammar Wiki | | allsetlearning.com | 遇到想不通的句子时来查。 | Look here when a sentence pattern puzzles you.
+@@ ja
+tv | A2 | https://www.netflix.com/title/80113541 | 深夜食堂 | 深夜食堂 | Midnight Diner | 2009 | Netflix | 小店里的客人和老板聊天，点菜、寒暄的说法都有。 | Guests chat with the owner of a tiny diner: ordering, greeting, small talk.
+tv | A2 | http://www.tv-tokyo.co.jp/kodokunogurume/ | 孤独のグルメ | 孤独的美食家 | Solitary Gourmet | 2012 | TV Tokyo | 一个人吃饭，内心独白说得慢，菜名和感叹词特别多。 | One man eats alone and thinks aloud, slowly, about food.
+site | A1 | https://www3.nhk.or.jp/nhkworld/en/learnjapanese/ | やさしい日本語 | NHK 简明日语 | Easy Japanese by NHK | | NHK World | 一课一段情景对话，免费，从零开始。 | One short scene per lesson, free, from zero.
+site | A1 | https://www.erin.jpf.go.jp/en/ | エリンが挑戦！にほんごできます。 | 艾琳学日语 | Erin's Challenge | | 国際交流基金 | 高中生活短剧，有字幕、漫画版和练习。 | A school drama made for learners, with subtitles and exercises.
+site | A1 | https://www.irodori.jpf.go.jp/en/ | いろどり | 生活日语教材 | Irodori | | 国際交流基金 | 免费的完整教材，全是在日本生活用得上的对话。 | A free full textbook built on conversations for living in Japan.
+site | B1 | https://news.web.nhk/news/easy/ | NEWS WEB EASY | NHK 简单新闻 | News Web Easy | | NHK | 用简单日语写的当天新闻，带假名和朗读。 | The day's news in simple Japanese, with kana and audio.
+@@ ko
+tv | B1 | https://www.netflix.com/title/80188351 | 응답하라 1988 | 请回答1988 | Reply 1988 | 2015 | Netflix | 邻里和家人的对话，敬语和平语对比着听。 | Family and neighbours talking, polite and casual side by side.
+tv | A2 | https://www.netflix.com/title/81473182 | 갯마을 차차차 | 海岸村恰恰恰 | Hometown Cha-Cha-Cha | 2021 | Netflix | 海边小镇的日常，用词简单，适合第一部韩剧。 | Daily life by the sea in simple words. A good first series.
+tv | B1 | https://www.netflix.com/title/81239224 | 슬기로운 의사생활 | 机智医生生活 | Hospital Playlist | 2020 | Netflix | 五个老朋友之间的平语聊天特别自然。 | Five old friends and very natural casual speech.
+site | A1 | https://www.howtostudykorean.com/ | How to Study Korean | 系统语法课 | How to Study Korean | | howtostudykorean.com | 免费的完整语法课，讲得很细。 | A complete free grammar course, explained in detail.
+site | A1 | https://talktomeinkorean.com/ | Talk To Me In Korean | 韩语课程与播客 | Talk To Me In Korean | | talktomeinkorean.com | 轻松的讲解加对话，部分免费。 | Friendly lessons built around talk. Some are free.
+site | A1 | https://nuri.iksi.or.kr/ | 누리 세종학당 | 世宗学堂在线 | Nuri King Sejong Institute | | 세종학당재단 | 韩国官方的免费在线课。 | Free online courses from Korea's official institute.
+site | A1 | https://world.kbs.co.kr/learn_korean/ | KBS World 한국어 | KBS 学韩语 | KBS World: Learn Korean | | KBS | 韩国公共电视台的学习专栏。 | The learning pages of Korea's public broadcaster.
+@@ fr
+tv | B1 | https://www.netflix.com/title/80133335 | Dix pour cent | 找我经纪人 | Call My Agent! | 2015 | Netflix | 办公室里的真实口语，讽刺和客套都能听到。 | Real office French, from flattery to sarcasm.
+tv | B1 | https://www.netflix.com/title/80994082 | Lupin | 亚森·罗宾 | Lupin | 2021 | Netflix | 情节抓人，配法语字幕看，不容易放弃。 | A gripping plot. Watch it with French subtitles.
+tv | A2 | https://www.youtube.com/channel/UCYS9w8hrXKvq9iSeAhSjDDA | Un gars, une fille | 一男一女 | A Guy, a Girl | 1999 | YouTube | 几分钟一集的情侣小品，全是对话，最适合跟着学。 | Sketches of a couple, a few minutes each, all dialogue.
+site | A2 | https://www.youtube.com/@EasyFrench | Easy French | 街头采访法语 | Easy French | | YouTube | 巴黎街头采访，法英双字幕。 | Street interviews in Paris with French and English subtitles.
+site | B1 | https://innerfrench.com/ | innerFrench | 慢速法语播客 | innerFrench | | innerfrench.com | 说得清楚的法语播客，免费文字稿。 | A clear, unhurried podcast in French with free transcripts.
+site | A1 | https://www.laits.utexas.edu/fi/ | Français interactif | 互动法语 | Français interactif | | UT Austin | 德州大学的免费法语课，有视频和练习。 | A free university course with video and exercises.
+site | A2 | https://www.youtube.com/@Francaisavecpierre | Français avec Pierre | 和皮埃尔学法语 | French with Pierre | | YouTube | 法国老师全程用法语讲课，说得慢而清楚。 | A French teacher who explains French in French, slowly and clearly.
+@@ de
+tv | A1 | https://learngerman.dw.com/en/nicos-weg/c-36519789 | Nicos Weg | 尼克的道路 | Nico's Way | 2018 | DW | 专门为学德语拍的连续剧，从 A1 开始，每集带练习，免费。 | A series made for learners, from A1, with exercises for every episode. Free.
+tv | B2 | https://www.netflix.com/title/80100172 | Dark | 暗黑 | Dark | 2017 | Netflix | 情节复杂，但台词少，说得慢。 | A tangled plot, but few words, spoken slowly.
+tv | B2 | https://www.netflix.com/title/80136321 | Babylon Berlin | 巴比伦柏林 | Babylon Berlin | 2017 | Netflix | 二十年代的柏林，能听到柏林口音。 | Berlin in the 1920s, with some local accent.
+tv | B1 | https://www.tatort.de/ | Tatort | 犯罪现场 | Tatort | 1970 | ARD | 德国人周日晚上看的探案剧，每座城市一组警探。 | The Sunday-night crime series, with a team in each city.
+site | A2 | https://www.youtube.com/@EasyGerman | Easy German | 街头采访德语 | Easy German | | YouTube | 德国街头采访，德英双字幕，内容非常多。 | Street interviews with German and English subtitles, hundreds of them.
+site | A1 | https://coerll.utexas.edu/dib/ | Deutsch im Blick | 看见德语 | Deutsch im Blick | | UT Austin | 免费的大学教材，配真人访谈视频。 | A free university textbook with interview videos.
+site | A2 | https://www.nachrichtenleicht.de/ | nachrichtenleicht | 简单德语新闻 | News in simple German | | Deutschlandfunk | 每周用简单德语写的新闻，可以听。 | The week's news in simple German, with audio.
+@@ es
+tv | B1 | https://www.rtve.es/play/videos/el-ministerio-del-tiempo/ | El Ministerio del Tiempo | 时间管理局 | The Ministry of Time | 2015 | RTVE Play | 穿越题材，顺便学西班牙历史，官网可以看。 | Time travel through Spanish history, on the broadcaster's own site.
+tv | B1 | https://www.rtve.es/play/videos/cuentame-como-paso/ | Cuéntame cómo pasó | 告诉我怎么回事 | Tell Me How It Happened | 2001 | RTVE Play | 一家人几十年的生活，家常话最多。 | Decades in the life of one family, full of household talk.
+tv | B2 | https://www.netflix.com/title/80192098 | La casa de papel | 纸钞屋 | Money Heist | 2017 | Netflix | 语速快，俚语多，情节让人停不下来。 | Fast and full of slang, but hard to stop watching.
+site | A1 | https://www.dreaming.com/spanish | Dreaming Spanish | 看懂式西语 | Dreaming Spanish | | dreaming.com | 老师边画边讲，零基础也能看懂，全程西语。 | Teachers draw and act while they speak, so beginners can follow.
+site | A2 | https://www.youtube.com/@EasySpanish | Easy Spanish | 街头采访西语 | Easy Spanish | | YouTube | 西班牙和拉美的街头采访，双字幕。 | Street interviews in Spain and Latin America with subtitles.
+site | A2 | https://www.laits.utexas.edu/spe/ | Spanish Proficiency Exercises | 按话题听真人说 | Spanish Proficiency Exercises | | UT Austin | 同一个话题听几位不同国家的人怎么说。 | Hear people from several countries talk about the same topic.
+site | B2 | https://radioambulante.org/ | Radio Ambulante | 拉美故事播客 | Radio Ambulante | | radioambulante.org | 讲拉丁美洲真实故事的播客，有文字稿。 | True stories from Latin America, with transcripts.
+@@ it
+tv | B1 | https://www.raiplay.it/programmi/unpostoalsole | Un posto al sole | 阳光下的位置 | A Place in the Sun | 1996 | RaiPlay | 播了几十年的那不勒斯日常剧，每集都很短。 | A daily series set in Naples, with short episodes.
+tv | B2 | https://www.raiplay.it/programmi/ilcommissariomontalbano | Il commissario Montalbano | 蒙塔巴诺探长 | Inspector Montalbano | 1999 | RaiPlay | 西西里探案剧，带一点当地口音。 | Crime in Sicily, with a touch of local speech.
+tv | B2 | https://www.raiplay.it/programmi/lamicageniale | L'amica geniale | 我的天才女友 | My Brilliant Friend | 2018 | RaiPlay | 大量那不勒斯方言，要看意大利语字幕。 | Much of it is in Neapolitan, so use the Italian subtitles.
+site | A2 | https://www.youtube.com/@EasyItalian | Easy Italian | 街头采访意语 | Easy Italian | | YouTube | 米兰等地的街头采访，双字幕。 | Street interviews in Milan and beyond, with subtitles.
+site | A2 | https://easyitaliannews.com/ | Easy Italian News | 简单意语新闻 | Easy Italian News | | easyitaliannews.com | 每周几期慢速新闻，边听边看原文。 | Slow news several times a week, with the text.
+site | A1 | https://onlineitalianclub.com/ | Online Italian Club | 分级练习 | Online Italian Club | | onlineitalianclub.com | 从 A1 到 C2 的免费语法和听力练习。 | Free grammar and listening exercises from A1 to C2.
+@@ pt
+tv | B1 | https://www.netflix.com/title/80217517 | Cidade Invisível | 隐形城市 | Invisible City | 2021 | Netflix | 把巴西民间传说放进现代里约。 | Brazilian folk tales set in modern Rio.
+tv | B1 | https://www.netflix.com/title/80074220 | 3% | 百分之三 | 3% | 2016 | Netflix | 未来题材，年轻人的口语多。 | A dystopia full of young people's speech.
+tv | B2 | https://www.youtube.com/playlist?list=PLCG86DHec6YH8PGf9g9CpRcWbaYqunDKH | Avenida Brasil | 巴西大道 | Brazil Avenue | 2012 | TV Globo · YouTube | 最有名的巴西长剧之一，这里是官方片段。 | One of the great Brazilian telenovelas, here in official clips.
+site | A1 | https://www.coerll.utexas.edu/brazilpod/ | Brazilpod | 巴西葡语资源库 | Brazilpod | | UT Austin | 德州大学的免费发音课、对话课和播客。 | Free pronunciation lessons, dialogues and podcasts.
+site | A2 | https://www.youtube.com/@SpeakingBrazilian | Speaking Brazilian | 巴西口语课 | Speaking Brazilian | | YouTube | 老师 Virginia 讲巴西人真正怎么说。 | Virginia explains how Brazilians really speak.
+site | A1 | https://portuguesewithcarla.com/ | Portuguese With Carla | 欧洲葡语课 | Portuguese With Carla | | portuguesewithcarla.com | 想学葡萄牙本土的葡语，从这里开始。 | The place to start for the Portuguese of Portugal.
+@@ ru
+tv | A1 | https://www.youtube.com/@MashaBearTV | Маша и Медведь | 玛莎和熊 | Masha and the Bear | 2009 | YouTube | 话不多，看画面就懂，六七分钟一集。 | Few words and clear pictures, about seven minutes each.
+tv | B1 | https://www.youtube.com/@Eralash | Ералаш | 儿童幽默短剧 | Yeralash | 1974 | YouTube | 几分钟一个的校园笑话，俄罗斯人从小看到大。 | Short school comedies every Russian grew up with.
+tv | B2 | https://www.netflix.com/title/80166260 | Метод | 方法 | The Method | 2015 | Netflix | 悬疑探案，语速快，适合进阶。 | A dark crime series with fast speech, for later on.
+site | A2 | https://www.youtube.com/@EasyRussianVideos | Easy Russian | 街头采访俄语 | Easy Russian | | YouTube | 街头采访，俄英双字幕。 | Street interviews with Russian and English subtitles.
+site | A2 | https://www.youtube.com/@russianwithmax | Russian With Max | 慢速俄语 | Russian With Max | | YouTube | 全程俄语，说得慢，边说边给提示。 | All in Russian, slow, with hints on screen.
+site | A1 | https://www.russianforeveryone.com/ | Russian for Everyone | 俄语自学教程 | Russian for Everyone | | russianforeveryone.com | 免费的入门教程，从字母和变格讲起。 | A free beginner's course, from letters to cases.
+site | A1 | https://pushkininstitute.ru/ | Пушкин онлайн | 普希金学院在线 | Pushkin Online | | pushkininstitute.ru | 普希金俄语学院的分级网课。 | Graded online courses from the Pushkin Institute.
+@@ ar
+tv | A1 | https://www.youtube.com/playlist?list=PLc4t1-K0nthvSUhYtc43BiG-Z9LK2mw5D | افتح يا سمسم | 芝麻开门 | Open Sesame | 1979 | Ahlan Simsim · YouTube | 阿拉伯语版芝麻街，说的是清楚的标准语。 | The Arabic Sesame Street, in clear standard Arabic.
+tv | B2 | https://www.netflix.com/title/80214886 | ما وراء الطبيعة | 超自然事件 | Paranormal | 2020 | Netflix | 埃及方言，六集。 | Egyptian Arabic, six episodes.
+tv | B2 | https://www.netflix.com/title/81034661 | مدرسة الروابي للبنات | 罗瓦比女校 | AlRawabi School for Girls | 2021 | Netflix | 约旦方言，讲一所女校里的故事。 | Jordanian Arabic, set in a girls' school.
+site | A1 | https://learning.aljazeera.net/en | تعلم العربية | 半岛台学阿拉伯语 | Learning Arabic | | Al Jazeera | 半岛电视台的免费课，分级，讲标准语。 | Free graded lessons in standard Arabic from Al Jazeera.
+site | A1 | https://www.madinaharabic.com/ | Madinah Arabic | 麦地那阿语课 | Madinah Arabic | | madinaharabic.com | 从字母讲起的免费语法课。 | Free grammar lessons that begin with the alphabet.
+site | A1 | https://www.languagetransfer.org/arabic | Complete Arabic | 埃及口语思维课 | Complete Arabic | | Language Transfer | 免费音频课，教你自己造句，讲埃及口语。 | A free audio course in Egyptian Arabic that makes you build sentences.
+site | B2 | https://www.laits.utexas.edu/aswaat/ | أصوات عربية | 阿拉伯之声 | Aswaat Arabiyya | | UT Austin | 分级的电视片段，配听力题。 | Graded TV clips with listening tasks.
+@@ th
+tv | B1 | https://www.youtube.com/watch?v=W4yi3Em_oJI | บุพเพสันนิวาส | 天生一对 | Love Destiny | 2018 | Ch3Thailand · YouTube | 穿越回大城王朝，古今说法对着听，三台官方上传。 | A trip back to old Ayutthaya that contrasts old and modern Thai.
+tv | B1 | https://www.netflix.com/title/80210887 | ฮอร์โมนส์ วัยว้าวุ่น | 荷尔蒙 | Hormones | 2013 | Netflix | 高中生的日常口语。 | How teenagers talk at school.
+site | A1 | https://www.youtube.com/@ComprehensibleThai | Comprehensible Thai | 看懂式泰语 | Comprehensible Thai | | YouTube | 从零开始，老师靠画画和动作让你听懂。 | From zero, with drawings and gestures instead of translation.
+site | A1 | http://www.thai-language.com/ | thai-language.com | 泰语词典与课程 | thai-language.com | | thai-language.com | 词典带发音，还有字母和声调讲解。 | A dictionary with audio, plus lessons on letters and tones.
+site | A1 | https://www.loecsen.com/en/learn-thai | Loecsen Thai | 泰语会话短句 | Loecsen Thai | | loecsen.com | 免费会话短句，每句都有录音。 | Free everyday phrases, each with a recording.
+@@ vi
+tv | B1 | https://www.youtube.com/playlist?list=PLm8YCCTGZf4U3LeojHDSHA-yMVRi_JyIn | Về nhà đi con | 回家吧，孩子 | Come Home, My Dear | 2019 | VTV Go · YouTube | 父亲和三个女儿，家里的称呼一次听全。 | A father and three daughters: every family pronoun in use.
+tv | B1 | https://www.youtube.com/playlist?list=PLL0b_qIPgmjCHNSr7QglZi7wgvGp2hXcm | Hương vị tình thân | 亲情的味道 | The Taste of Family | 2021 | VTV Giải Trí · YouTube | 河内口音的家庭剧，国家台官方频道，链接是第二部。 | A family drama in Hanoi speech, on the state broadcaster's channel. The link opens part two.
+tv | B1 | https://www.youtube.com/playlist?list=PLm8YCCTGZf4WV-tVMWw9it0iCZAPSu_dB | Phía trước là bầu trời | 前方是天空 | The Sky Ahead | 2001 | VTV Go · YouTube | 大学生合租的故事，朋友间的说法多。 | Students sharing a house, full of talk between friends.
+site | A1 | https://learnvietnamesewithannie.com/ | Learn Vietnamese With Annie | 安妮教越南语 | Learn Vietnamese With Annie | | learnvietnamesewithannie.com | 南方口音，讲真实场景里怎么说。 | Southern speech and how things are really said.
+site | A1 | https://www.youtube.com/@TiengVietOi | Tieng Viet Oi | 越南语啊 | Tieng Viet Oi | | YouTube | 从发音和声调教起的短课。 | Short lessons that start from sounds and tones.
+site | A1 | https://howtovietnamese.com/ | HowToVietnamese | 南方越语课 | HowToVietnamese | | howtovietnamese.com | 免费课程和电子书，讲南方越语。 | Free courses and e-books on southern Vietnamese.
+@@ yue
+tv | B1 | https://www.youtube.com/playlist?list=PLWWM7d10LOwZfBbbw-A0S6OA9t6tisCLA | 溏心風暴 | 溏心风暴 | Heart of Greed | 2007 | TVB USA · YouTube | 家族大戏，金句多，这里是官方精华片段。 | A family saga full of famous lines, in official clips.
+tv | A2 | https://www.youtube.com/playlist?list=PLWWM7d10LOwZF8-R89EIcGuaFZiJMD_-8 | 愛·回家之開心速遞 | 爱回家之开心速递 | Lo and Behold | 2017 | TVB USA · YouTube | 生活喜剧，都是办公室和家里的日常话，官方片段。 | A daily sitcom of office and home talk, in official clips.
+site | A1 | https://hambaanglaang.hk/ | 冚唪唥粵文讀本 | 粤文分级读本 | Hambaanglaang Readers | | hambaanglaang.hk | 免费分级绘本，配粤拼和朗读。 | Free graded picture books with Jyutping and audio.
+site | A1 | https://words.hk/ | 粵典 | 粤典 | words.hk | | words.hk | 用粤语解释粤语的词典，例句地道。 | A dictionary of real Cantonese with natural examples.
+site | A2 | https://www.youtube.com/@CantoneseClass101 | CantoneseClass101 | 粤语会话课 | CantoneseClass101 | | YouTube | 情景会话和听力练习。 | Situational talk and listening practice.
+@@ nl
+tv | A2 | https://npo.nl/start/serie/het-klokhuis | Het Klokhuis | 苹果核 | Het Klokhuis | 1988 | NPO | 给孩子看的知识节目，说得清楚。 | A science show for children, clearly spoken.
+tv | B1 | https://npo.nl/start/serie/flikken-maastricht | Flikken Maastricht | 马斯特里赫特警察 | Flikken Maastricht | 2007 | NPO | 播了很多年的警察剧，对话贴近生活。 | A long-running police series with down-to-earth talk.
+tv | B2 | https://www.netflix.com/title/80225312 | Undercover | 迷幻卧底 | Undercover | 2019 | Netflix | 荷兰和比利时口音都有。 | Both Dutch and Flemish accents.
+site | A1 | https://www.learndutch.org/ | Learn Dutch | 学荷兰语 | Learn Dutch | | learndutch.org | Bart 老师的免费入门课。 | Bart de Pau's free beginner courses.
+site | A2 | https://www.youtube.com/@EasyDutch | Easy Dutch | 街头采访荷兰语 | Easy Dutch | | YouTube | 荷兰街头采访，双字幕。 | Street interviews in the Netherlands with subtitles.
+site | A2 | https://jeugdjournaal.nl/ | NOS Jeugdjournaal | 少儿新闻 | NOS Youth News | | NOS | 给孩子看的每日新闻，用词简单。 | Daily news for children in simple words.
+@@ sv
+tv | B1 | https://www.svtplay.se/bonusfamiljen | Bonusfamiljen | 重组家庭 | Bonus Family | 2017 | SVT Play | 两家合成一家，全是家庭对话。 | Two families become one, and they talk all the time.
+tv | B2 | https://www.netflix.com/title/70254188 | Bron | 桥 | The Bridge | 2011 | Netflix | 瑞典语和丹麦语混着说，可以比较两种语言。 | Swedish and Danish in the same scene, good for comparing.
+site | A1 | https://si.se/en/learning-swedish/ | Learning Swedish | 瑞典学院网课 | Learning Swedish | | Svenska institutet | 瑞典官方机构的免费网课。 | The free course of the Swedish Institute.
+site | A2 | https://www.svtplay.se/nyheter-pa-latt-svenska | Nyheter på lätt svenska | 简单瑞典语新闻 | News in easy Swedish | | SVT Play | 几分钟的慢速新闻，带字幕。 | A few minutes of slow news with subtitles.
+site | A2 | https://8sidor.se/ | 8 Sidor | 八页报 | 8 Sidor | | 8sidor.se | 简单瑞典语写的报纸，可以听。 | A newspaper in easy Swedish that reads itself aloud.
+@@ nb
+tv | B1 | https://tv.nrk.no/serie/skam | Skam | 羞耻 | Skam | 2015 | NRK | 奥斯陆高中生，口语非常真实。 | Oslo teenagers and very real spoken Norwegian.
+tv | B2 | https://tv.nrk.no/serie/exit | Exit | 出口 | Exit | 2019 | NRK | 金融圈的黑色故事，内容偏成人。 | A dark story from the world of finance. For adults.
+tv | B1 | https://www.netflix.com/title/70221438 | Lilyhammer | 利勒哈默尔 | Lilyhammer | 2012 | Netflix | 美国黑帮搬到挪威小镇，挪威语英语各半。 | A New York mobster in a Norwegian town, half Norwegian, half English.
+site | A1 | https://www.ntnu.edu/now | Norwegian on the Web | 挪威科大网课 | Norwegian on the Web | | NTNU | 大学出的免费入门课，对话带录音。 | A free university course with recorded dialogues.
+site | A2 | https://www.youtube.com/@NorwegianClass101 | NorwegianClass101 | 挪威语会话课 | NorwegianClass101 | | YouTube | 情景会话和听力练习。 | Situational talk and listening practice.
+site | A2 | https://tv.nrk.no/nrksuper | NRK Super | 挪威少儿频道 | NRK Super | | NRK | 儿童节目多，适合练耳朵。 | Children's programmes, good for training your ear.
+@@ da
+tv | B2 | https://www.netflix.com/title/70302482 | Borgen | 权力的堡垒 | Borgen | 2010 | Netflix | 女首相的故事，说得比较清楚。 | A prime minister's story, fairly clearly spoken.
+tv | B1 | https://www.netflix.com/title/70285368 | Rita | 丽塔老师 | Rita | 2012 | Netflix | 学校和家里的日常对话。 | Everyday talk at school and at home.
+site | A2 | https://www.dr.dk/ligetil | Ligetil | 简单丹麦语新闻 | Ligetil | | DR | 简单丹麦语新闻，可以听朗读。 | News in simple Danish that you can also listen to.
+site | A1 | https://www.speakdanish.dk/ | SpeakDanish | 说丹麦语 | SpeakDanish | | speakdanish.dk | 在线入门课，重点讲发音。 | Online beginner lessons with a focus on sounds.
+site | A1 | https://www.loecsen.com/en/learn-danish | Loecsen Danish | 丹麦语会话短句 | Loecsen Danish | | loecsen.com | 免费会话短句，每句都有录音。 | Free everyday phrases, each with a recording.
+@@ fi
+tv | B2 | https://areena.yle.fi/1-3677300 | Sorjonen | 边境小镇 | Bordertown | 2016 | Yle Areena | 探案剧，节奏慢，说得清楚。 | A slow, clearly spoken crime series.
+tv | B1 | https://www.youtube.com/watch?v=Nu0XH0maNC4 | Aikuiset | 成年人 | Adults | 2019 | Yle · YouTube | 赫尔辛基年轻人的口语，这里是官方介绍片。 | How young people in Helsinki talk. This is the official trailer.
+site | A1 | https://uusikielemme.fi/ | Uusi kielemme | 我们的新语言 | Uusi kielemme | | uusikielemme.fi | 语法和词汇讲得最全的免费网站。 | The most complete free site for grammar and vocabulary.
+site | A2 | https://yle.fi/selkouutiset | Yle Selkouutiset | 简单芬兰语新闻 | News in easy Finnish | | Yle | 每天几分钟的慢速新闻，带原文。 | A few minutes of slow news every day, with the text.
+site | A1 | https://www.kielibuusti.fi/en | Kielibuusti | 语言加油站 | Kielibuusti | | kielibuusti.fi | 芬兰几所大学一起做的学习指南和材料。 | Guides and materials from Finnish universities.
+@@ pl
+tv | B2 | https://www.netflix.com/title/81553471 | 1670 | 1670 | 1670 | 2023 | Netflix | 伪纪录片喜剧，讲一个十七世纪的贵族。 | A mock documentary about a nobleman in 1670.
+tv | B1 | https://vod.tvp.pl/seriale,18/ranczo-odcinki,316445 | Ranczo | 牧场 | The Ranch | 2006 | TVP VOD | 美国女人继承了波兰乡下的房子，温和的喜剧。 | An American inherits a house in the Polish countryside. Gentle comedy.
+site | A2 | https://www.youtube.com/@EasyPolish | Easy Polish | 街头采访波兰语 | Easy Polish | | YouTube | 街头采访，波英双字幕。 | Street interviews with Polish and English subtitles.
+site | B1 | https://realpolish.pl/ | Real Polish | 真实波兰语播客 | Real Polish | | realpolish.pl | 慢慢讲的故事播客。 | A podcast of stories told at an easy pace.
+site | A1 | https://popolskupopolsce.edu.pl/ | Po polsku po Polsce | 用波兰语游波兰 | Po polsku po Polsce | | popolskupopolsce.edu.pl | 一边游波兰城市，一边学对话，免费。 | Learn dialogues on a tour of Polish cities. Free.
+@@ el
+tv | B1 | https://www.megatv.com/ekpompes/43346/sto-para-pente/ | Στο Παρά 5 | 最后一刻 | In the Nick of Time | 2005 | MEGA TV | 希腊人反复看的喜剧，官网可以看。 | A comedy Greeks watch again and again, on the channel's own site.
+tv | B2 | https://www.netflix.com/title/81644787 | Maestro | 蓝色大师 | Maestro in Blue | 2022 | Netflix | 发生在帕克西岛的爱情故事。 | A love story on the island of Paxos.
+site | A1 | https://www.languagetransfer.org/greek | Complete Greek | 希腊语思维课 | Complete Greek | | Language Transfer | 免费音频课，教你自己造句，非常适合起步。 | A free audio course that makes you build sentences. An excellent start.
+site | A2 | https://www.youtube.com/@EasyGreekVideos | Easy Greek | 街头采访希腊语 | Easy Greek | | YouTube | 雅典街头采访，双字幕。 | Street interviews in Athens with subtitles.
+site | B1 | https://www.ertflix.gr/ | ERTFLIX | 希腊公共电视 | ERTFLIX | | ERT | 希腊公共电视台的点播，剧和纪录片都有。 | Series and documentaries from the public broadcaster.
+@@ tr
+tv | B1 | https://www.netflix.com/title/81106900 | Bir Başkadır | 相遇伊斯坦布尔 | Ethos | 2020 | Netflix | 节奏慢，长对话多，八集。 | Slow, with long conversations, in eight episodes.
+tv | B1 | https://www.atv.com.tr/avrupa-yakasi | Avrupa Yakası | 欧洲那边 | European Side | 2004 | atv | 经典情景喜剧，官网可以看。 | A classic sitcom, on the channel's own site.
+tv | B1 | https://www.startv.com.tr/dizi/yali-capkini | Yalı Çapkını | 翠鸟 | Golden Boy | 2022 | Star TV | 大家族的爱情长剧，家庭称呼多。 | A long family romance, rich in kinship words.
+site | A1 | https://turkce.yee.org.tr/ | Türkçe Öğretim Portalı | 尤努斯·埃姆雷学院网课 | Turkish Teaching Portal | | Yunus Emre Enstitüsü | 土耳其官方机构的免费网课。 | Free courses from Turkey's official institute.
+site | A1 | https://www.languagetransfer.org/turkish | Introduction to Turkish | 土耳其语思维课 | Introduction to Turkish | | Language Transfer | 免费音频课，一步步学会接后缀。 | A free audio course that makes the suffixes click.
+site | A2 | https://www.youtube.com/@EasyTurkish | Easy Turkish | 街头采访土耳其语 | Easy Turkish | | YouTube | 伊斯坦布尔街头采访，双字幕。 | Street interviews in Istanbul with subtitles.
+@@ he
+tv | B2 | https://www.netflix.com/title/81004164 | שטיסל | 谢迪瑟之家 | Shtisel | 2013 | Netflix | 耶路撒冷一家人的故事，希伯来语夹着意第绪语。 | A family in Jerusalem, in Hebrew with some Yiddish.
+tv | B1 | https://www.youtube.com/playlist?list=PL998D3D0DC9408F81 | סרוגים | 编织帽 | Srugim | 2008 | yes · YouTube | 三十岁上下的单身朋友，说话很日常，官方频道。 | Single friends around thirty and their everyday talk, on the official channel.
+site | A1 | https://www.teachmehebrew.com/ | Teach Me Hebrew | 教我希伯来语 | Teach Me Hebrew | | teachmehebrew.com | 免费会话短句和歌曲讲解，都有录音。 | Free phrases and songs explained, with recordings.
+site | A1 | https://www.pealim.com/ | Pealim | 动词变位表 | Pealim | | pealim.com | 查任何动词的变位，带元音符号和发音。 | Conjugations of any verb with vowel marks and audio.
+site | A2 | https://www.youtube.com/@HebrewPod101 | HebrewPod101 | 希伯来语会话课 | HebrewPod101 | | YouTube | 情景会话和听力练习。 | Situational talk and listening practice.
+@@ hi
+tv | B1 | https://www.primevideo.com/detail/0KEP4A6DWRKFYQFTSU5RXHEAN2/ | पंचायत | 村委会 | Panchayat | 2020 | Prime Video | 城里青年去村里上班，说话朴实，节奏慢。 | A city graduate takes a village job. Plain speech, gentle pace.
+tv | B1 | https://www.youtube.com/watch?v=4Al6u41pUlg | तारक मेहता का उल्टा चश्मा | 塔拉克·梅赫塔的倒置眼镜 | Taarak Mehta Ka Ooltah Chashmah | 2008 | YouTube | 播了四千多集的邻里喜剧，官方频道有很多整集。 | A neighbourhood sitcom with over 4,000 episodes, many of them on its official channel.
+site | A1 | https://www.loecsen.com/en/learn-hindi | Loecsen Hindi | 印地语会话短句 | Loecsen Hindi | | loecsen.com | 免费会话短句，每句都有录音。 | Free everyday phrases, each with a recording.
+site | A2 | https://www.youtube.com/@HindiPod101 | HindiPod101 | 印地语会话课 | HindiPod101 | | YouTube | 情景会话、字母书写和听力。 | Situational talk, writing and listening.
+site | A1 | https://www.youtube.com/playlist?list=PLA5UIoabheFNpxFJSodC0AWPhGa3kpML2 | Easy Hindi | 印地语基本短句 | Easy Hindi | | Easy Languages · YouTube | 真人演示的基本短句，双字幕。 | Basic phrases acted out by real people, with subtitles.
+@@ id
+tv | B1 | https://www.netflix.com/title/81476989 | Gadis Kretek | 香烟女孩 | Cigarette Girl | 2023 | Netflix | 六十年代爪哇的爱情故事，五集。 | A love story in 1960s Java, five episodes.
+tv | B1 | https://www.youtube.com/channel/UCgotikJCQAEVemTCW3QTgxg | Si Doel Anak Sekolahan | 上学的杜尔 | Doel the Schoolboy | 1994 | YouTube | 雅加达一家人的经典剧，巴达维口语多，官方频道。 | A classic about a Jakarta family with plenty of Betawi speech. Official channel.
+site | A1 | https://learningindonesian.com/ | Learning Indonesian | 印尼语音频课 | Learning Indonesian | | learningindonesian.com | 短小的音频课，从打招呼开始。 | Short audio lessons that start with greetings.
+site | A1 | https://indonesian-online.com/ | Indonesian Online | 印尼语在线课 | Indonesian Online | | indonesian-online.com | 免费的互动课，有语法讲解。 | Free interactive lessons with grammar notes.
+site | A2 | https://www.youtube.com/@IndonesianPod101 | IndonesianPod101 | 印尼语会话课 | IndonesianPod101 | | YouTube | 情景会话和听力练习。 | Situational talk and listening practice.
+@@ tl
+tv | B1 | https://www.youtube.com/playlist?list=PLGRhcC_vtOraae_SmKqg4PmyLGfIZRqPd | Maria Clara at Ibarra | 玛丽亚·克拉拉与伊瓦拉 | Maria Clara and Ibarra | 2022 | GMA · YouTube | 护士学生穿进菲律宾名著，官方全集带英文字幕。 | A student falls into the great Philippine novel. Full episodes with English subtitles.
+tv | B1 | https://www.youtube.com/playlist?list=PLPcB0_P-Zlj54p3bbLtBLKwmns_6jT1WN | Ang Probinsyano | 外省男子 | The Provincial Man | 2015 | ABS-CBN · YouTube | 播了七年的警匪剧，官方全集。 | A police drama that ran for seven years, in official full episodes.
+site | A1 | https://learningtagalog.com/ | LearningTagalog.com | 学他加禄语 | LearningTagalog.com | | learningtagalog.com | 语法讲得清楚，例句都有录音。 | Clear grammar, with recordings for the examples.
+site | A2 | https://www.youtube.com/@FilipinoPod101 | FilipinoPod101 | 菲律宾语会话课 | FilipinoPod101 | | YouTube | 情景会话和听力练习。 | Situational talk and listening practice.
+@@ sw
+tv | A1 | https://www.youtube.com/channel/UCcJywQx_THCEr5-1mJbGL9w | Akili and Me | 阿基莉和我 | Akili and Me | 2016 | YouTube | 坦桑尼亚的学前动画，斯瓦希里语说得慢。 | A Tanzanian preschool cartoon in slow Swahili.
+tv | A2 | https://www.youtube.com/channel/UCwYh0qBAF8HyKt0KUMp1rNg | Ubongo Kids | 小脑瓜 | Ubongo Kids | 2014 | YouTube | 用动画讲数学和科学，歌很多。 | Cartoons about maths and science, with many songs.
+site | A1 | https://www.languagetransfer.org/swahili | Complete Swahili | 斯瓦希里语思维课 | Complete Swahili | | Language Transfer | 免费音频课，把名词类别讲得很好懂。 | A free audio course that makes the noun classes clear.
+site | A1 | https://kiswahili.ku.edu/ | KiSwahili | 堪萨斯大学斯瓦希里语 | KiSwahili | | University of Kansas | 大学的免费课，有对话和练习。 | A free university course with dialogues and exercises.
+site | B2 | https://www.bbc.com/swahili | BBC News Swahili | BBC 斯瓦希里语新闻 | BBC News Swahili | | BBC | 每天的新闻和视频。 | News and video every day.
+@@ cs
+tv | B1 | https://www.ceskatelevize.cz/porady/10995220806-most/ | Most! | 桥镇 | Most! | 2019 | Česká televize | 工业小城的黑色喜剧，口语捷克语很多，有粗话。 | A dark comedy from a mining town. Very colloquial, with strong language.
+tv | A2 | https://www.youtube.com/playlist?list=PLUokk4FGZU4z6WNIj4oRxIWVBXSkbbgxJ | Comeback | 复出 | Comeback | 2008 | TV Nova · YouTube | 情景喜剧，这里是电视台官方片段。 | A sitcom, in the channel's official clips.
+site | A1 | https://www.czechonline.org/ | Mluvte česky | 捷克语在线课 | Czech Online | | czechonline.org | 免费互动课，对话和练习都有。 | Free interactive lessons with dialogues and exercises.
+site | A1 | https://www.youtube.com/channel/UCy4FVTo6cfi6SYBx_8SbATw | Comprehensible Czech | 看懂式捷克语 | Comprehensible Czech | | YouTube | 靠画面和动作讲故事，初学就能听懂。 | Stories told with pictures and gestures for beginners.
+site | B1 | https://www.ceskatelevize.cz/ivysilani/ | iVysílání | 捷克电视台点播 | iVysílání | | Česká televize | 公共电视台的剧、新闻和儿童节目。 | Series, news and children's shows from the public broadcaster.
+@@ hu
+tv | B1 | https://rtl.hu/amikisfalunk | A mi kis falunk | 我们的小村子 | Our Little Village | 2017 | RTL | 乡村喜剧，每个角色都有自己的说话方式。 | A village comedy where everyone has their own way of talking.
+tv | B1 | https://www.youtube.com/watch?v=NPMrHS3sAGQ | Barátok közt | 朋友之间 | Among Friends | 1998 | RTL · YouTube | 播了二十多年的日常剧，这里是第一集片段。 | A daily series that ran for over twenty years. This is a clip of episode one.
+site | A1 | https://www.loecsen.com/en/learn-hungarian | Loecsen Hungarian | 匈牙利语会话短句 | Loecsen Hungarian | | loecsen.com | 免费会话短句，每句都有录音。 | Free everyday phrases, each with a recording.
+site | A2 | https://www.youtube.com/@EasyHungarian | Easy Hungarian | 匈牙利语短视频课 | Easy Hungarian | | YouTube | 短视频加简单读物。 | Short videos and easy readers.
+site | B1 | https://www.hungarianreference.com/ | Hungarian Reference | 匈牙利语语法书 | Hungarian Reference | | hungarianreference.com | 语法查询，词尾讲得很细。 | A grammar reference, detailed on endings.
+@@ ro
+tv | B1 | https://www.youtube.com/@LasFierbinti | Las Fierbinți | 费尔宾茨村 | Las Fierbinți | 2012 | YouTube | 乡村喜剧，口语地道，官方频道有整集。 | A village sitcom in real spoken Romanian, with full episodes on its channel.
+site | A1 | https://www.youtube.com/@LearnRomanianwithNico | Learn Romanian with Nico | 尼科教罗马尼亚语 | Learn Romanian with Nico | | YouTube | 从打招呼到语法的短课。 | Short lessons from greetings to grammar.
+site | A1 | https://www.loecsen.com/en/learn-romanian | Loecsen Romanian | 罗马尼亚语会话短句 | Loecsen Romanian | | loecsen.com | 免费会话短句，每句都有录音。 | Free everyday phrases, each with a recording.
+site | B1 | https://tvrplus.ro/ | TVR+ | 罗马尼亚公共电视 | TVR+ | | TVR | 公共电视台的点播。 | The public broadcaster's programmes on demand.
+@@ uk
+tv | B1 | https://www.youtube.com/watch?v=QSMUnoiiUTc | Спіймати Кайдаша | 抓住凯达什 | To Catch the Kaidash | 2020 | СТБ · YouTube | 改编自名著的乡村家庭剧，乌克兰语地道，官方全集。 | A family drama after a classic novel, in rich Ukrainian. Full series, official.
+tv | B1 | https://www.youtube.com/watch?v=gxg6WiI_anQ | Перші ластівки | 初燕 | Early Swallows | 2019 | Новий канал · YouTube | 高中生悬疑剧，涉及自杀等沉重话题。 | A teenage thriller that deals with heavy subjects, suicide included.
+site | A1 | https://www.ukrainianlessons.com/thepodcast/ | Ukrainian Lessons Podcast | 乌克兰语课播客 | Ukrainian Lessons Podcast | | ukrainianlessons.com | 从零开始，一集一段对话。 | From zero, with one dialogue per episode.
+site | A1 | https://speakukraine.net/ | Speak Ukraine | 国家乌克兰语平台 | Speak Ukraine | | speakukraine.net | 乌克兰官方的学习平台。 | Ukraine's national learning platform.
+@@ fa
+tv | B1 | https://en.wikipedia.org/wiki/Paytakht | پایتخت | 首都 | Paytakht | 2011 | Wikipedia | 伊朗人过年看的家庭喜剧。没找到可靠的官方海外片源，这里是介绍。 | The family comedy Iran watches at New Year. We found no reliable official stream abroad, so this is an article.
+tv | B2 | https://en.wikipedia.org/wiki/Shahrzad_(TV_series) | شهرزاد | 舍赫拉查德 | Shahrzad | 2015 | Wikipedia | 五十年代德黑兰的爱情剧。同样只有介绍。 | A love story in 1950s Tehran. Also an article only.
+site | A1 | https://sites.la.utexas.edu/persian_online_resources/ | Persian Online | 波斯语在线 | Persian Online | | UT Austin | 大学出的免费语法和资源库。 | Free grammar and resources from a university.
+site | A1 | https://chaiandconversation.com/ | Chai and Conversation | 喝茶聊天学波斯语 | Chai and Conversation | | chaiandconversation.com | 轻松的会话播客，从口语学起。 | A relaxed podcast that starts from spoken Persian.
+site | A1 | https://www.loecsen.com/en/learn-persian | Loecsen Persian | 波斯语会话短句 | Loecsen Persian | | loecsen.com | 免费会话短句，每句都有录音。 | Free everyday phrases, each with a recording.
+@@ bn
+tv | B1 | https://www.youtube.com/watch?v=l1xAaPdERQU | কোথাও কেউ নেই | 无人在处 | Nobody Anywhere | 1990 | BTV · YouTube | 孟加拉国最有名的电视剧之一，国家台官方上传。 | One of the best-loved series of Bangladesh, uploaded by the state broadcaster.
+site | A1 | https://www.loecsen.com/en/learn-bengali | Loecsen Bengali | 孟加拉语会话短句 | Loecsen Bengali | | loecsen.com | 免费会话短句，每句都有录音。 | Free everyday phrases, each with a recording.
+site | B2 | https://www.bbc.com/bengali | BBC News বাংলা | BBC 孟加拉语新闻 | BBC News Bangla | | BBC | 每天的新闻和视频。 | News and video every day.
+@@ la
+tv | B2 | https://www.netflix.com/title/81024039 | Barbaren | 蛮战之森 | Barbarians | 2020 | Netflix | 拉丁语没有自己的电视剧。这部德国剧里，罗马人说的是拉丁语。 | There is no TV in Latin, but in this German series the Romans speak it.
+site | A2 | https://www.youtube.com/@ScorpioMartianus | ScorpioMartianus | 开口说拉丁语 | ScorpioMartianus | | YouTube | 用古典发音说拉丁语的视频。 | Videos spoken in Latin with classical pronunciation.
+site | A1 | https://legentibus.com/ | Legentibus | 拉丁语分级读物 | Legentibus | | legentibus.com | 边听边读的分级故事，部分免费。 | Graded stories to read and hear. Some are free.
+site | B2 | https://www.thelatinlibrary.com/ | The Latin Library | 拉丁语文库 | The Latin Library | | thelatinlibrary.com | 凯撒、西塞罗、维吉尔的原文。 | The original texts of Caesar, Cicero and Virgil.
+@@ eo
+tv | A2 | https://www.youtube.com/playlist?list=PLeZlEnbJdsGWPdyRyMk8yM0vbfi-YUmWJ | Pasporto al la tuta mondo | 通往全世界的护照 | Passport to the Whole World | | YouTube | 专门为学世界语拍的喜剧连续剧，一共十五集。 | A comedy series made for learners, in fifteen parts.
+tv | B2 | https://en.wikipedia.org/wiki/Incubus_(1966_film) | Incubus | 梦魇 | Incubus | 1966 | Wikipedia | 全程说世界语的恐怖片，由威廉·夏特纳主演，这里是介绍。 | A horror film entirely in Esperanto, with William Shatner. This is an article.
+site | A1 | https://lernu.net/ | lernu! | 来学世界语 | lernu! | | lernu.net | 最大的免费世界语学习网站，有课程和论坛。 | The largest free site for Esperanto, with courses and a forum.
+site | A1 | https://esperanto12.net/ | Esperanto 12 | 十二课世界语 | Esperanto 12 | | esperanto12.net | 十二课讲完全部基础语法。 | All the basic grammar in twelve lessons.
+site | A2 | https://tubaro.aperu.net/ | Tubaro | 世界语视频库 | Tubaro | | tubaro.aperu.net | 每天收集新的世界语视频。 | New videos in Esperanto, collected every day.

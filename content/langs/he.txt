@@ -76,3 +76,77 @@ Subject and description stand side by side. Women use feminine forms: רוצה i
 *ה* 连写在名词前，读 ha。形容词也要加：הבית הגדול。
 *ה* (ha) is written onto the noun, and onto its adjective too: הבית הגדול.
 - הבית הגדול = habayit hagadol | 那座大房子 | the big house
+@@talk
+# d1
+היי! קוראים לי אנה. ולך? = hai! kor'im li Ana. ulecha?
+שלום, אנה. קוראים לי טום. = shalom, Ana. kor'im li Tom.
+נעים מאוד, טום. מאיפה אתה? = na'im me'od, Tom. me'eifo ata?
+אני מקנדה. את סטודנטית? = ani mi-Kanada. at studentit?
+לא, אני מורה. אתה מדבר ממש טוב! = lo, ani mora. ata medaber mamash tov!
+תודה! אני לומד כל יום. = toda! ani lomed kol yom.
+# d2
+בוקר טוב! מה תרצה? = boker tov! ma tirtse?
+בוקר טוב. קפה עם חלב, בבקשה. = boker tov. kafe im chalav, bevakasha.
+משהו לאכול? = mashehu le'echol?
+כן, פרוסת עוגה. כמה זה עולה? = ken, prusat uga. kama ze ole?
+ביחד שבעה יורו. = beyachad shiv'a yuro.
+הנה. תודה! = hine. toda!
+# d3
+סליחה, איפה תחנת הרכבת? = slicha, eifo tachanat harakevet?
+לך ישר, ואז פנה ימינה. = lech yashar, ve'az pne yamina.
+זה רחוק מכאן? = ze rachok mikan?
+לא, עשר דקות ברגל. = lo, eser dakot baregel.
+יש אוטובוס? = yesh otobus?
+כן, אוטובוס מספר חמש. התחנה שם. = ken, otobus mispar chamesh. hatachana sham.
+# h
+סליחה, לא הבנתי. = slicha, lo hevanti.
+אפשר לחזור על זה? = efshar lachzor al ze?
+יותר לאט, בבקשה. = yoter le'at, bevakasha.
+בטח. = betach.
+# q
+אתה סטודנט? = ata student?
+אתה מדבר עברית? = ata medaber ivrit?
+מי הוא? = mi hu?
+כמה אתה רוצה? = kama ata rotse?
+בן כמה אתה? = ben kama ata?
+מה השעה עכשיו? = ma hasha'a achshav?
+זה עולה עשרים יורו. = ze ole esrim yuro.
+זה טעים? = ze ta'im?
+אתה אוכל בשר? = ata ochel basar?
+עוד משהו? = od mashehu?
+אתה צריך עזרה? = ata tsarich ezra?
+כמה כרטיסים אתה רוצה? = kama kartisim ata rotse?
+# s1
+באמת? אני רוצה לנסוע לסין! = be'emet? ani rotsa linso'a le-Sin!
+את חייבת לבוא! = at chayevet lavo!
+ואת? מאיפה את? = ve'at? me'eifo at?
+אני מכאן. = ani mikan.
+אני מאוד אוהב את המקום הזה. = ani me'od ohev et hamakom haze.
+בא לך קפה? = ba lecha kafe?
+כן, בואי נלך! = ken, bo'i nelech!
+לא היום, סליחה. = lo hayom, slicha.
+איזה יופי! = eize yofi!
+# s2
+תה, בבקשה. = te, bevakasha.
+הנה. יש לנו היום עוגת שוקולד. = hine. yesh lanu hayom ugat shokolad.
+לא, תודה. = lo, toda.
+סליחה, העוגה נגמרה. אתה רוצה עוגייה? = slicha, ha'uga nigmera. ata rotse ugiya?
+כן, אחת, בבקשה. = ken, achat, bevakasha.
+שלושה יורו, בבקשה. = shlosha yuro, bevakasha.
+אפשר לשלם בכרטיס? = efshar leshalem bekartis?
+סליחה, אנחנו מקבלים רק מזומן. = slicha, anachnu mekablim rak mezuman.
+אין בעיה, הנה. = ein be'aya, hine.
+אוי לא, אין לי מזומן! = oi lo, ein li mezuman!
+תודה, יום נעים! = toda, yom na'im!
+לא נורא, תשלם מחר. = lo nora, teshalem machar.
+# s3
+שלום, הלכת לאיבוד? = shalom, halachta le'ibud?
+הם בתוך התחנה. = hem betoch hatachana.
+לפנות שמאלה, נכון? = lifnot smola, nachon?
+לא, פנה ימינה. = lo, pne yamina.
+הבנתי, תודה! = hevanti, toda!
+אני אלך ברגל. = ani elech baregel.
+איפה קונים כרטיס? = eifo konim kartis?
+אפשר לקנות באוטובוס. = efshar liknot ba'otobus.
+נסיעה טובה! = nesi'a tova!
+האוטובוס בא, רוץ! = ha'otobus ba, ruts!

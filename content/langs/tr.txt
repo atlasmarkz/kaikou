@@ -62,3 +62,77 @@ c | dʒ | cam | 玻璃 | glass
 后缀元音跟着最后一个元音走：ev*de* 在家，okul*da* 在学校。
 The suffix vowel copies the last vowel of the word: ev*de* at home, okul*da* at school.
 - Okulda çalışıyorum. | 我在学校工作。 | I work at a school.
+@@talk
+# d1
+Merhaba! Benim adım Anna. Senin adın ne?
+Merhaba, Anna. Benim adım Tom.
+Memnun oldum, Tom. Nerelisin?
+Kanadalıyım. Öğrenci misin?
+Hayır, öğretmenim. Çok iyi konuşuyorsun!
+Teşekkürler! Her gün çalışıyorum.
+# d2
+Günaydın! Ne istersiniz?
+Günaydın. Bir sütlü kahve, lütfen.
+Yiyecek bir şey?
+Evet, bir dilim kek. Ne kadar?
+Toplam yedi euro.
+Buyurun. Teşekkürler!
+# d3
+Affedersiniz, tren istasyonu nerede?
+Düz gidin, sonra sağa dönün.
+Buradan uzak mı?
+Hayır, yürüyerek on dakika.
+Otobüs var mı?
+Evet, beş numaralı otobüs. Durak orada.
+# h
+Pardon, anlayamadım.
+Tekrar söyler misiniz?
+Daha yavaş, lütfen.
+Tabii.
+# q
+Öğrenci misin?
+Türkçe biliyor musun?
+O kim?
+Kaç tane istersiniz?
+Kaç yaşındasın?
+Şimdi saat kaç?
+Bu yirmi euro.
+Lezzetli mi?
+Et yer misin?
+Başka bir şey?
+Yardıma ihtiyacınız var mı?
+Kaç bilet istersiniz?
+# s1
+Gerçekten mi? Çin'e gitmek istiyorum!
+Mutlaka gelmelisin!
+Ya sen? Nerelisin?
+Ben buralıyım.
+Burayı çok seviyorum.
+Kahve içmek ister misin?
+Evet, hadi gidelim!
+Bugün olmaz, üzgünüm.
+Harika!
+# s2
+Bir çay, lütfen.
+Buyurun. Bugün çikolatalı kekimiz var.
+Hayır, teşekkürler.
+Üzgünüm, kek bitti. Kurabiye ister misiniz?
+Evet, bir tane lütfen.
+Üç euro.
+Kartla ödeyebilir miyim?
+Üzgünüm, sadece nakit alıyoruz.
+Sorun değil, buyurun.
+Eyvah, nakit param yok!
+Teşekkürler, iyi günler!
+Önemli değil, yarın ödersiniz.
+# s3
+Merhaba, kayboldunuz mu?
+İstasyonun içinde.
+Sola dönüyorum, doğru mu?
+Hayır, sağa dönün.
+Anladım, teşekkürler!
+Yürüyerek gideceğim.
+Bileti nereden alabilirim?
+Otobüste alabilirsiniz.
+İyi yolculuklar!
+Otobüs geliyor, koşun!

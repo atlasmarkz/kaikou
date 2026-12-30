@@ -62,3 +62,77 @@ The present usually ends in *-r* and is the same for everyone: jag talar, vi tal
 动词占第二位，否定词 *inte* 放在动词后。
 The verb takes second place and *inte* (not) follows it.
 - I dag arbetar jag inte. | 今天我不工作。 | I'm not working today.
+@@talk
+# d1
+Hej! Jag heter Anna. Och du?
+Hej, Anna. Jag heter Tom.
+Trevligt att träffas, Tom. Varifrån kommer du?
+Jag kommer från Kanada. Är du student?
+Nej, jag är lärare. Du talar jättebra!
+Tack! Jag pluggar varje dag.
+# d2
+God morgon! Vad vill du ha?
+God morgon. En kaffe med mjölk, tack.
+Något att äta?
+Ja, en bit tårta. Vad kostar det?
+Det blir sju euro.
+Varsågod. Tack!
+# d3
+Ursäkta, var är tågstationen?
+Gå rakt fram och sväng sedan höger.
+Är det långt härifrån?
+Nej, tio minuter till fots.
+Finns det någon buss?
+Ja, buss nummer fem. Hållplatsen är där borta.
+# h
+Förlåt, jag hörde inte.
+Kan du säga det igen?
+Lite långsammare, tack.
+Självklart.
+# q
+Är du student?
+Talar du svenska?
+Vem är han?
+Hur många vill du ha?
+Hur gammal är du?
+Vad är klockan nu?
+Den här kostar tjugo euro.
+Är det gott?
+Äter du kött?
+Något mer?
+Behöver du hjälp?
+Hur många biljetter vill du ha?
+# s1
+Är det sant? Jag vill åka till Kina!
+Du borde komma!
+Och du? Varifrån kommer du?
+Jag är härifrån.
+Jag tycker mycket om det här stället.
+Vill du ta en kaffe?
+Ja, vi går!
+Inte i dag, tyvärr.
+Vad kul!
+# s2
+En te, tack.
+Varsågod. I dag har vi chokladtårta.
+Nej tack.
+Tyvärr, tårtan är slut. Vill du ha en kaka?
+Ja, en, tack.
+Det blir tre euro.
+Kan jag betala med kort?
+Tyvärr, vi tar bara kontanter.
+Inga problem, varsågod.
+Oj, jag har inga kontanter!
+Tack, ha en bra dag!
+Det gör inget, betala i morgon.
+# s3
+Hej, har du gått vilse?
+Den är inne på stationen.
+Sväng vänster, stämmer det?
+Nej, sväng höger.
+Jag förstår, tack!
+Jag går dit.
+Var köper jag en biljett?
+Du kan köpa den på bussen.
+Trevlig resa!
+Bussen kommer, spring!

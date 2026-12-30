@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { assemble, langs, nextStop, stops } from '../src/lib/course.ts';
-import { checkBuilt, checkTyped, fold, norm, tokens } from '../src/lib/text.ts';
+import { checkBuilt, checkTyped, fold, matchReply, norm, tokens } from '../src/lib/text.ts';
 import { clash, entriesOf, lesson, type Ex } from '../src/lib/exercises.ts';
 import { dayKey, fresh, freshCourse, longest, restore, shift, streak } from '../src/lib/progress.ts';
 import { isDue, review } from '../src/lib/srs.ts';
@@ -74,11 +74,57 @@ describe('answers', () => {
 describe('course order', () => {
   it('puts dialogues before the checkpoint and finds the next stop', () => {
     const c = course('fr');
-    expect(stops(c, 2).map((s) => s.id)).toEqual(['u2l1', 'u2l2', 'u2l3', 'd1', 'u2l4']);
-    expect(nextStop(c, freshCourse())!.id).toBe('u1l1');
-    expect(nextStop(c, { open: 5, done: {} })!.id).toBe('u5l1');
+    expect(stops(c, 2).map((s) => s.id)).toEqual(['q2', 'u2l1', 'u2l2', 'u2l3', 'd1', 's1', 'u2l4']);
+    expect(nextStop(c, freshCourse())!.id).toBe('q1');
+    expect(nextStop(c, { open: 5, done: {} })!.id).toBe('q5');
+  });
+  it('every station opens and closes with a conversation', () => {
+    for (const l of langs) { const c = course(l.code); for (const u of c.units) { const s = stops(c, u.n); expect(s[0].kind).toBe('chat'); expect(s.at(-1)!.kind).toBe('check'); expect(s.at(-2)!.kind).toBe('chat'); } }
   });
   it('fills in the language name', () => { expect(course('pt').byId.get('u2s4')!.zh).toBe('我会说一点葡萄牙语。'); });
+});
+
+describe('conversations', () => {
+  for (const l of langs) it(`${l.code}: every path ends, every reply can be recognised`, () => {
+    const c = course(l.code); expect(c.chats.filter((x) => x.story).length).toBe(l.full ? 10 : 3);
+    for (const chat of c.chats) {
+      const names = Object.keys(chat.nodes); const back: Record<string, string[]> = {};
+      for (const [id, n] of Object.entries(chat.nodes)) {
+        if (n.end) { expect(n.replies.length).toBe(0); continue; }
+        expect(n.say, `${chat.id} ${id}`).toBeTruthy(); expect(n.replies.length, `${chat.id} ${id}`).toBeGreaterThan(0);
+        const items = n.replies.map((r) => r.e.it);
+        n.replies.forEach((r, i) => { expect(names, `${chat.id} ${id}`).toContain(r.to); (back[r.to] ??= []).push(id); expect(matchReply(r.e.it.t, items, l.code), `${l.code} ${r.e.id}`).toEqual({ at: i, exact: true }); });
+      }
+      // going round again is fine (try another size), getting stuck or never being reached is not
+      const reach = (from: string[], next: (id: string) => string[]) => { const s = new Set(from); for (const id of s) next(id).forEach((x) => s.add(x)); return [...s].sort(); };
+      expect(reach(['start'], (id) => chat.nodes[id].replies.map((r) => r.to)), chat.id).toEqual([...names].sort());
+      expect(reach(chat.ends, (id) => back[id] ?? []), chat.id).toEqual([...names].sort());
+      if (chat.story) expect(chat.ends.length, chat.id).toBeGreaterThan(1);
+    }
+  });
+});
+
+describe('resources', () => {
+  it('every language has shows and sites, with no address twice', () => {
+    for (const l of langs) { const w = course(l.code).watch; expect(w.filter((x) => x.kind === 'site').length, l.code).toBeGreaterThan(1); expect(new Set(w.map((x) => x.url)).size, l.code).toBe(w.length); expect(l.show.t, l.code).toBeTruthy(); }
+  });
+});
+
+describe('recordings', () => {
+  const missing = JSON.parse(readFileSync('src/generated/audio.json', 'utf8')) as Record<string, string[]>;
+  it('a language with recordings has nearly all of them', () => {
+    for (const [code, m] of Object.entries(missing)) { const n = readdirSync(`public/audio/${code}`).filter((f) => f.endsWith('.mp3')).length; expect(m.length / (n + m.length), code).toBeLessThan(0.03); }
+  });
+});
+
+describe('fonts', () => {
+  it('cover every Chinese character on the site', () => {
+    const css = readFileSync('src/styles/fonts.css', 'utf8'); const has = new Set<number>();
+    for (const f of css.matchAll(/url\([^)]*\/(zh-400|ja-500)\.woff2\).*?unicode-range: ([^;]+);/g)) for (const r of f[2].split(',')) { const [a, b] = r.replace('U+', '').split('-').map((x) => parseInt(x, 16)); for (let i = a; i <= (b ?? a); i++) has.add(i); }
+    const files = [...readdirSync('src', { recursive: true }).map(String).filter((f) => /\.tsx?$/.test(f)).map((f) => `src/${f}`), ...readdirSync('content', { recursive: true }).map(String).filter((f) => /\.(txt|ts)$/.test(f)).map((f) => `content/${f}`)].filter((f) => existsSync(f));
+    const lost = new Set(files.flatMap((f) => [...readFileSync(f, 'utf8')]).filter((ch) => /[\u3400-\u9fff]/.test(ch) && !has.has(ch.codePointAt(0)!)));
+    expect([...lost].join('')).toBe('');
+  });
 });
 
 describe('progress', () => {

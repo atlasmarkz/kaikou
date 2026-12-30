@@ -62,3 +62,77 @@ Add *po* for elders and strangers, and say *opo* for yes.
 *ang* 标主题，*ng* 标宾语或所属，*sa* 标地点。人名前用 *si*。
 *ang* marks the topic, *ng* the object or owner, *sa* the place. Personal names take *si*.
 - Nasa bahay si Anna. | 安娜在家。 | Anna is at home.
+@@talk
+# d1
+Hi! Ako si Anna. Ikaw?
+Kumusta, Anna. Ako si Tom.
+Ikinagagalak kitang makilala, Tom. Taga-saan ka?
+Taga-Canada ako. Estudyante ka ba?
+Hindi, guro ako. Ang galing mong magsalita!
+Salamat! Nag-aaral ako araw-araw.
+# d2
+Magandang umaga! Ano po ang gusto ninyo?
+Magandang umaga. Isang kape na may gatas, please.
+May gusto po ba kayong kainin?
+Opo, isang hiwa ng cake. Magkano po?
+Pitong euro po lahat.
+Heto po. Salamat!
+# d3
+Excuse me po, nasaan ang istasyon ng tren?
+Dumiretso po kayo, tapos kumanan.
+Malayo ba ito mula rito?
+Hindi, sampung minutong lakad.
+May bus po ba?
+Opo, bus number five. Nandoon ang sakayan.
+# h
+Pasensya na, hindi ko narinig.
+Pakiulit po.
+Pakibagalan po.
+Sige po.
+# q
+Estudyante ka ba?
+Marunong ka bang mag-Filipino?
+Sino siya?
+Ilan po ang gusto ninyo?
+Ilang taon ka na?
+Anong oras na?
+Dalawampung euro po ito.
+Masarap ba?
+Kumakain ka ba ng karne?
+May iba pa po ba?
+Kailangan po ba ninyo ng tulong?
+Ilang tiket po ang gusto ninyo?
+# s1
+Talaga? Gusto kong pumunta sa Tsina!
+Dapat kang pumunta!
+Ikaw? Taga-saan ka?
+Tagarito ako.
+Gustong-gusto ko rito.
+Gusto mo bang magkape?
+Oo, tara!
+Hindi puwede ngayon, pasensya na.
+Ang saya!
+# s2
+Isang tsaa, please.
+Heto po. May chocolate cake po kami ngayon.
+Huwag na po, salamat.
+Pasensya na po, ubos na ang cake. Gusto po ba ninyo ng biskwit?
+Opo, isa lang.
+Tatlong euro po.
+Puwede po bang magbayad gamit ang card?
+Pasensya na po, cash lang po kami.
+Walang problema, heto po.
+Naku, wala akong cash!
+Salamat po, magandang araw!
+Ayos lang po, bukas na lang kayo magbayad.
+# s3
+Hello po, naliligaw po ba kayo?
+Nasa loob po ng istasyon.
+Kakaliwa po, tama ba?
+Hindi po, kumanan kayo.
+Naiintindihan ko na, salamat!
+Maglalakad na lang ako.
+Saan po ako bibili ng tiket?
+Puwede po kayong bumili sa bus.
+Ingat po sa biyahe!
+Nandiyan na ang bus, takbo!

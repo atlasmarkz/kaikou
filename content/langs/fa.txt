@@ -65,3 +65,77 @@ Present: *می* + stem + personal ending. For the negative *می* becomes *نم�
 他和她都是 *او*，名词和形容词也不分性。
 He and she are both *او*, and nouns and adjectives have no gender.
 - او معلم است. = u mo'allem ast. | 他（她）是老师。 | He or she is a teacher.
+@@talk
+# d1
+سلام! اسم من آنا است. اسم تو چیست؟ = salām! esm-e man Ānā ast. esm-e to chist?
+سلام آنا. اسم من تام است. = salām Ānā. esm-e man Tām ast.
+خوشوقتم، تام. اهل کجایی؟ = khoshvaghtam, Tām. ahl-e kojāyi?
+من اهل کانادا هستم. تو دانشجو هستی؟ = man ahl-e kānādā hastam. to dāneshju hasti?
+نه، من معلم هستم. خیلی خوب صحبت می‌کنی! = na, man mo'allem hastam. kheyli khub sohbat mikoni!
+ممنون! هر روز درس می‌خوانم. = mamnun! har ruz dars mikhānam.
+# d2
+صبح بخیر! چه میل دارید؟ = sobh bekheyr! che meyl dārid?
+صبح بخیر. یک قهوه با شیر لطفاً. = sobh bekheyr. yek ghahve bā shir lotfan.
+چیزی برای خوردن؟ = chizi barāye khordan?
+بله، یک تکه کیک. چند است؟ = bale, yek tekke keyk. chand ast?
+در مجموع هفت یورو. = dar majmu' haft yuro.
+بفرمایید. ممنون! = befarmāyid. mamnun!
+# d3
+ببخشید، ایستگاه قطار کجاست؟ = bebakhshid, istgāh-e ghatār kojāst?
+مستقیم بروید، بعد به راست بپیچید. = mostaghim beravid, ba'd be rāst bepichid.
+از اینجا دور است؟ = az injā dur ast?
+نه، ده دقیقه پیاده. = na, dah daghighe piyāde.
+اتوبوس هست؟ = otobus hast?
+بله، اتوبوس شماره پنج. ایستگاه آنجاست. = bale, otobus-e shomāre-ye panj. istgāh ānjāst.
+# h
+ببخشید، متوجه نشدم. = bebakhshid, motevajjeh nashodam.
+می‌شود دوباره بگویید؟ = mishavad dobāre beguyid?
+لطفاً آهسته‌تر. = lotfan āheste-tar.
+البته. = albatte.
+# q
+تو دانشجو هستی؟ = to dāneshju hasti?
+فارسی بلدی؟ = fārsi baladi?
+او کیست؟ = u kist?
+چند تا می‌خواهید؟ = chand tā mikhāhid?
+چند سال داری؟ = chand sāl dāri?
+الان ساعت چند است؟ = alān sā'at chand ast?
+این بیست یورو است. = in bist yuro ast.
+خوشمزه است؟ = khoshmaze ast?
+گوشت می‌خوری؟ = gusht mikhori?
+چیز دیگری؟ = chiz-e digari?
+کمک لازم دارید؟ = komak lāzem dārid?
+چند بلیت می‌خواهید؟ = chand belit mikhāhid?
+# s1
+واقعاً؟ می‌خواهم به چین بروم! = vāghe'an? mikhāham be chin beravam!
+باید بیایی! = bāyad biyāyi!
+تو چطور؟ اهل کجایی؟ = to chetor? ahl-e kojāyi?
+من اهل همین‌جا هستم. = man ahl-e hamin-jā hastam.
+اینجا را خیلی دوست دارم. = injā rā kheyli dust dāram.
+قهوه می‌خوری؟ = ghahve mikhori?
+بله، برویم! = bale, beravim!
+امروز نه، ببخشید. = emruz na, bebakhshid.
+عالی است! = āli ast!
+# s2
+یک چای لطفاً. = yek chāy lotfan.
+بفرمایید. امروز کیک شکلاتی داریم. = befarmāyid. emruz keyk-e shokolāti dārim.
+نه، ممنون. = na, mamnun.
+ببخشید، کیک تمام شد. بیسکویت می‌خواهید؟ = bebakhshid, keyk tamām shod. biskuit mikhāhid?
+بله، یکی لطفاً. = bale, yeki lotfan.
+سه یورو می‌شود. = se yuro mishavad.
+می‌توانم با کارت پرداخت کنم؟ = mitavānam bā kārt pardākht konam?
+ببخشید، فقط پول نقد می‌گیریم. = bebakhshid, faghat pul-e naghd migirim.
+مشکلی نیست، بفرمایید. = moshkeli nist, befarmāyid.
+وای، پول نقد ندارم! = vāy, pul-e naghd nadāram!
+ممنون، روز خوبی داشته باشید! = mamnun, ruz-e khubi dāshte bāshid!
+اشکالی ندارد، فردا بدهید. = eshkāli nadārad, fardā bedahid.
+# s3
+سلام، گم شده‌اید؟ = salām, gom shode'id?
+داخل ایستگاه است. = dākhel-e istgāh ast.
+به چپ بپیچم، درست است؟ = be chap bepicham, dorost ast?
+نه، به راست بپیچید. = na, be rāst bepichid.
+فهمیدم، ممنون! = fahmidam, mamnun!
+پیاده می‌روم. = piyāde miravam.
+از کجا بلیت بخرم؟ = az kojā belit bekharam?
+می‌توانید در اتوبوس بخرید. = mitavānid dar otobus bekharid.
+سفر بخیر! = safar bekheyr!
+اتوبوس آمد، بدوید! = otobus āmad, bedavid!

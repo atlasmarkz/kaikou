@@ -7,6 +7,13 @@ export const stripEdge = (s: string) => s.replace(EDGE, '');
 /** Text as a voice or a dictionary wants it: without the teaching stress marks used for Russian. */
 export const plain = (t: string, code: string) => (code === 'ru' ? t.normalize('NFD').replace(/\u0301/g, '').normalize('NFC') : t);
 
+/** Name of the recording of a text: same words, same file, whatever the punctuation at the ends or the capitals. */
+export function voiceKey(t: string, code: string): string {
+  let h = 0xcbf29ce484222325n;
+  for (const b of new TextEncoder().encode(stripEdge(plain(t, code)).toLowerCase().normalize('NFC'))) h = BigInt.asUintN(64, (h ^ BigInt(b)) * 0x100000001b3n);
+  return h.toString(36);
+}
+
 export const NOSPACE = new Set(['ja', 'zh', 'yue', 'th']);
 
 /** Tiles for the word bank: tokens without surrounding punctuation. */
@@ -96,4 +103,32 @@ export function similarity(heard: string, it: Item, code: string): number {
   const a = fold(heard, code); 
   const targets = [fold(it.t, code), it.y ? fold(it.k!.map((k, i) => it.y![i] || k).join(''), code) : ''].filter(Boolean);
   return Math.max(...targets.map((b) => 1 - distance(a, b) / Math.max(a.length, b.length, 1)));
+}
+
+/** How much of a line is covered by what was said, weighted by word length. `only` limits it to some of its words. */
+function cover(said: string, it: Item, code: string, only?: (w: string) => boolean): number {
+  const words = norm(said, code).split(' ').map((w) => fold(w, code)); const all = fold(said, code); const reads = tokenReadings(it);
+  let got = 0; let sum = 0;
+  tokens(it).forEach((t, i) => {
+    const w = fold(t, code); if (!w || (only && !only(w))) return;
+    sum += w.length;
+    const r = reads && reads[i] ? fold(reads[i], code) : '';
+    const near = (x: string) => x === w || (w.length >= 5 && distance(x, w) === 1);
+    if (NOSPACE.has(code) ? all.includes(w) || (r.length > 1 && all.includes(r)) : words.some(near) || (r.length > 2 && words.includes(r))) got += w.length;
+  });
+  return sum ? got / sum : 0;
+}
+
+/** Find which of the possible replies someone meant. Short answers count when they hold the word that sets one reply apart. */
+export function matchReply(said: string, options: Item[], code: string): { at: number; exact: boolean } | null {
+  if (!fold(said, code)) return null;
+  const exact = options.findIndex((o) => isRight(checkTyped(said, o, code)));
+  if (exact >= 0) return { at: exact, exact: true };
+  const roman = (o: Item) => { if (!o.r) return 0; const a = shortVowels(fold(said)); const b = shortVowels(fold(o.r)); return 1 - distance(a, b) / Math.max(a.length, b.length, 1); };
+  const best = (xs: number[], least: number, gap: number) => { const s = xs.map((x, i) => [x, i]).sort((a, b) => b[0] - a[0]); return s[0][0] >= least && s[0][0] - (s[1]?.[0] ?? 0) >= gap ? s[0][1] : -1; };
+  const whole = best(options.map((o) => Math.max(similarity(said, o, code), roman(o), cover(said, o, code))), 0.62, 0.05);
+  if (whole >= 0) return { at: whole, exact: false };
+  const sets = options.map((o) => new Set(tokens(o).map((t) => fold(t, code))));
+  const apart = best(options.map((o, i) => cover(said, o, code, (w) => !sets.some((s, k) => k !== i && s.has(w)))), 0.4, 0.2);
+  return apart >= 0 ? { at: apart, exact: false } : null;
 }

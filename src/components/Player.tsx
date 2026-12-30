@@ -205,7 +205,7 @@ function Match({ c, ex, answer }: V<'match'>) {
 }
 
 /** Readings for the words of a sentence and its unit, so tiles and options can show them. */
-function wordReadings(c: Course, e: Entry): Map<string, string> {
+export function wordReadings(c: Course, e: Entry): Map<string, string> {
   const m = new Map<string, string>();
   if (get().reading) for (const s of [e, ...c.units.flatMap((u) => (u.n === e.unit ? [...u.sents, ...u.words] : []))]) { const r = tokenReadings(s.it); if (r) tokens(s.it).forEach((w, i) => { if (!m.has(w) && r[i] && r[i] !== w) m.set(w, r[i]); }); }
   return m;

@@ -62,3 +62,77 @@ Add *-r* for the present, whoever is speaking.
 *ikke* 放在变位动词后面。
 *ikke* follows the conjugated verb.
 - Jeg drikker ikke kaffe. | 我不喝咖啡。 | I don't drink coffee.
+@@talk
+# d1
+Hej! Jeg hedder Anna. Hvad med dig?
+Hej, Anna. Jeg hedder Tom.
+Rart at møde dig, Tom. Hvor kommer du fra?
+Jeg kommer fra Canada. Er du studerende?
+Nej, jeg er lærer. Du taler rigtig godt!
+Tak! Jeg øver mig hver dag.
+# d2
+Godmorgen! Hvad skulle det være?
+Godmorgen. En kaffe med mælk, tak.
+Noget at spise?
+Ja, et stykke kage. Hvad koster det?
+Det bliver syv euro i alt.
+Værsgo. Tak!
+# d3
+Undskyld, hvor er togstationen?
+Gå lige ud, og drej så til højre.
+Er det langt herfra?
+Nej, ti minutter til fods.
+Er der en bus?
+Ja, bus nummer fem. Stoppestedet er derovre.
+# h
+Undskyld, det hørte jeg ikke.
+Kan du sige det igen?
+Lidt langsommere, tak.
+Selvfølgelig.
+# q
+Er du studerende?
+Taler du dansk?
+Hvem er han?
+Hvor mange vil du have?
+Hvor gammel er du?
+Hvad er klokken nu?
+Den her koster tyve euro.
+Smager det godt?
+Spiser du kød?
+Ellers andet?
+Har du brug for hjælp?
+Hvor mange billetter vil du have?
+# s1
+Virkelig? Jeg vil gerne til Kina!
+Du burde komme!
+Og dig? Hvor kommer du fra?
+Jeg er herfra.
+Jeg kan rigtig godt lide det her.
+Vil du have en kop kaffe?
+Ja, lad os gå!
+Ikke i dag, desværre.
+Hvor dejligt!
+# s2
+En te, tak.
+Værsgo. I dag har vi chokoladekage.
+Nej tak.
+Beklager, kagen er udsolgt. Vil du have en småkage?
+Ja, en, tak.
+Det bliver tre euro.
+Kan jeg betale med kort?
+Beklager, vi tager kun kontanter.
+Intet problem, værsgo.
+Åh nej, jeg har ingen kontanter!
+Tak, hav en god dag!
+Det gør ikke noget, betal i morgen.
+# s3
+Hej, er du faret vild?
+Det er inde på stationen.
+Drej til venstre, er det rigtigt?
+Nej, drej til højre.
+Jeg forstår, tak!
+Jeg går derhen.
+Hvor køber jeg en billet?
+Du kan købe den i bussen.
+God tur!
+Bussen kommer, løb!

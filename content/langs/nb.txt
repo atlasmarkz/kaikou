@@ -62,3 +62,77 @@ Add *-r* for the present: jeg bor, vi bor.
 时间放句首时主谓倒装；否定 *ikke* 在动词后。
 After an opening time word the subject follows the verb; *ikke* comes after the verb.
 - I dag jobber jeg ikke. | 今天我不工作。 | I'm not working today.
+@@talk
+# d1
+Hei! Jeg heter Anna. Hva med deg?
+Hei, Anna. Jeg heter Tom.
+Hyggelig å møte deg, Tom. Hvor kommer du fra?
+Jeg kommer fra Canada. Er du student?
+Nei, jeg er lærer. Du snakker veldig bra!
+Takk! Jeg øver hver dag.
+# d2
+God morgen! Hva vil du ha?
+God morgen. En kaffe med melk, takk.
+Noe å spise?
+Ja, et kakestykke. Hva koster det?
+Det blir sju euro til sammen.
+Vær så god. Takk!
+# d3
+Unnskyld, hvor er togstasjonen?
+Gå rett fram og ta så til høyre.
+Er det langt herfra?
+Nei, ti minutter til fots.
+Går det en buss?
+Ja, buss nummer fem. Holdeplassen er der borte.
+# h
+Unnskyld, jeg hørte ikke.
+Kan du si det igjen?
+Litt saktere, takk.
+Selvfølgelig.
+# q
+Er du student?
+Snakker du norsk?
+Hvem er han?
+Hvor mange vil du ha?
+Hvor gammel er du?
+Hva er klokka nå?
+Denne koster tjue euro.
+Er det godt?
+Spiser du kjøtt?
+Noe mer?
+Trenger du hjelp?
+Hvor mange billetter vil du ha?
+# s1
+Er det sant? Jeg har lyst til å reise til Kina!
+Du burde komme!
+Og du? Hvor kommer du fra?
+Jeg er herfra.
+Jeg liker meg veldig godt her.
+Vil du ta en kaffe?
+Ja, la oss gå!
+Ikke i dag, dessverre.
+Så bra!
+# s2
+En te, takk.
+Vær så god. I dag har vi sjokoladekake.
+Nei takk.
+Beklager, kaka er utsolgt. Vil du ha en kjeks?
+Ja, en, takk.
+Det blir tre euro.
+Kan jeg betale med kort?
+Beklager, vi tar bare kontanter.
+Ikke noe problem, vær så god.
+Å nei, jeg har ikke kontanter!
+Takk, ha en fin dag!
+Det gjør ingenting, betal i morgen.
+# s3
+Hei, har du gått deg vill?
+Det er inne på stasjonen.
+Ta til venstre, stemmer det?
+Nei, ta til høyre.
+Jeg forstår, takk!
+Jeg går dit.
+Hvor kjøper jeg billett?
+Du kan kjøpe den på bussen.
+God tur!
+Bussen kommer, løp!

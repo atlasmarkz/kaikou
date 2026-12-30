@@ -12,7 +12,7 @@ with nothing to install, no account and no running cost. Deployed publicly on Gi
 - Progress in localStorage with export and import. Works offline after the first visit.
 
 ## Non-goals
-Accounts, cloud sync, AI chat, paid audio, leaderboards.
+Accounts, cloud sync, live AI chat (tried in the design of round 2, dropped by the user), paid audio, leaderboards.
 
 ## Anti-goals
 - Marking a right answer wrong (same words in another order, missing accents, romanised typing are handled softly).
@@ -36,7 +36,8 @@ Accounts, cloud sync, AI chat, paid audio, leaderboards.
 
 ## Look
 Station signage. White enamel signs on a cool platform grey, navy ink, tactile-paving yellow for the one main action,
-a line colour per language. The course is a line with stations. Type: Sofia Sans. Night mode.
+a line colour per language. The course is a line with stations. Type: rounded and friendly (Google Sans Flex with full
+roundness, Chiron GoRound for Chinese, Zen Maru Gothic, NanumSquare Round, SN Pro). Night mode.
 
 ## Review focus (each has a test)
 1. Two concepts with the same word in a language (he/she in Turkish) never appear as competing options.
@@ -48,3 +49,12 @@ a line colour per language. The course is a line with stations. Type: Sofia Sans
 ## Order of work
 1. Content pipeline and validator. 2. Curriculum. 3. Logic with tests. 4. Interface. 5. Language files.
 6. Browser check on desktop, mobile, dark, RTL. 7. Deploy through GitHub Actions and verify the live URL.
+
+## Round 2: conversation first (2026-12-30)
+Learning lists of words did not work well enough, so conversation is now the main path and words serve it.
+- `content/scenes.txt`: 10 branching stories (3 in starters) and a quick talk for every station; the lines per language are in `@@talk`.
+- Every station: opening talk, words, sentences, a dialogue to listen to, a story or a second round of the talk, checkpoint.
+- Three levels for the same conversation: follow (read and choose), build (tiles from the meaning), free (listen, then type or speak).
+- Off-topic choices and unrecognised answers get "sorry, I did not understand", as a person would say, never a red cross.
+- Voices: recordings generated once with VoxCPM2 (Apache-2.0) and served as files; device voices only where there is no recording.
+- Watch and listen: local shows and learning sites per language, official sources first.

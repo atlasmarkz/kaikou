@@ -1,0 +1,577 @@
+// Branching conversations. One file for all languages; the new lines are translated in content/langs/*.txt under @@talk.
+//   :node            a turn of the other person
+//   N @id            they say an existing line (u4s1 = unit 4 sentence 1, d2l0 = dialogue 2 line 0, u1w4 = unit 1 word 4)
+//   N 中文 | English  they say a new line, numbered in order within its block; @7 refers back to line 7 of the block
+//   R … > node       something you can answer, and where it leads
+//   * 中文 | English  how the story ended
+// Quick questions: Q line, then the answers that fit.
+
+# h
+N 不好意思，我没听懂。 | Sorry, I didn't catch that.
+N 请再说一遍。 | Could you say that again?
+N 请说慢一点。 | More slowly, please.
+N 好的。 | Of course.
+
+# q
+@ 1
+Q @u1w1
+A @u1w1
+Q @u1s0
+A @u1s1
+Q @u1s2
+A @d1l1
+Q @u1w4
+A @u1w5
+Q @u1w3
+A @u1s5
+@ 2
+Q 你是学生吗？ | Are you a student?
+A @u2s0
+Q @u2s2
+A @u2s3
+Q 你会说{L}吗？ | Do you speak {L}?
+A @u2s4
+A @u2s5
+Q 他是谁？ | Who is he?
+A @u2s1
+@ 3
+Q 您要几个？ | How many would you like?
+A @u3s2
+Q 你多大了？ | How old are you?
+A @u3s4
+Q 现在几点？ | What time is it now?
+A @u3s5
+Q 这个二十欧元。 | This one is twenty euros.
+A @u3s1
+@ 4
+Q @d2l0
+A @u4s1
+A @u4s0
+Q 好吃吗？ | Does it taste good?
+A @u4s3
+Q 你吃肉吗？ | Do you eat meat?
+A @u4s2
+Q 还要别的吗？ | Anything else?
+A @u4s5
+@ 5
+Q 需要帮忙吗？ | Do you need help?
+A @u5s5
+A @u5s1
+A @u5s0
+Q 您要几张票？ | How many tickets would you like?
+A @u5s3
+Q @d3l1
+A @u5s4
+@ 6
+Q 你有兄弟姐妹吗？ | Do you have brothers or sisters?
+A @u6s1
+Q 你妈妈做什么工作？ | What does your mother do?
+A @u6s2
+Q 照片上是谁？ | Who is in the photo?
+A @u6s0
+@ 7
+Q @u7s0
+A @u3s5
+Q 今天星期几？ | What day is it today?
+A @u7s1
+Q 你昨天在哪里？ | Where were you yesterday?
+A @u7s2
+Q 你明天有空吗？ | Are you free tomorrow?
+A @u7s3
+@ 8
+Q @u8s5
+A @u8s0
+Q 这件衬衫合适吗？ | Does this shirt fit?
+A @u8s3
+Q 你觉得这座城市怎么样？ | What do you think of this city?
+A @u8s4
+@ 9
+Q 钥匙在哪里？ | Where is the key?
+A @u9s1
+Q 你住在哪里？ | Where do you live?
+A @u9s4
+Q 猫在哪里？ | Where is the cat?
+A @u9s3
+@ 10
+Q 你几点起床？ | What time do you get up?
+A @u10s3
+Q 她在做什么？ | What is she doing?
+A @u10s1
+Q 我饿了。 | I'm hungry.
+A @u10s4
+@ 11
+Q @d4l0
+A @u11s0
+A @u11s3
+Q @d4l2
+A @u11s5
+A @u11s2
+A @u11s4
+Q 您怎么付款？ | How would you like to pay?
+A @u11s1
+@ 12
+Q @u12s0
+A @u12s1
+A @u12s2
+Q 你最喜欢哪个季节？ | Which season do you like best?
+A @u12s3
+Q @u12s2
+A @u12s5
+@ 13
+Q @d5l0
+A @u13s0
+A @u13s2
+Q @u13s3
+A @u1w8
+A @u1w9
+Q 您对什么过敏吗？ | Are you allergic to anything?
+A @u13s4
+@ 14
+Q @u14s0
+A @u14s1
+A @u14s5
+Q 会议几点开始？ | When does the meeting start?
+A @u14s2
+Q 你今天有时间吗？ | Do you have time today?
+A @u14s3
+@ 15
+Q 你在学什么？ | What are you learning?
+A @u15s0
+Q 考试怎么样？ | How is the exam?
+A @u15s4
+Q 有什么问题吗？ | Any questions?
+A @u15s3
+A @u15s1
+@ 16
+Q @u16s0
+A @u16s1
+A @u16s3
+A @u16s5
+Q 我们去游泳吧！ | Let's go swimming!
+A @u16s2
+@ 17
+Q 你养宠物吗？ | Do you have a pet?
+A @u17s0
+Q 我们周末做什么？ | What shall we do at the weekend?
+A @u17s5
+Q 这些花是给谁的？ | Who are these flowers for?
+A @u17s3
+@ 18
+Q @u18s1
+A @u18s4
+Q 你怎么了？ | What's wrong?
+A @u18s2
+Q 他为什么生气？ | Why is he angry?
+A @u18s5
+@ 19
+Q @d7l0
+A @u19s0
+Q 您住几晚？ | How many nights are you staying?
+A @u19s5
+Q 您的行李在哪里？ | Where is your luggage?
+A @u19s3
+@ 20
+Q 欢迎光临！几位？ | Welcome! How many people?
+A @u20s0
+Q 汤怎么样？ | How is the soup?
+A @u20s2
+Q 您有什么不吃的吗？ | Is there anything you don't eat?
+A @u20s3
+Q 还要喝点什么吗？ | Would you like another drink?
+A @u20s4
+@ 21
+Q 你为什么不接电话？ | Why didn't you answer the phone?
+A @u21s1
+Q 我怎么联系你？ | How can I reach you?
+A @u21s2
+@ 22
+Q 你去年去了哪里？ | Where did you go last year?
+A @u22s0
+Q 他叫什么名字？ | What's his name?
+A @u22s3
+Q 你去过那里吗？ | Have you been there?
+A @u22s4
+Q 你们什么时候见面？ | When are you meeting?
+A @u22s5
+@ 23
+Q 我们明天去山里吗？ | Are we going to the mountains tomorrow?
+A @u23s2
+Q @d8l2
+A @u23s5
+A @u23s4
+Q 我觉得这是错的。你觉得呢？ | I think this is wrong. What do you think?
+A @u23s0
+A @u23s1
+Q 我们一起练习吧！ | Let's practise together!
+A @u23s3
+@ 24
+Q 你的梦想是什么？ | What is your dream?
+A @u24s0
+Q 你还想学别的语言吗？ | Do you want to learn other languages?
+A @u24s2
+A @u24s5
+
+# s1 | unit 2 | 语言角 | Language exchange | 周五晚上的语言角，一个人端着饮料朝你走来。 | Friday night at a language exchange. Someone walks up to you with a drink. | 🤝 | 安娜 | Anna | f
+:start
+N @d1l0
+R @d1l1 > from
+R @u1s4 > name
+:name
+N @u1s2
+R @d1l1 > from
+:from
+N @d1l2
+R @u2s3 > china
+R @d1l3 > teacher
+:china
+N 真的吗？我想去中国！ | Really? I want to go to China!
+R 你应该来！ | You should come!  > drink
+R 你呢？你是哪里人？ | And you? Where are you from? > local
+:local
+N 我就是这里人。 | I'm from here.
+R 我很喜欢这里。 | I like it here a lot. > drink
+:teacher
+N @d1l4
+R @d1l5 > drink
+R @u2s4 > drink
+:drink
+N 想喝杯咖啡吗？ | Would you like a coffee?
+R 好啊，走吧！ | Yes, let's go! > coffee
+R 今天不行，对不起。 | Not today, sorry. > later
+:coffee
+N 太好了！ | Great!
+* 你们去了街角的咖啡馆，聊到打烊。 | You went to the café on the corner and talked until it closed.
+:later
+N @u1s5
+* 你们约好明天再聊。 | You agreed to talk again tomorrow.
+
+# s2 | unit 4 | 咖啡馆 | At the café | 你有点渴，走进一家小咖啡馆。店员看着你。 | You are thirsty and step into a small café. The waiter looks at you. | ☕ | 店员 | Waiter | f
+:start
+N @d2l0
+R @d2l1 > eat
+R 请给我一杯茶。 | A tea, please. > eat
+R @u4s4 > menu
+:menu
+N 给您。今天有巧克力蛋糕。 | Here you are. We have chocolate cake today.
+R @d2l1 > eat
+R @1 > eat
+:eat
+N @d2l2
+R @d2l3 > soldout
+R 不用了，谢谢。 | No, thank you. > three
+:soldout
+N 对不起，蛋糕卖完了。要饼干吗？ | Sorry, the cake is sold out. Would you like a biscuit?
+R 好的，来一块。 | Yes, one please. > seven
+R @3 > three
+:three
+N 一共三欧元。 | That's three euros.
+R @d2l5 > bye
+R 可以刷卡吗？ | Can I pay by card? > cash
+:seven
+N @d2l4
+R @d2l5 > bye
+R @7 > cash
+:cash
+N 对不起，我们只收现金。 | Sorry, we only take cash.
+R 没问题，给您。 | No problem, here you are. > bye
+R 糟糕，我没有现金！ | Oh no, I have no cash! > owe
+:bye
+N 谢谢，祝您今天愉快！ | Thank you, have a nice day!
+* 你点好了东西，坐到了窗边。 | You got your order and a seat by the window.
+:owe
+N 没关系，明天再付吧。 | Never mind, pay tomorrow.
+* 店员让你先欠着。明天记得回来付钱。 | The waiter lets you owe it. Remember to come back tomorrow.
+
+# s3 | unit 5 | 找车站 | Finding the station | 你拿着手机转圈，地图没有信号。一位路人停了下来。 | You are turning in circles with your phone; the map has no signal. A passer-by stops. | 🗺️ | 路人 | Passer-by | g
+:start
+N 您好，您迷路了吗？ | Hello, are you lost?
+R @d3l0 > way
+R @u5s0 > toilet
+:toilet
+N 在车站里面。 | It's inside the station.
+R @d3l0 > way
+:way
+N @d3l1
+R @d3l2 > far
+R 向左转，对吗？ | Turn left, is that right? > no
+:no
+N 不对，向右转。 | No, turn right.
+R @d3l2 > far
+R 明白了，谢谢！ | I understand, thank you! > walk
+:far
+N @d3l3
+R @d3l4 > bus
+R 我走路去。 | I'll walk. > walk
+:bus
+N @d3l5
+R 在哪里买票？ | Where do I buy a ticket? > ticket
+R @5 > run
+:ticket
+N 在车上买。 | You can buy it on the bus.
+R @5 > run
+:walk
+N 一路顺风！ | Have a good trip!
+* 你走了十分钟，看见了车站的大钟。 | Ten minutes later you see the station clock.
+:run
+N 车来了，快跑！ | The bus is coming, run!
+* 你跑着赶上了五路车。 | You ran and caught the number five.
+
+# s4 | unit 6 | 去朋友家吃饭 | Dinner at a friend's | 朋友请你去家里吃晚饭，开门的是他妈妈。 | A friend invited you for dinner. His mother opens the door. | 🍲 | 朋友的妈妈 | Your friend's mother | g
+:start
+N 欢迎！请进！ | Welcome! Come in!
+R 谢谢您的邀请。 | Thank you for inviting me. > hungry
+R @u17s3 > flowers
+:flowers
+N 真漂亮！谢谢！ | How beautiful! Thank you!
+R @2 > hungry
+:hungry
+N 饿了吗？晚饭好了。 | Are you hungry? Dinner is ready.
+R 饿了！闻起来很香。 | Yes! It smells good. > choose
+R 我可以帮忙吗？ | Can I help? > sit
+:sit
+N 不用，请坐。 | No, please sit down.
+R @u1w4 > choose
+:choose
+N 有鱼，也有鸡肉。你想吃什么？ | There is fish and there is chicken. What would you like?
+R 请给我鱼。 | Fish, please. > taste
+R @u4s2 > taste
+:taste
+N 味道怎么样？ | How is it?
+R @u4s3 > more
+R 有点辣。 | It's a bit spicy. > water
+:water
+N 喝点水吧！ | Have some water!
+R @u1w4 > more
+:more
+N 再来一点？ | A little more?
+R 好的，再来一点！ | Yes, a little more! > full
+R 不了，谢谢，我吃饱了。 | No, thank you, I'm full. > home
+:full
+N 你吃得开心，我很高兴！ | I'm glad you like it!
+* 她又给你盛了满满一盘，还打包了一份。 | She fills your plate again and packs some for you to take home.
+:home
+N 下次一定要再来！ | You must come again!
+* 你们喝着茶，看完了整本家庭相册。 | You drink tea and look through the whole family album.
+
+# s5 | unit 11 | 买衬衫 | Buying a shirt | 明天有个聚会，你需要一件衬衫。预算不多。 | There is a party tomorrow and you need a shirt. Money is tight. | 👕 | 店员 | Shop assistant | f
+:start
+N @d4l0
+R @d4l1 > this
+R @u11s3 > sale
+:sale
+N 没问题。今天打折。 | No problem. There is a sale today.
+R @d4l1 > this
+:this
+N @d4l2
+R @d4l3 > room
+R @u11s2 > large
+R 有蓝色的吗？ | Do you have it in blue? > colours
+:large
+N 有，这件是大号。 | Yes, this one is a large.
+R @d4l3 > room
+:colours
+N 没有，只有白色和黑色。 | No, only white and black.
+R @d4l3 > room
+:room
+N @d4l4
+R @d4l5 > price
+R @u8s3 > large
+:price
+N 四十欧元。 | That's forty euros.
+R @u11s4 > lower
+R @u11s1 > bag
+:lower
+N 好吧，三十五欧元。 | All right, thirty-five euros.
+R @u11s1 > bag
+R @u3s1 > nodeal
+:bag
+N 当然。您要袋子吗？ | Of course. Would you like a bag?
+R 要，谢谢。 | Yes, please. > bye
+R 不用，我有。 | No, I have one. > bye
+:bye
+N 谢谢，再见！ | Thank you, goodbye!
+* 你买到了衬衫，明天的聚会有着落了。 | You have your shirt. The party is sorted.
+:nodeal
+N 对不起，不能再便宜了。 | Sorry, I can't go any lower.
+* 价钱没谈拢。你决定去隔壁看看。 | No deal. You decide to try next door.
+
+# s6 | unit 13 | 看医生 | Seeing the doctor | 你一早起来就不舒服，终于轮到你了。 | You woke up feeling ill, and now it is your turn. | 🩺 | 医生 | Doctor | g
+:start
+N @d5l0
+R @d5l1 > since
+R 我肚子疼。 | My stomach hurts. > ate
+:since
+N @d5l2
+R @d5l3 > allergy
+R 三天了。 | For three days. > allergy
+:ate
+N 您昨天吃了什么？ | What did you eat yesterday?
+R 我吃了很多鱼。 | I ate a lot of fish. > allergy
+R 我不记得了。 | I don't remember. > allergy
+:allergy
+N 您对药物过敏吗？ | Are you allergic to any medicine?
+R 不过敏。 | No, I'm not. > take
+R 对，对青霉素过敏。 | Yes, to penicillin. > other
+:other
+N 好，我给您换一种药。 | All right, I'll give you a different medicine.
+R @u1w4 > take
+R @d5l5 > take
+:take
+N @d5l4
+R 饭前吃还是饭后吃？ | Before or after meals? > meals
+R @d5l5 > bye
+:meals
+N 饭后吃。好好休息。 | After meals. Get some rest.
+R @d5l5 > sure
+:bye
+N 祝您早日康复！ | Get well soon!
+* 你拿着药方去了药店。 | You take the prescription to the pharmacy.
+:sure
+N @12
+* 你问清楚了怎么吃药，可以放心回家了。 | You know exactly how to take it and can go home with peace of mind.
+
+# s7 | unit 16 | 周末约会 | Weekend plans | 手机响了，是你朋友打来的。 | Your phone rings. It's your friend. | 🎬 | 朋友 | Friend | f
+:start
+N @d6l0
+R @d6l1 > film
+R 星期六不行，星期天可以。 | Not Saturday, but Sunday works. > sunday
+:sunday
+N 那就星期天吧！ | Sunday it is, then!
+R 我们做什么？ | What shall we do? > film
+:film
+N @d6l2
+R @d6l3 > seven
+R 我不太想看电影。 | I don't really feel like a film. > instead
+:instead
+N 那去吃饭还是去公园？ | Then dinner, or the park?
+R 去吃饭吧，我饿了。 | Dinner, I'm hungry. > dinner
+R 去公园吧，天气很好。 | The park, the weather is nice. > park
+:seven
+N @d6l4
+R @d6l5 > cinema
+R 可以早一点吗？ | Could it be a bit earlier? > six
+:six
+N 那六点？ | Six o'clock, then?
+R @d6l5 > cinema
+:dinner
+N 我知道一家很好的餐厅。 | I know a very good restaurant.
+R @d6l5 > table
+:park
+N 好，我带吃的！ | Great, I'll bring food!
+R @d6l5 > picnic
+:cinema
+N 别迟到！ | Don't be late!
+* 你们约好了看电影。 | You are going to the cinema.
+:table
+N @12
+* 你们约好了去吃饭。 | You are going out for dinner.
+:picnic
+N @12
+* 你们约好了去公园野餐。 | You are having a picnic in the park.
+
+# s8 | unit 19 | 深夜到酒店 | Late check-in | 晚上十一点，你拖着箱子走进酒店大堂。 | Eleven at night. You drag your suitcase into the hotel lobby. | 🏨 | 前台 | Receptionist | g
+:start
+N @d7l0
+R @d7l1 > passport
+R 没有。还有房间吗？ | No. Do you have a free room? > price
+:price
+N 有，一晚八十欧元。 | Yes, eighty euros a night.
+R 好的，我要了。 | Fine, I'll take it. > passport
+R @u3s1 > next
+:next
+N 旁边的酒店更便宜。 | The hotel next door is cheaper.
+R @u24s4 > left
+:passport
+N @d7l2
+R @d7l3 > breakfast
+R 糟糕，我找不到护照！ | Oh no, I can't find my passport! > calm
+:calm
+N 别着急，看看您的包里。 | Don't worry, look in your bag.
+R 找到了！给您。 | I found it! Here you are. > key
+:breakfast
+N @d7l4
+R @d7l5 > wifi
+:key
+N 您的房间是十号。这是钥匙。 | Your room is number ten. Here is the key.
+R @d7l5 > wifi
+R 有电梯吗？ | Is there a lift? > lift
+:wifi
+N 写在这张卡上。 | It's written on this card.
+R @9 > lift
+R @u24s4 > bye
+:lift
+N 有，在左边。 | Yes, on the left.
+R @u24s4 > bye
+:bye
+N 祝您住得愉快！ | Enjoy your stay!
+* 你进了房间，倒头就睡。 | You reach your room and fall asleep at once.
+:left
+N @u1w5
+* 你去了旁边那家，省下一笔钱。 | You go next door and save some money.
+
+# s9 | unit 20 | 上错菜了 | The wrong dish | 你点的菜终于来了，可是好像不对。 | Your food is here at last, but something is off. | 🍽️ | 服务员 | Waiter | m
+:start
+N 您的鸡汤。 | Here is your chicken soup.
+R 不好意思，我没点这个。 | Excuse me, I didn't order this. > sorry
+R 谢谢，看起来很好吃！ | Thank you, it looks delicious! > wait
+:wait
+N 等一下，这是别的桌的！ | Wait, this is for another table!
+R 没关系。 | No problem. > sorry
+:sorry
+N 真对不起！您点了什么？ | I'm so sorry! What did you order?
+R 我点了蔬菜汤。 | I ordered the vegetable soup. > ten
+R @u20s3 > ten
+:ten
+N 要等十分钟，可以吗？ | It will take ten minutes. Is that all right?
+R 可以，我不着急。 | Yes, I'm not in a hurry. > dessert
+R 太久了，我得走了。 | That's too long, I have to go. > drinks
+:dessert
+N 我们送您一份甜点。 | You get a free dessert.
+R 您真好！ | That's very kind of you! > enjoy
+R @u20s5 > nuts
+:nuts
+N 没有坚果，请放心。 | There are no nuts, don't worry.
+R @12 > enjoy
+:drinks
+N 那饮料不收钱。 | Then the drinks are free.
+R @12 > again
+:enjoy
+N 请慢用！ | Enjoy your meal!
+* 汤很好喝，甜点更好吃。 | The soup is good. The dessert is better.
+:again
+N 希望您再来！ | We hope to see you again!
+* 你没吃上汤，但也没付饮料钱。 | No soup, but you didn't pay for the drinks either.
+
+# s10 | unit 24 | 聊聊未来 | Talking about the future | 语言角的最后一晚，你和安娜坐在台阶上。 | The last night of the language exchange. You and Anna sit on the steps. | 🌅 | 安娜 | Anna | f
+:start
+N @d8l0
+R @d8l1 > hard
+R 因为我喜欢你们的电视剧。 | Because I like your TV series. > series
+:series
+N 真的吗？你最喜欢哪一部？ | Really? Which one is your favourite?
+R 很难选，我都喜欢。 | It's hard to choose, I like them all. > hard
+:hard
+N @d8l2
+R @d8l3 > future
+R @u23s4 > future
+:future
+N @d8l4
+R @d8l5 > first
+R 我想开一家小咖啡馆。 | I want to open a small café. > cafe
+:cafe
+N 我会是你的第一个客人！ | I'll be your first customer!
+R @u1w4 > touch
+:first
+N 你先去哪里？ | Where will you go first?
+R 当然是来看你！ | To visit you, of course! > touch
+R 我还没决定。 | I haven't decided yet. > touch
+:touch
+N 我们保持联系吧。 | Let's stay in touch.
+R @u21s2 > number
+R 好，谢谢你陪我练习。 | Yes, and thank you for practising with me. > thanks
+:number
+N 你的{L}真的很好！ | Your {L} is really good!
+* 你们交换了号码，这不是告别。 | You swap numbers. This is not goodbye.
+:thanks
+N @11
+* 天快亮了，你们还在聊。 | It is almost light and you are still talking.

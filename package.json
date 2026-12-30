@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "content": "node scripts/build-content.ts",
+    "content": "node scripts/build-content.ts && node scripts/audio-index.ts",
     "dev": "npm run content && vite",
     "test": "npm run content && vitest run",
     "typecheck": "tsc --noEmit",
@@ -12,8 +12,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource-variable/sofia-sans": "^6.0.0",
-    "@fontsource-variable/sofia-sans-condensed": "^6.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "ts-fsrs": "^6.0.1"

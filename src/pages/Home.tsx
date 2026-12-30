@@ -19,7 +19,7 @@ export function Home() {
   return (
     <>
       <section className="hero">
-        <h1>{T('选一门语言，从第一句话开始', 'Pick a language. Start with the first sentence.')}</h1>
+        <h1>{T('选一门语言，现在就聊起来', 'Pick a language and start talking')}</h1>
         <Board list={shown} />
       </section>
       {mine.length > 0 && (
@@ -33,7 +33,7 @@ export function Home() {
       )}
       <section aria-labelledby="full-h">
         <div className="list-head">
-          <div><h2 id="full-h">{T('完整课程', 'Full courses')}</h2><p className="muted">{T('24 个单元，从问好到谈论世界，配有语法、对话和小测。', '24 units, from saying hello to talking about the world, with grammar, dialogues and checkpoints.')}</p></div>
+          <div><h2 id="full-h">{T('完整课程', 'Full courses')}</h2><p className="muted">{T('24 站，每一站都从对话开始，也用对话收尾。生词、句子和语法用来帮你把话说出来。', '24 stations. Each one opens and closes with a conversation; words, sentences and grammar are there to help you say more.')}</p></div>
           <label className="search"><Icon name="search" size={18} /><input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={T('搜索语言', 'Search languages')} aria-label={T('搜索语言', 'Search languages')} /></label>
         </div>
         <div className="plates">{[...self, ...f].map((l) => (
@@ -45,10 +45,16 @@ export function Home() {
       </section>
       <section aria-labelledby="st-h">
         <h2 id="st-h">{T('入门课程', 'Starter courses')}</h2>
-        <p className="muted">{T('5 个单元：问好、介绍自己、数字、吃喝、问路。去旅行之前正好学完。', '5 units: greetings, about me, numbers, food and getting around. Enough before a trip.')}</p>
+        <p className="muted">{T('5 站：问好、介绍自己、数字、吃喝、问路，加 3 段剧情对话。去旅行之前正好学完。', '5 stations: greetings, about me, numbers, food and getting around, plus 3 story conversations. Enough before a trip.')}</p>
         <div className="minis">{st.map((l) => (
           <a key={l.code} href={`#/c/${l.code}`} className="mini" style={lineStyle(l)}><Bullet l={l} size={34} /><span><strong>{nameOf(l, ui)}</strong><span className="muted"><Hello l={l} /></span></span></a>))}</div>
         {!f.length && !st.length && !self.length && <p className="empty-line">{T(`没有找到“${q}”。目前有 ${langs.length} 门语言，可以试试中文名、英文名或当地写法。`, `No match for "${q}". There are ${langs.length} languages: try the English, Chinese or native name.`)}</p>}
+      </section>
+      <section aria-labelledby="show-h">
+        <h2 id="show-h">{T('看当地人看的剧', 'Watch what the locals watch')}</h2>
+        <p className="muted">{T('每门语言都挑了当地的影视和好用的学习网站，配上怎么看才学得到东西。', 'Every language comes with local shows and good learning sites, and a way to learn from them.')}</p>
+        <div className="minis">{shown.map((l) => (
+          <a key={l.code} href={`#/c/${l.code}/watch`} className="mini" style={lineStyle(l)}><Bullet l={l} size={34} /><span><strong lang={l.tag} dir="auto">{l.show.t}</strong><span className="muted">{l.show[ui] === l.show.t ? nameOf(l, ui, true) : l.show[ui]}</span></span></a>))}</div>
       </section>
       <section className="cmp-teaser">
         <div><h2>{T('同一句话，35 种说法', 'One sentence, 35 ways')}</h2><p>{T('挑一个词或一句话，看它在每门语言里怎么写、怎么读。', 'Choose a word or a sentence and see how every language writes and says it.')}</p><a className="btn plain" href="#/compare">{T('打开对照表', 'Open the comparison')}</a></div>
@@ -77,7 +83,7 @@ function Board({ list }: { list: LangInfo[] }) {
         <span className="board-here"><Bullet l={l} size={44} /></span>
         <button onClick={() => step(1)} aria-label={T(`下一门：${nxt.zh}`, `Next: ${nxt.en}`)}><span>{nameOf(nxt, ui, true)}</span><Icon name="right" /></button>
       </div>
-      <div className="board-foot"><p><strong>{nameOf(l, ui)}</strong> {ui === 'zh' ? l.introZh : l.introEn}</p><a className="btn" href={`#/c/${l.code}`}>{T(`开始学${nameOf(l, ui, true)}`, `Start ${nameOf(l, ui, true)}`)}</a></div>
+      <div className="board-foot"><p><strong>{nameOf(l, ui)}</strong> {ui === 'zh' ? l.introZh : l.introEn}</p><span className="board-go"><a className="btn" href={`#/c/${l.code}/chat/q1`}>{T(`用${nameOf(l, ui, true)}聊第一段`, `Chat in ${nameOf(l, ui, true)}`)}</a><a className="link" href={`#/c/${l.code}`}>{T('先看看课程', 'See the course')}</a></span></div>
     </div>
   );
 }

@@ -62,3 +62,77 @@ Present *-as*, past *-is*, future *-os*, the same for everyone, with no exceptio
 宾语 akvo → akvo*n*，复数 amiko → amiko*j*，两者可以叠加：amiko*jn*。
 Object akvo, akvo*n*; plural amiko, amiko*j*; both together, amiko*jn*.
 - Mi legas librojn. | 我读书。 | I read books.
+@@talk
+# d1
+Saluton! Mi nomiĝas Anna. Kaj vi?
+Saluton, Anna. Mi nomiĝas Tom.
+Mi ĝojas renkonti vin, Tom. De kie vi venas?
+Mi venas el Kanado. Ĉu vi estas studentino?
+Ne, mi estas instruistino. Vi parolas tre bone!
+Dankon! Mi lernas ĉiutage.
+# d2
+Bonan matenon! Kion vi deziras?
+Bonan matenon. Unu kafon kun lakto, mi petas.
+Ĉu ion por manĝi?
+Jes, pecon da kuko. Kiom ĝi kostas?
+Entute sep eŭrojn.
+Jen. Dankon!
+# d3
+Pardonu, kie estas la stacidomo?
+Iru rekte, poste turnu dekstren.
+Ĉu ĝi estas malproksime de ĉi tie?
+Ne, dek minutojn piede.
+Ĉu estas buso?
+Jes, buso numero kvin. La haltejo estas tie.
+# h
+Pardonu, mi ne aŭdis.
+Bonvolu ripeti.
+Pli malrapide, mi petas.
+Kompreneble.
+# q
+Ĉu vi estas studento?
+Ĉu vi parolas Esperanton?
+Kiu li estas?
+Kiom vi deziras?
+Kiom da jaroj vi havas?
+Kioma horo estas nun?
+Ĉi tio kostas dudek eŭrojn.
+Ĉu ĝi estas bongusta?
+Ĉu vi manĝas viandon?
+Ĉu ion alian?
+Ĉu vi bezonas helpon?
+Kiom da biletoj vi deziras?
+# s1
+Ĉu vere? Mi volas iri al Ĉinio!
+Vi devus veni!
+Kaj vi? De kie vi venas?
+Mi estas de ĉi tie.
+Mi tre ŝatas ĉi tiun lokon.
+Ĉu vi volas trinki kafon?
+Jes, ni iru!
+Ne hodiaŭ, pardonu.
+Bonege!
+# s2
+Unu teon, mi petas.
+Jen. Hodiaŭ ni havas ĉokoladan kukon.
+Ne, dankon.
+Pardonu, la kuko elĉerpiĝis. Ĉu vi deziras biskviton?
+Jes, unu, mi petas.
+Tri eŭrojn, mi petas.
+Ĉu mi povas pagi per karto?
+Pardonu, ni akceptas nur kontantan monon.
+Neniu problemo, jen.
+Ho ve, mi ne havas kontantan monon!
+Dankon, havu belan tagon!
+Ne gravas, pagu morgaŭ.
+# s3
+Saluton, ĉu vi perdiĝis?
+Ĝi estas en la stacidomo.
+Mi turnas min maldekstren, ĉu ne?
+Ne, turnu dekstren.
+Mi komprenas, dankon!
+Mi iros piede.
+Kie mi aĉetu bileton?
+Vi povas aĉeti ĝin en la buso.
+Bonan vojaĝon!
+La buso venas, kuru!

@@ -327,3 +327,199 @@ Spoken German tells the past with *haben* or *sein* + participle at the end. Mov
 假设用 *hätte*（有）、*wäre*（是），其他动词用 *würde* + 原形。
 For unreal ideas use *hätte* (had), *wäre* (were), and *würde* + infinitive for other verbs.
 - Wenn ich reich wäre, würde ich reisen. | 如果我有钱，我就去旅行。 | If I were rich, I would travel.
+@@talk
+# h
+Entschuldigung, das habe ich nicht verstanden.
+Können Sie das bitte wiederholen?
+Bitte etwas langsamer.
+Natürlich.
+# q
+Bist du Student?
+Sprichst du Deutsch?
+Wer ist er?
+Wie viele möchten Sie?
+Wie alt bist du?
+Wie spät ist es jetzt?
+Das hier kostet zwanzig Euro.
+Schmeckt es?
+Isst du Fleisch?
+Sonst noch etwas?
+Brauchen Sie Hilfe?
+Wie viele Fahrkarten möchten Sie?
+Hast du Geschwister?
+Was macht deine Mutter beruflich?
+Wer ist auf dem Foto?
+Welcher Tag ist heute?
+Wo warst du gestern?
+Hast du morgen Zeit?
+Passt dieses Hemd?
+Wie findest du diese Stadt?
+Wo ist der Schlüssel?
+Wo wohnst du?
+Wo ist die Katze?
+Wann stehst du auf?
+Was macht sie?
+Ich habe Hunger.
+Wie möchten Sie bezahlen?
+Welche Jahreszeit magst du am liebsten?
+Sind Sie gegen etwas allergisch?
+Wann beginnt die Besprechung?
+Hast du heute Zeit?
+Was lernst du?
+Wie ist die Prüfung?
+Gibt es Fragen?
+Gehen wir schwimmen!
+Hast du ein Haustier?
+Was machen wir am Wochenende?
+Für wen sind diese Blumen?
+Was ist los?
+Warum ist er wütend?
+Wie viele Nächte bleiben Sie?
+Wo ist Ihr Gepäck?
+Willkommen! Wie viele Personen?
+Wie ist die Suppe?
+Gibt es etwas, das Sie nicht essen?
+Möchten Sie noch etwas trinken?
+Warum bist du nicht ans Telefon gegangen?
+Wie kann ich dich erreichen?
+Wohin bist du letztes Jahr gereist?
+Wie heißt er?
+Warst du schon einmal dort?
+Wann trefft ihr euch?
+Fahren wir morgen in die Berge?
+Ich glaube, das ist falsch. Was meinst du?
+Lass uns zusammen üben!
+Was ist dein Traum?
+Möchtest du noch andere Sprachen lernen?
+# s1
+Wirklich? Ich möchte nach China reisen!
+Du solltest kommen!
+Und du? Woher kommst du?
+Ich komme von hier.
+Mir gefällt es hier sehr.
+Möchtest du einen Kaffee trinken?
+Ja, gehen wir!
+Heute nicht, tut mir leid.
+Super!
+# s2
+Einen Tee, bitte.
+Bitte schön. Heute haben wir Schokoladenkuchen.
+Nein, danke.
+Tut mir leid, der Kuchen ist aus. Möchten Sie einen Keks?
+Ja, einen bitte.
+Das macht drei Euro.
+Kann ich mit Karte zahlen?
+Tut mir leid, wir nehmen nur Bargeld.
+Kein Problem, bitte schön.
+Oh nein, ich habe kein Bargeld!
+Danke, einen schönen Tag noch!
+Macht nichts, zahlen Sie morgen.
+# s3
+Hallo, haben Sie sich verlaufen?
+Die ist im Bahnhof.
+Links abbiegen, richtig?
+Nein, rechts abbiegen.
+Ich verstehe, danke!
+Ich gehe zu Fuß.
+Wo kaufe ich eine Fahrkarte?
+Die können Sie im Bus kaufen.
+Gute Reise!
+Der Bus kommt, laufen Sie!
+# s4
+Willkommen! Komm herein!
+Danke für die Einladung.
+Wie schön! Danke!
+Hast du Hunger? Das Abendessen ist fertig.
+Ja! Es riecht gut.
+Kann ich helfen?
+Nein, setz dich bitte.
+Es gibt Fisch und Hähnchen. Was möchtest du?
+Fisch, bitte.
+Wie schmeckt es?
+Es ist ein bisschen scharf.
+Trink etwas Wasser!
+Noch ein bisschen?
+Ja, noch ein bisschen!
+Nein, danke, ich bin satt.
+Schön, dass es dir schmeckt!
+Du musst wiederkommen!
+# s5
+Kein Problem. Heute gibt es Rabatt.
+Haben Sie es in Blau?
+Ja, das hier ist eine große Größe.
+Nein, nur in Weiß und Schwarz.
+Das macht vierzig Euro.
+Na gut, fünfunddreißig Euro.
+Natürlich. Möchten Sie eine Tüte?
+Ja, bitte.
+Nein, ich habe eine.
+Danke, auf Wiedersehen!
+Tut mir leid, billiger geht es nicht.
+# s6
+Ich habe Bauchschmerzen.
+Seit drei Tagen.
+Was haben Sie gestern gegessen?
+Ich habe viel Fisch gegessen.
+Ich erinnere mich nicht.
+Sind Sie gegen Medikamente allergisch?
+Nein, bin ich nicht.
+Ja, gegen Penicillin.
+Gut, ich gebe Ihnen ein anderes Medikament.
+Vor oder nach dem Essen?
+Nach dem Essen. Ruhen Sie sich aus.
+Gute Besserung!
+# s7
+Samstag nicht, aber Sonntag geht.
+Dann also Sonntag!
+Was machen wir?
+Ich habe keine große Lust auf Kino.
+Dann essen gehen oder in den Park?
+Essen gehen, ich habe Hunger.
+In den Park, das Wetter ist schön.
+Geht es etwas früher?
+Also um sechs?
+Ich kenne ein sehr gutes Restaurant.
+Super, ich bringe Essen mit!
+Komm nicht zu spät!
+# s8
+Nein. Haben Sie ein freies Zimmer?
+Ja, achtzig Euro pro Nacht.
+Gut, ich nehme es.
+Das Hotel nebenan ist billiger.
+Oh nein, ich finde meinen Reisepass nicht!
+Keine Sorge, schauen Sie in Ihre Tasche.
+Ich habe ihn gefunden! Bitte schön.
+Ihr Zimmer ist Nummer zehn. Hier ist der Schlüssel.
+Gibt es einen Aufzug?
+Es steht auf dieser Karte.
+Ja, links.
+Schönen Aufenthalt!
+# s9
+Hier ist Ihre Hühnersuppe.
+Entschuldigung, das habe ich nicht bestellt.
+Danke, das sieht lecker aus!
+Moment, das ist für einen anderen Tisch!
+Kein Problem.
+Das tut mir sehr leid! Was haben Sie bestellt?
+Ich habe die Gemüsesuppe bestellt.
+Es dauert zehn Minuten. Ist das in Ordnung?
+Ja, ich habe es nicht eilig.
+Das ist zu lange, ich muss gehen.
+Sie bekommen ein Dessert gratis.
+Das ist sehr nett von Ihnen!
+Es sind keine Nüsse drin, keine Sorge.
+Dann sind die Getränke gratis.
+Guten Appetit!
+Wir hoffen, Sie kommen wieder!
+# s10
+Weil ich eure Serien mag.
+Wirklich? Welche magst du am liebsten?
+Schwer zu sagen, ich mag sie alle.
+Ich möchte ein kleines Café eröffnen.
+Ich werde dein erster Gast sein!
+Wohin reist du zuerst?
+Zu dir natürlich!
+Ich habe mich noch nicht entschieden.
+Lass uns in Kontakt bleiben.
+Ja, und danke, dass du mit mir geübt hast.
+Dein Deutsch ist wirklich gut!

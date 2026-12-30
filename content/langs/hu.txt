@@ -63,3 +63,77 @@ Every direct object takes *-t*: kávé becomes kávé*t*.
 后缀有两种形式：前元音词用 *-ben*，后元音词用 *-ban*。
 Suffixes come in pairs: *-ben* after front vowels, *-ban* after back vowels.
 - Budapesten lakom. | 我住在布达佩斯。 | I live in Budapest.
+@@talk
+# d1
+Szia! Anna vagyok. És te?
+Szia, Anna. Tom vagyok.
+Örülök, hogy megismerhetlek, Tom. Honnan jöttél?
+Kanadából jöttem. Diák vagy?
+Nem, tanár vagyok. Nagyon jól beszélsz!
+Köszönöm! Minden nap tanulok.
+# d2
+Jó reggelt! Mit adhatok?
+Jó reggelt. Egy tejeskávét kérek.
+Valamit enni?
+Igen, egy szelet tortát. Mennyibe kerül?
+Összesen hét euró.
+Tessék. Köszönöm!
+# d3
+Elnézést, hol van a vasútállomás?
+Menjen egyenesen, aztán forduljon jobbra.
+Messze van innen?
+Nem, tíz perc gyalog.
+Van busz?
+Igen, az ötös busz. A megálló ott van.
+# h
+Elnézést, nem értettem.
+Megismételné, kérem?
+Lassabban, kérem.
+Természetesen.
+# q
+Diák vagy?
+Beszélsz magyarul?
+Ki ő?
+Hányat kér?
+Hány éves vagy?
+Hány óra van most?
+Ez húsz euró.
+Finom?
+Eszel húst?
+Még valamit?
+Segíthetek?
+Hány jegyet kér?
+# s1
+Tényleg? Szeretnék Kínába menni!
+Gyere el egyszer!
+És te? Honnan jöttél?
+Idevalósi vagyok.
+Nagyon tetszik nekem itt.
+Van kedved egy kávéhoz?
+Igen, menjünk!
+Ma nem, sajnálom.
+Nagyszerű!
+# s2
+Egy teát kérek.
+Tessék. Ma van csokoládétortánk.
+Nem, köszönöm.
+Sajnálom, a torta elfogyott. Kér egy kekszet?
+Igen, egyet kérek.
+Három euró lesz.
+Fizethetek kártyával?
+Sajnálom, csak készpénzt fogadunk el.
+Semmi gond, tessék.
+Jaj, nincs nálam készpénz!
+Köszönöm, szép napot!
+Nem baj, fizessen holnap.
+# s3
+Jó napot, eltévedt?
+Az állomáson belül van.
+Balra kell fordulni, ugye?
+Nem, forduljon jobbra.
+Értem, köszönöm!
+Gyalog megyek.
+Hol vehetek jegyet?
+A buszon is megveheti.
+Jó utat!
+Jön a busz, fusson!

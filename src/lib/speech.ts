@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import { get } from './store.ts';
-import { plain } from './text.ts';
+import { plain, voiceKey } from './text.ts';
 import { lang } from './course.ts';
+import audioJson from '../generated/audio.json';
 
 const ALT: Record<string, string[]> = { nb: ['nb', 'no'], tl: ['fil', 'tl'], he: ['he', 'iw'], id: ['id', 'in'], yue: ['yue', 'zh-hk'], zh: ['zh-cn', 'cmn', 'zh-tw', 'zh'] };
 // macOS novelty and low-quality voices
@@ -17,12 +18,35 @@ export function pickVoice(code: string, voices: SpeechSynthesisVoice[]): SpeechS
 }
 const synth = typeof window !== 'undefined' ? window.speechSynthesis : undefined;
 
+/** Languages with recordings, and the few texts that have none. */
+const recorded = audioJson as Record<string, string[]>;
+export const hasRecordings = (code: string) => code in recorded;
+const urls = new Map<string, Promise<string>>();
+function recording(text: string, code: string): Promise<string> | null {
+  if (!recorded[code]) return null;
+  const key = voiceKey(text, code);
+  if (recorded[code].includes(key)) return null;
+  const path = `audio/${code}/${key}.mp3`;
+  let u = urls.get(path);
+  if (!u) {
+    u = fetch(path).then((r) => (r.ok && /audio|octet/.test(r.headers.get('content-type') ?? '') ? r.blob() : Promise.reject(new Error('no recording')))).then((b) => URL.createObjectURL(b));
+    u.catch(() => urls.delete(path));
+    urls.set(path, u);
+    if (urls.size > 60) { const [k, old] = urls.entries().next().value!; urls.delete(k); old.then((x) => URL.revokeObjectURL(x), () => {}); }
+  }
+  return u;
+}
+/** Fetch what will be said next, so that it starts without a pause. */
+export const preload = (texts: string[], code: string) => texts.forEach((t) => recording(t, code)?.catch(() => {}));
+
 /** true or false once voices are known, undefined while the browser is still loading them */
 export function useVoice(code: string): boolean | undefined {
-  const read = () => { const vs = synth?.getVoices() ?? []; return synth && !vs.length ? undefined : !!pickVoice(code, vs); };
+  const own = hasRecordings(code);
+  const read = () => { if (own) return true; const vs = synth?.getVoices() ?? []; return synth && !vs.length ? undefined : !!pickVoice(code, vs); };
   const [has, setHas] = useState<boolean | undefined>(read);
   useEffect(() => {
     setHas(read());
+    if (own) return;
     const on = () => setHas(read());
     synth?.addEventListener?.('voiceschanged', on);
     const late = setTimeout(() => setHas(!!pickVoice(code, synth?.getVoices() ?? [])), 1500);
@@ -31,18 +55,35 @@ export function useVoice(code: string): boolean | undefined {
   return has;
 }
 
+// One element for everything: phones allow it to play once it has been started by a tap.
+const player = typeof Audio !== 'undefined' ? new Audio() : undefined;
+let turn = 0;
+/** Say a text with its recording, or with a voice of the device. Returns false when neither exists. */
 export function speak(text: string, code: string, slow = false, onEnd?: () => void): boolean {
-  if (!synth) return false;
-  const voice = pickVoice(code, synth.getVoices());
+  hush(); const my = turn;
+  const end = () => { if (my === turn) onEnd?.(); };
+  const rec = player && recording(text, code);
+  if (!rec) return device(text, code, slow, end);
+  const fallback = () => { if (my === turn && !device(text, code, slow, end)) end(); };
+  rec.then((url) => {
+    if (my !== turn) return;
+    player.src = url; player.defaultPlaybackRate = player.playbackRate = get().rate * (slow ? 0.7 : 1); player.preservesPitch = true;
+    player.onended = end; player.onerror = fallback;
+    // refused before the first tap: stay silent and carry on
+    player.play().catch((e: Error) => (e.name === 'NotAllowedError' ? end() : e.name === 'AbortError' ? undefined : fallback()));
+  }, fallback);
+  return true;
+}
+function device(text: string, code: string, slow: boolean, end: () => void): boolean {
+  const voice = synth && pickVoice(code, synth.getVoices());
   if (!voice) return false;
-  synth.cancel();
   const u = new SpeechSynthesisUtterance(plain(text, code));
-  u.voice = voice; u.lang = voice.lang; u.rate = get().rate * (slow ? 0.6 : 1);
-  if (onEnd) { u.onend = onEnd; u.onerror = onEnd; }
+  u.voice = voice; u.lang = voice.lang; u.rate = get().rate * 0.9 * (slow ? 0.6 : 1);
+  u.onend = end; u.onerror = end;
   synth.speak(u);
   return true;
 }
-export const hush = () => synth?.cancel();
+export function hush() { turn++; synth?.cancel(); if (player) { player.onended = player.onerror = null; player.pause(); } }
 
 interface Rec { lang: string; interimResults: boolean; maxAlternatives: number; start(): void; abort(): void; onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null; onerror: ((e: { error: string }) => void) | null; onend: (() => void) | null }
 const RecCtor = typeof window !== 'undefined' ? ((window as never as Record<string, new () => Rec>).SpeechRecognition ?? (window as never as Record<string, new () => Rec>).webkitSpeechRecognition) : undefined;

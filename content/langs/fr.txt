@@ -330,3 +330,199 @@ Use *vais, vas, va, allons, allez, vont* plus an infinitive for what is about to
 与现实相反：*si* + 未完成过去时，主句用条件式。si 后面不用条件式。
 For an unreal present use *si* + imperfect, then the conditional. Never put the conditional after si.
 - Si j'étais riche, je voyagerais. | 如果我有钱，我就去旅行。 | If I were rich, I would travel.
+@@talk
+# h
+Pardon, je n'ai pas compris.
+Vous pouvez répéter ?
+Plus lentement, s'il vous plaît.
+Bien sûr.
+# q
+Tu es étudiant ?
+Tu parles français ?
+Qui est-ce ?
+Vous en voulez combien ?
+Tu as quel âge ?
+Il est quelle heure maintenant ?
+Celui-ci coûte vingt euros.
+C'est bon ?
+Tu manges de la viande ?
+Autre chose ?
+Vous avez besoin d'aide ?
+Combien de billets voulez-vous ?
+Tu as des frères et sœurs ?
+Que fait ta mère dans la vie ?
+Qui est sur la photo ?
+Quel jour sommes-nous ?
+Où étais-tu hier ?
+Tu es libre demain ?
+Cette chemise vous va ?
+Que penses-tu de cette ville ?
+Où est la clé ?
+Tu habites où ?
+Où est le chat ?
+Tu te lèves à quelle heure ?
+Qu'est-ce qu'elle fait ?
+J'ai faim.
+Comment voulez-vous payer ?
+Quelle saison préfères-tu ?
+Vous êtes allergique à quelque chose ?
+La réunion commence à quelle heure ?
+Tu as le temps aujourd'hui ?
+Qu'est-ce que tu apprends ?
+Comment est l'examen ?
+Des questions ?
+Allons nager !
+Tu as un animal de compagnie ?
+On fait quoi ce week-end ?
+Pour qui sont ces fleurs ?
+Qu'est-ce qui ne va pas ?
+Pourquoi est-il en colère ?
+Combien de nuits restez-vous ?
+Où sont vos bagages ?
+Bienvenue ! Vous êtes combien ?
+Comment est la soupe ?
+Il y a quelque chose que vous ne mangez pas ?
+Vous voulez boire autre chose ?
+Pourquoi tu n'as pas répondu au téléphone ?
+Comment je peux te joindre ?
+Tu es allé où l'année dernière ?
+Comment il s'appelle ?
+Tu y es déjà allé ?
+Vous vous voyez quand ?
+On va à la montagne demain ?
+Je pense que c'est faux. Et toi ?
+Entraînons-nous ensemble !
+Quel est ton rêve ?
+Tu veux apprendre d'autres langues ?
+# s1
+C'est vrai ? Je veux aller en Chine !
+Tu devrais venir !
+Et toi ? Tu viens d'où ?
+Je suis d'ici.
+J'aime beaucoup cet endroit.
+Tu veux prendre un café ?
+Oui, allons-y !
+Pas aujourd'hui, désolé.
+Super !
+# s2
+Un thé, s'il vous plaît.
+Voilà. Aujourd'hui, nous avons du gâteau au chocolat.
+Non merci.
+Désolée, il n'y a plus de gâteau. Vous voulez un biscuit ?
+Oui, un, s'il vous plaît.
+Ça fait trois euros.
+Je peux payer par carte ?
+Désolée, nous n'acceptons que les espèces.
+Pas de problème, voilà.
+Oh non, je n'ai pas d'espèces !
+Merci, bonne journée !
+Ce n'est pas grave, payez demain.
+# s3
+Bonjour, vous êtes perdu ?
+Elles sont dans la gare.
+Je tourne à gauche, c'est ça ?
+Non, tournez à droite.
+J'ai compris, merci !
+Je vais y aller à pied.
+Où est-ce que j'achète un billet ?
+Vous pouvez l'acheter dans le bus.
+Bon voyage !
+Le bus arrive, courez !
+# s4
+Bienvenue ! Entre !
+Merci de m'avoir invité.
+Comme elles sont belles ! Merci !
+Tu as faim ? Le dîner est prêt.
+Oui ! Ça sent bon.
+Je peux vous aider ?
+Non, assieds-toi, je t'en prie.
+Il y a du poisson et du poulet. Tu veux quoi ?
+Du poisson, s'il vous plaît.
+Alors, c'est bon ?
+C'est un peu épicé.
+Bois un peu d'eau !
+Encore un peu ?
+Oui, encore un peu !
+Non merci, je n'ai plus faim.
+Je suis contente que ça te plaise !
+Il faut que tu reviennes !
+# s5
+Pas de problème. Il y a des soldes aujourd'hui.
+Vous l'avez en bleu ?
+Oui, celle-ci est en grande taille.
+Non, seulement en blanc et en noir.
+Ça fait quarante euros.
+D'accord, trente-cinq euros.
+Bien sûr. Vous voulez un sac ?
+Oui, s'il vous plaît.
+Non, j'en ai un.
+Merci, au revoir !
+Désolée, je ne peux pas baisser plus.
+# s6
+J'ai mal au ventre.
+Depuis trois jours.
+Qu'avez-vous mangé hier ?
+J'ai mangé beaucoup de poisson.
+Je ne me souviens pas.
+Êtes-vous allergique à un médicament ?
+Non, à aucun.
+Oui, à la pénicilline.
+D'accord, je vous donne un autre médicament.
+Avant ou après les repas ?
+Après les repas. Reposez-vous bien.
+Bon rétablissement !
+# s7
+Pas samedi, mais dimanche, c'est possible.
+Alors dimanche !
+On fait quoi ?
+Je n'ai pas trop envie de voir un film.
+Alors un restaurant ou le parc ?
+Le restaurant, j'ai faim.
+Le parc, il fait beau.
+On peut se voir un peu plus tôt ?
+Six heures, alors ?
+Je connais un très bon restaurant.
+Super, j'apporte à manger !
+Ne sois pas en retard !
+# s8
+Non. Vous avez une chambre libre ?
+Oui, quatre-vingts euros la nuit.
+Très bien, je la prends.
+L'hôtel d'à côté est moins cher.
+Oh non, je ne trouve pas mon passeport !
+Ne vous inquiétez pas, regardez dans votre sac.
+Je l'ai trouvé ! Voilà.
+Votre chambre est la numéro dix. Voici la clé.
+Il y a un ascenseur ?
+C'est écrit sur cette carte.
+Oui, à gauche.
+Bon séjour !
+# s9
+Voici votre soupe au poulet.
+Excusez-moi, je n'ai pas commandé ça.
+Merci, ça a l'air délicieux !
+Attendez, c'est pour une autre table !
+Pas de problème.
+Je suis vraiment désolé ! Qu'avez-vous commandé ?
+J'ai commandé la soupe de légumes.
+Il faut attendre dix minutes. Ça vous va ?
+Oui, je ne suis pas pressé.
+C'est trop long, je dois partir.
+Nous vous offrons un dessert.
+C'est très gentil !
+Il n'y a pas de noix, ne vous inquiétez pas.
+Alors les boissons sont offertes.
+Bon appétit !
+Nous espérons vous revoir !
+# s10
+Parce que j'aime vos séries.
+C'est vrai ? Laquelle préfères-tu ?
+C'est dur de choisir, je les aime toutes.
+Je veux ouvrir un petit café.
+Je serai ta première cliente !
+Tu vas aller où en premier ?
+Te voir, bien sûr !
+Je n'ai pas encore décidé.
+Restons en contact.
+Oui, et merci d'avoir pratiqué avec moi.
+Ton français est vraiment bon !

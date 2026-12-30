@@ -324,3 +324,199 @@ gostar always needs *de*, which merges with the article: gosto *do* café.
 可能发生：*se* + 将来虚拟式：se chover。与现实相反：*se* + 过去虚拟式，主句用条件式。
 Likely: *se* + future subjunctive, se chover. Unreal: *se* + imperfect subjunctive, then the conditional.
 - Se chover, vou ficar em casa. | 如果下雨，我就待在家。 | If it rains, I'll stay at home.
+@@talk
+# h
+Desculpe, não entendi.
+Pode repetir, por favor?
+Mais devagar, por favor.
+Claro.
+# q
+Você é estudante?
+Você fala português?
+Quem é ele?
+Quantos você quer?
+Quantos anos você tem?
+Que horas são agora?
+Este custa vinte euros.
+Está gostoso?
+Você come carne?
+Mais alguma coisa?
+Você precisa de ajuda?
+Quantas passagens você quer?
+Você tem irmãos?
+O que a sua mãe faz?
+Quem está na foto?
+Que dia é hoje?
+Onde você estava ontem?
+Você está livre amanhã?
+Esta camisa serve?
+O que você acha desta cidade?
+Onde está a chave?
+Onde você mora?
+Onde está o gato?
+A que horas você acorda?
+O que ela está fazendo?
+Estou com fome.
+Como você quer pagar?
+De qual estação você gosta mais?
+Você tem alergia a alguma coisa?
+A que horas começa a reunião?
+Você tem tempo hoje?
+O que você está aprendendo?
+Como é a prova?
+Alguma pergunta?
+Vamos nadar!
+Você tem um animal de estimação?
+O que vamos fazer no fim de semana?
+Para quem são estas flores?
+O que foi?
+Por que ele está bravo?
+Quantas noites você vai ficar?
+Onde está a sua bagagem?
+Bem-vindo! Quantas pessoas?
+Como está a sopa?
+Tem alguma coisa que você não come?
+Quer beber mais alguma coisa?
+Por que você não atendeu o telefone?
+Como posso falar com você?
+Para onde você foi no ano passado?
+Como ele se chama?
+Você já foi lá?
+Quando vocês vão se encontrar?
+Vamos para a montanha amanhã?
+Acho que isto está errado. E você?
+Vamos praticar juntos!
+Qual é o seu sonho?
+Você quer aprender outras línguas?
+# s1
+Sério? Eu quero ir à China!
+Você devia ir!
+E você? De onde você é?
+Eu sou daqui.
+Eu gosto muito daqui.
+Quer tomar um café?
+Quero, vamos!
+Hoje não, desculpe.
+Que bom!
+# s2
+Um chá, por favor.
+Aqui está. Hoje temos bolo de chocolate.
+Não, obrigado.
+Desculpe, o bolo acabou. Quer um biscoito?
+Sim, um, por favor.
+São três euros.
+Posso pagar com cartão?
+Desculpe, só aceitamos dinheiro.
+Sem problema, aqui está.
+Ah não, estou sem dinheiro!
+Obrigada, tenha um bom dia!
+Não tem problema, pague amanhã.
+# s3
+Olá, você está perdido?
+Fica dentro da estação.
+Viro à esquerda, certo?
+Não, vire à direita.
+Entendi, obrigado!
+Eu vou a pé.
+Onde eu compro a passagem?
+Você pode comprar no ônibus.
+Boa viagem!
+O ônibus está vindo, corra!
+# s4
+Bem-vindo! Entre!
+Obrigado pelo convite.
+Que lindas! Obrigada!
+Está com fome? O jantar está pronto.
+Estou! O cheiro está ótimo.
+Posso ajudar?
+Não, sente-se, por favor.
+Tem peixe e tem frango. O que você quer?
+Peixe, por favor.
+Que tal?
+Está um pouco apimentado.
+Beba um pouco de água!
+Mais um pouco?
+Sim, mais um pouco!
+Não, obrigado, estou satisfeito.
+Que bom que você gostou!
+Volte sempre!
+# s5
+Sem problema. Hoje tem promoção.
+Tem em azul?
+Sim, esta é tamanho grande.
+Não, só branca e preta.
+São quarenta euros.
+Tudo bem, trinta e cinco euros.
+Claro. Quer uma sacola?
+Sim, por favor.
+Não, eu tenho uma.
+Obrigada, tchau!
+Desculpe, não posso baixar mais.
+# s6
+Estou com dor de barriga.
+Há três dias.
+O que você comeu ontem?
+Comi muito peixe.
+Não me lembro.
+Você tem alergia a algum remédio?
+Não, não tenho.
+Sim, a penicilina.
+Certo, vou lhe dar outro remédio.
+Antes ou depois das refeições?
+Depois das refeições. Descanse bastante.
+Melhoras!
+# s7
+Sábado não dá, mas domingo dá.
+Então vai ser domingo!
+O que vamos fazer?
+Não estou com muita vontade de ver um filme.
+Então jantar ou parque?
+Jantar, estou com fome.
+Parque, o tempo está bom.
+Pode ser um pouco mais cedo?
+Às seis, então?
+Conheço um restaurante muito bom.
+Ótimo, eu levo a comida!
+Não se atrase!
+# s8
+Não. Você tem um quarto livre?
+Sim, oitenta euros por noite.
+Certo, vou ficar com ele.
+O hotel ao lado é mais barato.
+Ah não, não acho o meu passaporte!
+Calma, olhe na sua bolsa.
+Achei! Aqui está.
+Seu quarto é o número dez. Aqui está a chave.
+Tem elevador?
+Está escrita neste cartão.
+Sim, à esquerda.
+Boa estadia!
+# s9
+Aqui está a sua sopa de frango.
+Com licença, eu não pedi isto.
+Obrigado, parece uma delícia!
+Espere, isto é de outra mesa!
+Sem problema.
+Mil desculpas! O que você pediu?
+Eu pedi a sopa de legumes.
+Vai levar dez minutos. Tudo bem?
+Sim, não estou com pressa.
+É muito tempo, preciso ir.
+A sobremesa é por nossa conta.
+É muita gentileza sua!
+Não tem nozes, não se preocupe.
+Então as bebidas são de graça.
+Bom apetite!
+Esperamos você de novo!
+# s10
+Porque eu gosto das suas novelas.
+Sério? De qual você gosta mais?
+É difícil escolher, eu gosto de todas.
+Quero abrir um pequeno café.
+Vou ser a sua primeira cliente!
+Para onde você vai primeiro?
+Visitar você, claro!
+Ainda não decidi.
+Vamos manter contato.
+Vamos, e obrigado por praticar comigo.
+Seu português é muito bom!

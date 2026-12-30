@@ -28,3 +28,43 @@ window.teach = async (code) => {
   for (const e of c.byId.values()) { const t = e.it.t; const g = gloss(e, code, 'zh'); const shown = e.it.r ? `${t} ${e.it.r}` : t; const em = e.e ? e.e + ' ' : '';
     k[`这是什么意思？|${shown}`] = g; k[`选出对应的图|${shown}`] = g; k[`怎么说？|${g}`] = t; k[`听到的是哪一个？|${t}`] = t; k[`拼出这句话|${g}`] = bare(t); k[`听写：拼出听到的句子|${t}`] = bare(t); k[`写出这个词|${em}${g}`] = t; k[`写下听到的词|${g}${t}`] = t; }
 };
+
+/** Holds a whole conversation (dev server). Needs a page at #/c/<code>/chat/<id>. path picks the reply at each turn; slip gives a wrong answer first. */
+window.converse = async (code, id, level = 'follow', { path = [], slip = 0.2, max = 40 } = {}) => {
+  const wait = (n) => new Promise((r) => setTimeout(r, n)); const $ = (q, r = document) => r.querySelector(q); const $$ = (q, r = document) => [...r.querySelectorAll(q)];
+  const until = async (f, n = 200) => { for (let i = 0; i < n; i++) { const v = f(); if (v) return v; await wait(25); } return null; };
+  Audio.prototype.play = function () { setTimeout(() => this.dispatchEvent(new Event('ended')), 5); return Promise.resolve(); };
+  const { loadCourse } = await import('/src/lib/course.ts'); const { chatOf } = await import('/src/lib/chat.ts'); const { tokens } = await import('/src/lib/text.ts');
+  const c = await loadCourse(code); const chat = chatOf(c, id); let at = 'start'; let turn = 0; const log = [];
+  location.hash = '#/'; await wait(60); location.hash = `#/c/${code}/chat/${id}`; await until(() => $('.levels'));
+  $$('.levels input')[['follow', 'build', 'free'].indexOf(level)].click(); await wait(20); (await until(() => { const b = $('.scene .btn.wide'); return b && !b.disabled && b; })).click();
+  const own = (el) => { const x = el.cloneNode(true); x.querySelectorAll('rt,small,.roman,.read').forEach((y) => y.remove()); return x.textContent.trim(); };
+  while (turn < max) {
+    const ready = await until(() => $('.the-end') || $('.replies, .bank, .say-row')); if (!ready) { log.push('STUCK at ' + at); return log; }
+    if ($('.the-end')) { log.push(`end ${at}`); $('.the-end .btn').click(); const a = await until(() => $('.arrive')); log.push(a ? 'ARRIVED ' + a.innerText.replace(/\s+/g, ' ').slice(0, 160) : 'NO END SCREEN'); return log; }
+    const n = chat.nodes[at]; const k = Math.min(path[turn] ?? 0, n.replies.length - 1); const r = n.replies[k]; const wrong = Math.random() < slip; const before = $$('.msg').length; turn++;
+    if (level === 'follow') {
+      const good = $$('.replies .opt').filter((o) => own($('.target', o)) === r.e.it.t || own($('.target', o)).replace(/\s/g, '') === r.e.it.t.replace(/\s/g, ''));
+      if (good.length !== 1) { log.push(`NO MATCH ${at}: ${r.e.it.t} in ${$$('.replies .target').map(own)}`); return log; }
+      const bad = $$('.replies .opt').find((o) => !o.disabled && !n.replies.some((x) => x.e.it.t.replace(/\s/g, '') === own($('.target', o)).replace(/\s/g, '')));
+      if (wrong && bad) { bad.click(); await until(() => $$('.msg.npc').length && $('.replies .opt:disabled') || $('.lost')); await until(() => $('.replies')); log.push('slip'); if (!$('.lost')) { log.push('NO REACTION'); return log; } const again = await until(() => $$('.replies .opt').find((o) => own($('.target', o)).replace(/\s/g, '') === r.e.it.t.replace(/\s/g, ''))); again.click(); } else good[0].click();
+    } else if (level === 'build') {
+      if (n.replies.length > 1) { $$('.replies .opt')[k].click(); await until(() => $('.bank')); }
+      const put = async (list) => { for (const w of list) { const t = $$('.bank .tile:not(.used)').find((x) => own(x) === w); if (!t) { log.push(`NO TILE ${w} at ${at}`); return false; } t.click(); await wait(15); } return true; };
+      const want = tokens(r.e.it); if (wrong && want.length > 1) { await put(want.slice(0, 1)); $('.act .btn').click(); await until(() => $('.hintline')); log.push('slip'); for (const t of $$('.slots .tile')) t.click(); await wait(20); }
+      if (!(await put(want))) return log; $('.act .btn').click();
+    } else {
+      const type = async (v) => { const i = $('.say-row input'); Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(i, v); i.dispatchEvent(new Event('input', { bubbles: true })); await wait(20); $('.say-row .btn').click(); };
+      if (wrong) { await type('zzz qqq'); await until(() => $('.lost')); await until(() => $('.say-row')); log.push('slip'); } await type(r.e.it.t);
+    }
+    if (!(await until(() => $$('.msg').length > before && !$('.composer .replies, .composer .bank, .composer .say-row') || $('.the-end')))) { log.push(`NO PROGRESS at ${at}`); return log; }
+    at = r.to; await until(() => $('.the-end') || !$('.waiting')); await wait(30);
+  }
+  log.push('STOPPED'); return log;
+};
+/** One path to every ending of a chat, as lists of reply numbers. */
+window.paths = async (code, id) => {
+  const c = await (await import('/src/lib/course.ts')).loadCourse(code); const chat = (await import('/src/lib/chat.ts')).chatOf(c, id); const out = {}; const q = [['start', [], new Set()]];
+  while (q.length) { const [at, p, been] = q.shift(); const n = chat.nodes[at]; if (n.end) { out[at] ??= p; continue; } if (been.has(at)) continue; n.replies.forEach((r, i) => q.push([r.to, [...p, i], new Set([...been, at])])); }
+  return out;
+};

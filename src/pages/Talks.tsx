@@ -10,13 +10,19 @@ import { NoVoice, PageHead, Say, Target, lineStyle } from '../components/ui.tsx'
 import { Arrive } from './Session.tsx';
 
 export function Talks({ c }: { c: Course }) {
-  const st = courseState(c.meta.code); const ui = get().ui;
+  const code = c.meta.code; const st = courseState(code); const ui = get().ui; const nxt = nextStop(c, st);
+  const story = c.chats.filter((x) => x.story); const quick = c.chats.filter((x) => !x.story);
+  const later = (unit: number) => (unit <= st.open ? '' : T(`建议学到第 ${unit} 站再来`, `Best from station ${unit}`));
   return (
     <div style={lineStyle(c.meta)}>
-      <PageHead c={c} title={T('情景对话', 'Dialogues')} note={T('先听，再分角色读，最后做几道题。', 'Listen, take a role, then answer a few questions.')} />
-      {c.talks.length ? <ul className="talks">{c.talks.map((d) => { const open = d.after <= st.open; return (
-        <li key={d.n}><a href={`#/c/${c.meta.code}/talk/${d.n}`}><span className="emoji" aria-hidden="true">{d.icon}</span><span><strong>{d[ui]}</strong><span className="muted">{ui === 'zh' ? d.dzh : d.den}</span></span><span className="muted small">{st.done[`d${d.n}`] ? T('已完成', 'Done') : open ? '' : T(`建议学完第 ${d.after} 站后再来`, `Best after station ${d.after}`)}</span></a></li>); })}</ul>
-        : <p className="empty-line">{T('入门课程暂时没有对话。', 'Starter courses have no dialogues yet.')}</p>}
+      <PageHead c={c} title={T('互动对话', 'Conversations')} note={T('你来回答，故事跟着你的话往下走。同一段可以先跟着说，再自己拼，最后脱稿。', 'You answer, and the story follows what you say. Do each one three ways: follow along, build it, then speak freely.')} />
+      <section className="chats"><h2>{T('剧情对话', 'Stories')}</h2><ul className="stories">{story.map((x) => { const f = x.ends.filter((e) => st.seen.includes(`${x.id}:${e}`)).length; return (
+        <li key={x.id}><a href={`#/c/${code}/chat/${x.id}`} className={nxt?.id === x.id ? 'next' : ''}><span className="emoji" aria-hidden="true">{x.icon}</span><strong>{x[ui]}</strong><span className="muted">{ui === 'zh' ? x.dzh : x.den}</span>
+          <span className="ends"><span className="pips" aria-hidden="true">{x.ends.map((e) => <i key={e} className={st.seen.includes(`${x.id}:${e}`) ? 'on' : ''} />)}</span><span className="small">{f ? T(`走到过 ${f} / ${x.ends.length} 种结局`, `${f} of ${x.ends.length} endings`) : later(x.unit) || T(`${x.ends.length} 种结局`, `${x.ends.length} endings`)}</span></span></a></li>); })}</ul></section>
+      <section className="chats"><h2>{T('每站话题', 'Station topics')}</h2><p className="muted">{T('和 Anna 聊几句，用上这一站的句子。', 'A short chat with Anna that uses the sentences of each station.')}</p><ul className="minis">{quick.map((x) => (
+        <li key={x.id}><a className={`mini${st.done[x.id] ? ' got' : ''}`} href={`#/c/${code}/chat/${x.id}`}><span className="emoji-sm" aria-hidden="true">{x.icon}</span><span><strong>{x[ui]}</strong><span className="muted small">{st.done[x.id] ? T('聊过', 'Done') : later(x.unit) || T(`第 ${x.unit} 站`, `Station ${x.unit}`)}</span></span></a></li>))}</ul></section>
+      <section className="chats"><h2>{T('听别人聊', 'Listen in')}</h2><p className="muted">{T('听一段完整的对话，再分角色读，最后做几道题。', 'Hear a whole dialogue, take a role, then answer a few questions.')}</p><ul className="talks">{c.talks.map((d) => (
+        <li key={d.n}><a href={`#/c/${code}/talk/${d.n}`}><span className="emoji" aria-hidden="true">{d.icon}</span><span><strong>{d[ui]}</strong><span className="muted">{ui === 'zh' ? d.dzh : d.den}</span></span><span className="muted small">{st.done[`d${d.n}`] ? T('已完成', 'Done') : later(d.after)}</span></a></li>))}</ul></section>
     </div>
   );
 }

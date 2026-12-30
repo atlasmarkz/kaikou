@@ -62,3 +62,77 @@ Nothing links subject and noun; "my friend" is teman *saya*.
 *sudah* 已经，*sedang* 正在，*akan* 将要。动词不变。
 *sudah* already, *sedang* right now, *akan* will. The verb never changes.
 - Saya sudah makan. | 我吃过了。 | I have eaten.
+@@talk
+# d1
+Hai! Nama saya Anna. Kamu?
+Halo, Anna. Nama saya Tom.
+Senang bertemu denganmu, Tom. Kamu dari mana?
+Saya dari Kanada. Apakah kamu mahasiswa?
+Bukan, saya guru. Bahasamu bagus sekali!
+Terima kasih! Saya belajar setiap hari.
+# d2
+Selamat pagi! Mau pesan apa?
+Selamat pagi. Minta satu kopi susu.
+Mau makan sesuatu?
+Ya, sepotong kue. Berapa harganya?
+Semuanya tujuh euro.
+Ini uangnya. Terima kasih!
+# d3
+Permisi, di mana stasiun kereta?
+Jalan lurus, lalu belok kanan.
+Apakah jauh dari sini?
+Tidak, sepuluh menit jalan kaki.
+Apakah ada bus?
+Ya, bus nomor lima. Haltenya di sana.
+# h
+Maaf, saya tidak dengar.
+Tolong ulangi sekali lagi.
+Tolong lebih pelan.
+Tentu.
+# q
+Apakah kamu mahasiswa?
+Bisa bahasa Indonesia?
+Siapa dia?
+Mau berapa?
+Berapa umurmu?
+Sekarang jam berapa?
+Yang ini dua puluh euro.
+Enak tidak?
+Kamu makan daging?
+Ada lagi?
+Perlu bantuan?
+Mau berapa tiket?
+# s1
+Benarkah? Saya ingin pergi ke Tiongkok!
+Kamu harus datang!
+Kalau kamu? Kamu dari mana?
+Saya orang sini.
+Saya sangat suka di sini.
+Mau minum kopi?
+Mau, ayo!
+Hari ini tidak bisa, maaf.
+Bagus sekali!
+# s2
+Minta satu teh.
+Silakan. Hari ini ada kue cokelat.
+Tidak, terima kasih.
+Maaf, kuenya habis. Mau biskuit?
+Ya, minta satu.
+Tiga euro.
+Bisa bayar pakai kartu?
+Maaf, kami hanya terima uang tunai.
+Tidak masalah, ini uangnya.
+Aduh, saya tidak punya uang tunai!
+Terima kasih, semoga harimu menyenangkan!
+Tidak apa-apa, bayar besok saja.
+# s3
+Halo, Anda tersesat?
+Ada di dalam stasiun.
+Belok kiri, betul?
+Bukan, belok kanan.
+Saya mengerti, terima kasih!
+Saya jalan kaki saja.
+Di mana beli tiket?
+Bisa beli di dalam bus.
+Selamat jalan!
+Busnya datang, lari!

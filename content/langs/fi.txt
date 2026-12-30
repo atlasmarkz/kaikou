@@ -62,3 +62,77 @@ olen, olet, on, olemme, olette, ovat. The words minä and sinä are usually drop
 *-ssa* 在里面，*-sta* 从里面出来，*-lla* 在上面；a 随元音和谐变成 ä。
 *-ssa* in, *-sta* out of, *-lla* on or at. The a becomes ä to match the word's vowels.
 - Asun Helsingissä. | 我住在赫尔辛基。 | I live in Helsinki.
+@@talk
+# d1
+Hei! Minun nimeni on Anna. Entä sinun?
+Hei, Anna. Minun nimeni on Tom.
+Hauska tavata, Tom. Mistä olet kotoisin?
+Olen kotoisin Kanadasta. Oletko opiskelija?
+En, olen opettaja. Puhut todella hyvin!
+Kiitos! Opiskelen joka päivä.
+# d2
+Hyvää huomenta! Mitä saisi olla?
+Hyvää huomenta. Yksi maitokahvi, kiitos.
+Jotain syötävää?
+Kyllä, pala kakkua. Paljonko se maksaa?
+Se tekee yhteensä seitsemän euroa.
+Ole hyvä. Kiitos!
+# d3
+Anteeksi, missä on rautatieasema?
+Mene suoraan ja käänny sitten oikealle.
+Onko se kaukana täältä?
+Ei, kymmenen minuuttia kävellen.
+Meneekö sinne bussi?
+Kyllä, bussi numero viisi. Pysäkki on tuolla.
+# h
+Anteeksi, en kuullut.
+Voitko sanoa sen uudelleen?
+Hitaammin, kiitos.
+Totta kai.
+# q
+Oletko opiskelija?
+Puhutko suomea?
+Kuka hän on?
+Kuinka monta haluat?
+Kuinka vanha olet?
+Paljonko kello on nyt?
+Tämä maksaa kaksikymmentä euroa.
+Onko se hyvää?
+Syötkö lihaa?
+Tuleeko muuta?
+Tarvitsetko apua?
+Kuinka monta lippua haluat?
+# s1
+Oikeasti? Haluan matkustaa Kiinaan!
+Sinun pitäisi tulla!
+Entä sinä? Mistä olet kotoisin?
+Olen täältä.
+Pidän tästä paikasta paljon.
+Haluaisitko kahvia?
+Joo, mennään!
+Ei tänään, anteeksi.
+Mahtavaa!
+# s2
+Yksi tee, kiitos.
+Ole hyvä. Tänään meillä on suklaakakkua.
+Ei kiitos.
+Anteeksi, kakku on loppu. Haluatko keksin?
+Kyllä, yhden, kiitos.
+Se tekee kolme euroa.
+Voinko maksaa kortilla?
+Anteeksi, meillä käy vain käteinen.
+Ei haittaa, ole hyvä.
+Voi ei, minulla ei ole käteistä!
+Kiitos, hyvää päivänjatkoa!
+Ei se mitään, maksa huomenna.
+# s3
+Hei, oletko eksyksissä?
+Se on aseman sisällä.
+Käänny vasemmalle, niinkö?
+Ei, käänny oikealle.
+Ymmärrän, kiitos!
+Minä kävelen.
+Mistä ostan lipun?
+Voit ostaa sen bussista.
+Hyvää matkaa!
+Bussi tulee, juokse!

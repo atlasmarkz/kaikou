@@ -1,7 +1,7 @@
 import { useCallback, useMemo, useState } from 'react';
 import type { Course, Entry, Item } from '../lib/types.ts';
 import { lesson, question, shuffle, type Ex } from '../lib/exercises.ts';
-import { gloss, nameOf, nextStop } from '../lib/course.ts';
+import { gloss, nameOf, nextStop, stopHref } from '../lib/course.ts';
 import { T, courseState, finish, get, type Result } from '../lib/store.ts';
 import { chime, useVoice } from '../lib/speech.ts';
 import { isDue, strength } from '../lib/srs.ts';
@@ -71,7 +71,7 @@ export function Arrive({ c, o, r, passed, test, title, name, left, again }: { c:
       {hard.length > 0 && <section><h2>{T('再看一眼这些', 'Look at these once more')}</h2><ul className="wordlist">{hard.map((e) => <li key={e.id}><Say text={e.it.t} code={code} /><Target it={e.it} code={code} /><span className="muted">{gloss(e, code, ui)}</span></li>)}</ul></section>}
       <div className="row center">
         {!passed || left ? <button className="btn" onClick={again}>{left ? T(`继续复习，还有 ${left} 个`, `Keep reviewing, ${left} left`) : T('再试一次', 'Try again')}</button>
-          : nxt && <a className="btn" href={nxt.kind === 'talk' ? `#/c/${code}/talk/${nxt.id.slice(1)}` : `#/c/${code}/lesson/${nxt.id}`}>{T('下一课：', 'Next: ')}{nxt[ui]}</a>}
+          : nxt && <a className="btn" href={stopHref(code, nxt)}>{T('下一步：', 'Next: ')}{nxt[ui]}</a>}
         <a className="btn plain" href={`#/c/${code}`}>{T(`回到${nameOf(c.meta, ui, true)}课程`, `Back to ${nameOf(c.meta, ui, true)}`)}</a>
       </div>
     </div>

@@ -62,3 +62,77 @@ Attach *ne-* to the verb: mám becomes *ne*mám.
 阴性 -a 作宾语变 *-u*：káva → káv*u*，voda → vod*u*。
 Feminine -a becomes *-u* as an object: káva, káv*u*; voda, vod*u*.
 - Vidím ženu. | 我看见一个女人。 | I see a woman.
+@@talk
+# d1
+Ahoj! Jmenuji se Anna. A ty?
+Ahoj, Anno. Jmenuji se Tom.
+Těší mě, Tome. Odkud jsi?
+Jsem z Kanady. Jsi studentka?
+Ne, jsem učitelka. Mluvíš moc dobře!
+Děkuji! Učím se každý den.
+# d2
+Dobré ráno! Co si dáte?
+Dobré ráno. Kávu s mlékem, prosím.
+Něco k jídlu?
+Ano, kousek dortu. Kolik to stojí?
+Dohromady sedm eur.
+Tady máte. Děkuji!
+# d3
+Promiňte, kde je vlakové nádraží?
+Jděte rovně a pak odbočte vpravo.
+Je to odsud daleko?
+Ne, deset minut pěšky.
+Jede tam autobus?
+Ano, autobus číslo pět. Zastávka je tamhle.
+# h
+Promiňte, nerozuměl jsem.
+Můžete to zopakovat?
+Pomaleji, prosím.
+Samozřejmě.
+# q
+Jsi student?
+Mluvíš česky?
+Kdo je on?
+Kolik jich chcete?
+Kolik je ti let?
+Kolik je teď hodin?
+Tohle stojí dvacet eur.
+Chutná ti to?
+Jíš maso?
+Ještě něco?
+Potřebujete pomoc?
+Kolik jízdenek chcete?
+# s1
+Opravdu? Chci jet do Číny!
+Měla bys přijet!
+A ty? Odkud jsi?
+Jsem odsud.
+Moc se mi tady líbí.
+Nedáš si kávu?
+Ano, pojďme!
+Dnes ne, promiň.
+Skvělé!
+# s2
+Čaj, prosím.
+Tady máte. Dnes máme čokoládový dort.
+Ne, děkuji.
+Bohužel, dort už došel. Chcete sušenku?
+Ano, jednu, prosím.
+To budou tři eura.
+Můžu platit kartou?
+Bohužel, bereme jen hotovost.
+Žádný problém, tady máte.
+Ach ne, nemám hotovost!
+Děkuji, hezký den!
+To nevadí, zaplaťte zítra.
+# s3
+Dobrý den, ztratil jste se?
+Je uvnitř nádraží.
+Doleva, že ano?
+Ne, odbočte vpravo.
+Rozumím, děkuji!
+Půjdu pěšky.
+Kde si koupím jízdenku?
+Můžete si ji koupit v autobuse.
+Šťastnou cestu!
+Autobus jede, běžte!

@@ -28,7 +28,7 @@ export const courseState = (code: string): CourseState => state.courses[code] ??
 
 export interface Result { xp: number; earned: Badge[] }
 /** Record a finished session: lesson, dialogue, jump test or review. */
-export function finish(code: string, id: string | null, marks: Record<string, Mark>, accuracy: number, opts: { opens?: number; reviews?: number; base: number }): Result {
+export function finish(code: string, id: string | null, marks: Record<string, Mark>, accuracy: number, opts: { opens?: number; reviews?: number; base: number; seen?: string[] }): Result {
   const now = Date.now(); const today = dayKey();
   const xp = Math.round(opts.base + (opts.base ? (accuracy / 100) * 5 : 0));
   let earned: Badge[] = [];
@@ -41,7 +41,7 @@ export function finish(code: string, id: string | null, marks: Record<string, Ma
     const d = s.days[today] ?? { xp: 0, lessons: 0, reviews: 0 };
     const next: State = {
       ...s, current: code,
-      courses: { ...s.courses, [code]: { ...c, cards, done, open: Math.max(c.open, opts.opens ?? 1), xp: c.xp + xp, last: now } },
+      courses: { ...s.courses, [code]: { ...c, cards, done, open: Math.max(c.open, opts.opens ?? 1), xp: c.xp + xp, last: now, seen: [...new Set([...c.seen, ...(opts.seen ?? [])])] } },
       days: { ...s.days, [today]: { xp: d.xp + xp, lessons: d.lessons + (id ? 1 : 0), reviews: d.reviews + (opts.reviews ?? 0) } },
     };
     earned = badges.filter((b) => !next.badges[b.id] && b.got(next));

@@ -6,8 +6,8 @@
   --yellow: #FFC72C; --yellow-edge: #E0A800; --on-yellow: #14213A;
   --ok: #0E7A53; --ok-bg: #DDF3E8; --bad: #B9302A; --bad-bg: #FBE3E0; --near: #7A5200; --near-bg: #FFF0C7;
   --line: #14213A; --line-ink: var(--line); --focus: #14213A;
-  --body: 'Sofia Sans Variable', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif;
-  --sign: 'Sofia Sans Condensed Variable', 'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif;
+  --body: 'Kaikou Round', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif;
+  --sign: var(--body); --r: 14px;
   color-scheme: light;
 }
 :root[data-theme='dark'] {
@@ -30,7 +30,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
-body { margin: 0; background: var(--ground); color: var(--ink); font: 400 1.0625rem/1.6 var(--body); -webkit-font-smoothing: antialiased; }
+body { margin: 0; font-variation-settings: 'ROND' 100; background: var(--ground); color: var(--ink); font: 400 1.0625rem/1.6 var(--body); -webkit-font-smoothing: antialiased; }
 #root { min-height: 100dvh; display: flex; flex-direction: column; }
 h1, h2, h3, p, ul, ol, dl, dd { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
@@ -54,16 +54,14 @@ main:focus, .stage:focus { outline: none; }
 .skip { position: absolute; left: 1rem; top: -4rem; z-index: 20; padding: .5rem 1rem; background: var(--yellow); color: var(--on-yellow); }
 .skip:focus { top: .5rem; }
 
-/* scripts: name the right glyph shapes where they differ. Helvetica Neue and Arial come before the system face
-   above because they place Russian stress marks on the letter; San Francisco does not. Sofia Sans lacks some Vietnamese and Esperanto
-   letters, so those two, and readings with tone marks, use the system face. */
-:lang(vi), :lang(eo), .roman, rt, .read { font-family: system-ui, 'Segoe UI', Roboto, 'Noto Sans', sans-serif; }
-:lang(ja) { font-family: 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', var(--body); }
-:lang(ko) { font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', var(--body); }
-:lang(yue), :lang(zh-HK) { font-family: 'PingFang HK', 'Microsoft JhengHei', 'Noto Sans HK', var(--body); }
-:lang(ar), :lang(fa) { font-family: 'SF Arabic', 'Geeza Pro', 'Segoe UI', 'Noto Naskh Arabic', var(--body); line-height: 1.7; }
+/* scripts: name the right glyph shapes where they differ. Readings and Esperanto need letters the main face lacks. */
+:lang(eo), .roman, rt, .read { font-family: 'Kaikou Read', var(--body); }
+.bullet:lang(eo) { font-family: 'Kaikou Read', var(--body); }
+:lang(ja) { font-family: 'Kaikou JA', 'Kaikou Round', 'Hiragino Maru Gothic ProN', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
+:lang(ko) { font-family: 'Kaikou KO', 'Kaikou Round', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+:lang(ar), :lang(fa) { font-family: 'SF Arabic Rounded', 'SF Arabic', 'Geeza Pro', 'Segoe UI', 'Noto Naskh Arabic', var(--body); line-height: 1.7; }
 
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 3rem; padding: .5rem 1.4rem; border: 0; border-radius: 6px; background: var(--yellow); color: var(--on-yellow); font-weight: 700; text-decoration: none; text-align: center; box-shadow: 0 3px 0 var(--yellow-edge); transition: transform .08s, box-shadow .08s; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 3rem; padding: .5rem 1.4rem; border: 0; border-radius: var(--r); background: var(--yellow); color: var(--on-yellow); font-weight: 700; text-decoration: none; text-align: center; box-shadow: 0 3px 0 var(--yellow-edge); transition: transform .08s, box-shadow .08s; }
 .btn:hover { background: #FFD150; }
 .btn:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 0 0 var(--yellow-edge); }
 .btn:disabled { background: var(--plate-2); color: var(--ink-3); box-shadow: 0 3px 0 var(--rule); }
@@ -74,7 +72,7 @@ main:focus, .stage:focus { outline: none; }
 .btn.wide { width: 100%; }
 .link { border: 0; background: none; padding: .5rem; color: var(--ink-2); text-decoration: underline; text-underline-offset: .2em; }
 .link:hover { color: var(--ink); }
-.iconbtn { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 6px; background: none; color: var(--ink-2); }
+.iconbtn { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 0; border-radius: var(--r); background: none; color: var(--ink-2); }
 .iconbtn:hover { background: var(--plate-2); color: var(--ink); }
 
 .bullet { display: inline-grid; place-items: center; flex: none; border-radius: 50%; background: var(--line); color: #fff; font-weight: 750; line-height: 1; }
@@ -98,23 +96,23 @@ rt { font-size: .56em; font-weight: 400; color: var(--ink-2); letter-spacing: 0;
 .emoji { font-size: 2rem; line-height: 1; }
 .emoji-sm { font-size: 1.35rem; line-height: 1; }
 
-.search { display: flex; align-items: center; gap: .5rem; padding: 0 .85rem; min-height: 3rem; background: var(--plate); border-radius: 6px; box-shadow: inset 0 0 0 1.5px var(--rule); color: var(--ink-2); }
+.search { display: flex; align-items: center; gap: .5rem; padding: 0 .85rem; min-height: 3rem; background: var(--plate); border-radius: var(--r); box-shadow: inset 0 0 0 1.5px var(--rule); color: var(--ink-2); }
 .search:focus-within { box-shadow: inset 0 0 0 2.5px var(--focus); }
 .search input { width: 100%; min-width: 0; border: 0; background: none; outline: none; color: var(--ink); }
 .search input::placeholder { color: var(--ink-3); }
-select { min-height: 2.75rem; max-width: 100%; padding: 0 .6rem; border: 1.5px solid var(--rule); border-radius: 6px; background: var(--plate); color: var(--ink); }
+select { min-height: 2.75rem; max-width: 100%; padding: 0 .6rem; border: 1.5px solid var(--rule); border-radius: var(--r); background: var(--plate); color: var(--ink); }
 .pick { display: inline-flex; align-items: center; gap: .5rem; color: var(--ink-2); white-space: nowrap; min-width: 0; }
 .pick select { min-width: 0; flex: 1; }
 .filters { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; margin-bottom: 1rem; }
 .filters .search { flex: 1 1 16rem; }
 .pick.grow { flex: 1 1 18rem; }
-.notice { padding: .85rem 1rem; margin-bottom: 1.25rem; background: var(--near-bg); color: var(--ink); border-radius: 6px; font-size: .9875rem; }
+.notice { padding: .85rem 1rem; margin-bottom: 1.25rem; background: var(--near-bg); color: var(--ink); border-radius: var(--r); font-size: .9875rem; }
 .empty { max-width: 34rem; margin: 0 auto; padding: clamp(2rem, 10vh, 6rem) 1rem; text-align: center; display: grid; gap: 1rem; justify-items: center; }
 .empty-line { padding: 2rem 0; color: var(--ink-2); }
 .bar { display: block; height: 8px; border-radius: 4px; background: var(--rule); overflow: hidden; }
 .bar i { display: block; height: 100%; background: var(--line-ink); border-radius: 4px; }
 
-.dialog { width: min(32rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 0; border: 0; border-top: 8px solid var(--line); border-radius: 6px; background: var(--plate); color: var(--ink); }
+.dialog { width: min(32rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 0; border: 0; border-top: 8px solid var(--line); border-radius: var(--r); background: var(--plate); color: var(--ink); }
 .dialog::backdrop { background: rgb(15 26 43 / .6); }
 .dialog-in { padding: 1rem 1.25rem 1.25rem; display: grid; gap: 1rem; }
 .dialog-top { display: flex; align-items: center; justify-content: space-between; }
@@ -132,7 +130,7 @@ select { min-height: 2.75rem; max-width: 100%; padding: 0 .6rem; border: 1.5px s
 .top-end { margin-left: auto; display: flex; align-items: center; gap: .25rem; }
 .run { display: inline-flex; gap: .3rem; align-items: center; padding: .4rem .6rem; font-weight: 700; text-decoration: none; }
 .run.cold span { filter: grayscale(1); opacity: .7; }
-.ui-switch { white-space: nowrap; min-height: 2.75rem; padding: 0 .75rem; border: 0; background: none; border-radius: 6px; font-weight: 600; color: var(--ink-2); }
+.ui-switch { white-space: nowrap; min-height: 2.75rem; padding: 0 .75rem; border: 0; background: none; border-radius: var(--r); font-weight: 600; color: var(--ink-2); }
 .ui-switch:hover { background: var(--plate-2); color: var(--ink); }
 .page { flex: 1; width: 100%; max-width: 72rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
 .bottom { border-top: 1px solid var(--rule); padding: 1.25rem; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: center; color: var(--ink-2); font-size: .9375rem; padding-bottom: max(1.25rem, env(safe-area-inset-bottom)); }
