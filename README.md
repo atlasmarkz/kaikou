@@ -35,6 +35,7 @@ npm run build
 - `content/scenes.txt`：对话的分支和结局，台词在各语言文件的 `@@talk` 部分。
 - `content/resources.txt`：影视和学习网站。
 - `public/audio/<代码>/`：录音，文件名由文字算出。`scripts/voice-list.ts` 列出需要录音的文字，`scripts/audio-index.ts` 找出缺的；录音不到 97% 的语言会继续用设备语音。
+- `voice/`：在 Google Colab 的免费显卡上录音，[打开笔记本](https://colab.research.google.com/github/atlasmarkz/kaikou/blob/main/voice/kaikou_voices.ipynb)。`voice/list.json.gz` 是还没录的句子。
 - `scripts/fonts.py`：按网站用到的字裁剪字体。改了中文或日文内容后需要重跑，漏字时测试会失败。字体都是 SIL OFL 许可。
 - `scripts/build-content.ts`：解析、注音、校验，生成 `src/generated/`。条目数量、文字种类或重音不对时构建会失败。
 - `src/lib/`：练习生成、答案判断、复习算法、进度；`src/pages/` 和 `src/components/`：界面。
