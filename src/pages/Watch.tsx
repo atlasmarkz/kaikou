@@ -23,7 +23,7 @@ export function Watch({ c }: { c: Course }) {
         <li key={x.url}><a href={x.url} target="_blank" rel="noreferrer"><strong lang={meta.tag} dir="auto">{x.t}</strong>{own(x)}<p>{ui === 'zh' ? x.nzh : x.nen}</p><span className="show-foot">{level(x)}<span>{x.where}{x.year ? T(`，${x.year} 年`, `, ${x.year}`) : ''}</span></span>{out}</a></li>))}</ul></section>
       <section className="chats"><h2>{T('学习资源', 'Learning sites')}</h2><ul className="talks sites">{c.watch.filter((x) => x.kind === 'site').map((x) => (
         <li key={x.url}><a href={x.url} target="_blank" rel="noreferrer"><span><span><strong dir="auto">{x.t}</strong> {own(x)}</span><span>{ui === 'zh' ? x.nzh : x.nen}</span></span><span className="site-end">{level(x)}<span className="muted small">{x.where}</span></span>{out}</a></li>))}</ul></section>
-      <p className="muted small">{T('这些网站和开口没有关系，内容和收费以它们自己的说明为准。Netflix 等平台的片单因地区而异，YouTube 和 Netflix 在中国大陆不能直接访问。链接在 2026 年 12 月检查过。', 'These sites are not connected with Kaikou, and some charge for part of what they offer. Netflix catalogues differ by region, and YouTube and Netflix are not directly available in mainland China. Links were checked in December 2026.')}</p>
+      <p className="muted small">{T('这些网站和 Kaikou 没有关系，内容和收费以它们自己的说明为准。Netflix 等平台的片单因地区而异，YouTube 和 Netflix 在中国大陆不能直接访问。链接在 2026 年 12 月检查过。', 'These sites are not connected with Kaikou, and some charge for part of what they offer. Netflix catalogues differ by region, and YouTube and Netflix are not directly available in mainland China. Links were checked in December 2026.')}</p>
     </div>
   );
 }

@@ -282,7 +282,7 @@ input[role='switch']:checked { background: var(--ok); } input[role='switch']:che
 @media (max-width: 640px) {
   .greet { grid-template: 'title' 'hello' 'pick' 'go' / minmax(0, 1fr); gap: 1.1rem; } .greet h1 { font-size: 2.125rem; } .hello { min-height: 13.5rem; border-radius: 34px 34px 34px var(--tail); } .picker { display: grid; grid-template-columns: repeat(7, auto); justify-content: space-between; gap: .25rem 0; } .picker button { padding: 2px; border-width: 2px; } .greet-go p { min-height: 6.4em; font-size: 1.0625rem; } .greet-go .btn { flex: 1 1 auto; padding-inline: 1.2rem; }
   .plates { grid-template-columns: 1fr 1fr; gap: .65rem; } .plate { min-height: 9.5rem; padding: 1.1rem 1rem .9rem; border-radius: 24px 24px 24px var(--tail); } .plate-hello { font-size: 1.625rem; }
-  .minis { grid-template-columns: 1fr 1fr; } .mini { padding: .6rem; gap: .55rem; } .list-head .search { width: 100%; }
+  .minis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .mini { padding: .6rem; gap: .55rem; } .list-head .search { width: 100%; }
   .course-head { gap: .9rem; } .course-head .bullet { width: 48px !important; height: 48px !important; }
   .station-btn { grid-template-columns: 2.75rem minmax(0, 1fr) auto auto; gap: .7rem; padding-inline-end: 0; } .stops, .end-note { margin-left: 3.1rem; } .end-note { padding-left: 0; }
   .wordlist li { grid-template-columns: auto minmax(0, 1fr) auto; } .wordlist .target { grid-row: 1; } .wordlist li > .say { grid-row: 1 / 3; } .wordlist li > .muted { grid-column: 2; grid-row: 2; margin-top: -.6rem; } .wordlist .lv { grid-column: 3; grid-row: 1 / 3; }
@@ -295,3 +295,5 @@ input[role='switch']:checked { background: var(--ok); } input[role='switch']:che
   .lines li { margin-inline-end: 0; grid-template-columns: 2.1rem minmax(0, 1fr) 2.75rem; padding: .7rem .4rem .7rem .7rem; gap: .5rem; } .lines .b { margin-inline: 0; }
   .talks a { grid-template-columns: auto 1fr; } .talks a > .small { grid-column: 2; }
 }
+@media (max-width: 374px) { .picker .bullet { width: 38px !important; height: 38px !important; } }
+@media (max-width: 340px) { .picker { grid-template-columns: repeat(5, auto); } }

@@ -123,9 +123,8 @@ select { min-height: 2.75rem; max-width: 100%; padding: 0 .6rem; border: 1.5px s
 .top-in { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; min-height: 4rem; display: flex; align-items: center; gap: 1.75rem; }
 .brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; font: 750 1.375rem/1 var(--sign); white-space: nowrap; }
 .brand i { width: 1rem; height: 1rem; border-radius: 50% 50% 50% 18%; background: var(--yellow); }
-.brand small { font-size: 1.0625rem; font-weight: 600; color: var(--ink-2); }
 .top nav { display: flex; gap: .25rem; }
-.top nav a { display: flex; align-items: center; min-height: 2.75rem; padding: 0 1.1rem; border-radius: 1.4rem; text-decoration: none; color: var(--ink-2); font-weight: 600; }
+.top nav a { display: flex; align-items: center; min-height: 2.75rem; padding: 0 1.1rem; border-radius: 1.4rem; text-decoration: none; color: var(--ink-2); font-weight: 600; white-space: nowrap; }
 .top nav a:hover { color: var(--ink); }
 .top nav a[aria-current] { color: var(--ink); background: var(--plate); }
 .top-end { margin-left: auto; display: flex; align-items: center; gap: .25rem; }
@@ -141,10 +140,15 @@ select { min-height: 2.75rem; max-width: 100%; padding: 0 .6rem; border: 1.5px s
 
 @media (max-width: 640px) {
   .top-in { padding: 0 .75rem; gap: .5rem; min-height: 3.5rem; }
-  .brand small, .brand i, .top-end .iconbtn { display: none; } /* the theme is also under Me */
+  .brand i, .top-end .iconbtn { display: none; } /* the theme is also under Me */
   .top nav { gap: 0; } .top nav a { padding: 0 .7rem; }
   .ui-switch { padding: 0 .5rem; }
   .page { padding: 1.25rem 1rem 3rem; }
 }
-@media (max-width: 400px) { .top nav a { padding: 0 .55rem; font-size: .9875rem; } .run { padding: .4rem .2rem; } }
+@media (max-width: 430px) {
+  .top-in { gap: .35rem; } .brand { font-size: 1.1875rem; } .top-end { gap: 0; }
+  .top nav a { padding: 0 .5rem; font-size: .9375rem; } .run { padding: .4rem .2rem; } .ui-switch { padding: 0 .3rem; font-size: .9375rem; }
+  :lang(en) > body .run { display: none; } /* no room; the streak is also under Me */
+}
+@media (max-width: 340px) { .top nav a { padding: 0 .3rem; font-size: .875rem; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

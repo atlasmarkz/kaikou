@@ -1,4 +1,4 @@
-# Kaikou 开口: design and plan
+# Kaikou: design and plan
 
 ## Intent
 A website where a person can pick any of 30+ human languages and learn it from zero, in Chinese or in English,

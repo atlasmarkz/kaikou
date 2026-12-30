@@ -1,1 +1,1 @@
-{"name":"开口 Kaikou","short_name":"开口","description":"选一门语言，现在就聊起来。","start_url":"./","scope":"./","display":"standalone","background_color":"#1A1326","theme_color":"#1A1326","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
+{"name":"Kaikou","short_name":"Kaikou","description":"选一门语言，现在就聊起来。","start_url":"./","scope":"./","display":"standalone","background_color":"#1A1326","theme_color":"#1A1326","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}

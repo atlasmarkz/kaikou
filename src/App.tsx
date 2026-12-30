@@ -21,7 +21,7 @@ export function App() {
   useEffect(() => { const d = document.documentElement; d.lang = s.ui === 'zh' ? 'zh-CN' : 'en'; applyTheme(s.theme); return s.theme === 'auto' ? followSystem(() => applyTheme('auto')) : undefined; }, [s.ui, s.theme]);
   useEffect(() => { if (page) setPageHue(l?.color); }, [page, l]); // the home page follows the greeting on show
   useEffect(() => { window.scrollTo(0, 0); }, [path]);
-  useEffect(() => { const site = T('开口 Kaikou', 'Kaikou 开口'); document.title = l ? T(`学${nameOf(l, 'zh', true)}｜${site}`, `Learn ${nameOf(l, 'en', true)} | ${site}`) : page === 'compare' ? T(`35 种说法｜${site}`, `35 ways | ${site}`) : page === 'me' ? T(`我的学习｜${site}`, `My learning | ${site}`) : T(`${site}｜选一门语言，现在就聊起来`, `${site} | Learn 35 languages by talking`); }, [path, s.ui, l, page]);
+  useEffect(() => { const site = 'Kaikou'; document.title = l ? T(`学${nameOf(l, 'zh', true)}｜${site}`, `Learn ${nameOf(l, 'en', true)} | ${site}`) : page === 'compare' ? T(`35 种说法｜${site}`, `35 ways | ${site}`) : page === 'me' ? T(`我的学习｜${site}`, `My learning | ${site}`) : T(`${site}｜选一门语言，现在就聊起来`, `${site} | Learn 35 languages by talking`); }, [path, s.ui, l, page]);
 
   let view;
   if (!page) view = <Home />;
@@ -55,7 +55,7 @@ export function App() {
     <>
       <a className="skip" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus(); }}>{T('跳到正文', 'Skip to content')}</a>
       <header className="top"><div className="top-in">
-        <a className="brand" href="#/" aria-label={T('开口，首页', 'Kaikou, home')}><span lang="zh-CN">开口</span><i aria-hidden="true" /><small>Kaikou</small></a>
+        <a className="brand" href="#/" aria-label={T('Kaikou，首页', 'Kaikou, home')}><i aria-hidden="true" /><span lang="en">Kaikou</span></a>
         <nav aria-label={T('主导航', 'Main')}>{nav('', !page || page === 'c', T('语言', 'Languages'))}{nav('compare', page === 'compare', T('对照', 'Compare'))}{nav('me', page === 'me', T('我的', 'Me'))}</nav>
         <div className="top-end">
           {run > 0 && <a className={`run${studied ? '' : ' cold'}`} href="#/me" title={studied ? undefined : T('今天还没有学', 'Not studied yet today')}><span aria-hidden="true">🔥</span>{run}<span className="sr">{T('天连续学习', 'day streak')}</span></a>}
