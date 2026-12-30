@@ -98,7 +98,9 @@ const ZH: Record<string, string> = { 谢谢:'xièxie',早上:'zǎoshang',晚上:
   衣服:'yīfu',喜欢:'xǐhuan',漂亮:'piàoliang',窗户:'chuānghu',舒服:'shūfu',看看:'kànkan',下面:'xiàmian',外面:'wàimian',里面:'lǐmian',哪里:'nǎlǐ',安娜:'Ānnà',汤姆:'Tāngmǔ',
   中国:'Zhōngguó',中文:'Zhōngwén',日本:'Rìběn',北京:'Běijīng',加拿大:'Jiānádà',欧元:'ōuyuán',时候:'shíhou',过:'guo',用不了:'yòng bu liǎo',你好:'nǐ hǎo',您好:'nín hǎo',
   只:'zhī',还:'hái',的:'de',了:'le',都:'dōu',地:'de',种:'zhǒng',会:'huì',孩子:'háizi',右边:'yòubian',左边:'zuǒbian',那边:'nàbian',主意:'zhǔyi',一下:'yíxià',为什么:'wèishénme',便宜:'piányi' };
-const YUE: Record<string, string> = { 嗎: 'maa3', 呢度: 'ni1 dou6' };
+// Spoken readings where the dictionary gives the reading used inside compounds.
+const YUE: Record<string, string> = { 嗎: 'maa3', 呢度: 'ni1 dou6', 女: 'neoi2', 房: 'fong2', 袋: 'doi2', 相: 'soeng2', 坐: 'co5', 使: 'sai2', 覺: 'gaau3', 位: 'wai2',
+  睇吓: 'tai2 haa5', 啱身: 'ngaam1 san1', 出面: 'ceot1 min6', 驚訝: 'ging1 ngaa6', 訂: 'deng6', 訂咗: 'deng6 zo2', 預訂: 'jyu6 deng6' };
 function parseItem(raw: string, code: string, where: string, spaced = true): Item {
   const [text, roman] = raw.split(' = ').map((x) => x.trim());
   if (!text) { errors.push(`${code} ${where}: empty`); return { t: '' }; }

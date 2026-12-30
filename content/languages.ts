@@ -46,7 +46,7 @@ export const languages: LanguageMeta[] = [
     familyZh: '南亚语系', familyEn: 'Austroasiatic', speakersZh: '约 8500 万人使用', speakersEn: 'about 85 million speakers',
     introZh: '使用拉丁字母，六个声调，有大量汉越词；人称随年龄和关系变化。', introEn: 'Latin letters, six tones, no conjugation. The word for "you" depends on who you are talking to.' },
 
-  { code: 'yue', tag: 'zh-HK', zh: '粤语', en: 'Cantonese', native: '粵語', bullet: '粵', color: '#A8431E', full: false,
+  { code: 'yue', tag: 'zh-HK', zh: '粤语', en: 'Cantonese', native: '粵語', bullet: '粵', color: '#A8431E', full: true,
     familyZh: '汉藏语系', familyEn: 'Sino-Tibetan', speakersZh: '约 8500 万人使用', speakersEn: 'about 85 million speakers',
     introZh: '六个声调，保留入声；口语用字和书面语不同。用粤拼注音。', introEn: 'Six tones, crisp final stops, and spoken characters of its own. Readings are in Jyutping.' },
   { code: 'nl', tag: 'nl-NL', zh: '荷兰语', en: 'Dutch', native: 'Nederlands', bullet: 'ij', color: '#B4500A', full: false,

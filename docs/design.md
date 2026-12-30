@@ -58,3 +58,4 @@ Learning lists of words did not work well enough, so conversation is now the mai
 - Off-topic choices and unrecognised answers get "sorry, I did not understand", as a person would say, never a red cross.
 - Voices: recordings generated once with VoxCPM2 (Apache-2.0) and served as files; device voices only where there is no recording.
 - Watch and listen: local shows and learning sites per language, official sources first.
+- Cantonese became the 14th full course (asked for by the user), written in spoken Cantonese with Jyutping.

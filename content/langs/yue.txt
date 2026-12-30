@@ -39,6 +39,158 @@
 我 要 一 張 飛。
 離 呢度 遠 唔 遠？
 我 蕩失路。
+# 6
+媽媽 | 爸爸 | 兄弟 | 姊妹 | 仔 | 女 | 細路仔 | 老公 | 老婆 | 屋企人
+呢啲 係 我 屋企人。
+我 有 一 個 家姐。
+我 媽媽 係 醫生。
+你 有 冇 細路仔？
+佢哋 住 喺 邊度？
+我 愛 我 屋企人。
+# 7
+今日 | 聽日 | 尋日 | 而家 | 朝早 | 夜晚 | 星期 | 月 | 年 | 鐘頭
+而家 幾 點？
+今日 係 星期一。
+尋日 我 喺 屋企。
+我 聽日 得閒。
+我 每日 朝早 飲 咖啡。
+舖頭 幾 點 開門？
+# 8
+紅色 | 藍色 | 綠色 | 白色 | 黑色 | 大 | 細 | 新 | 舊 | 靚
+我 鍾意 藍色。
+呢間 屋 好 大。
+我 架 車 係 新 嘅。
+呢件 恤衫 太 細 喇。
+呢個 城市 好 靚。
+你 最 鍾意 咩 顏色？
+# 9
+屋 | 房 | 門 | 窗 | 枱 | 凳 | 床 | 廚房 | 鎖匙 | 燈
+我 間 房 好 細。
+鎖匙 喺 枱 上面。
+唔該 開門。
+隻 貓 喺 凳 下面。
+我 住 喺 公寓。
+廚房 喺 邊度？
+# 10
+食 | 飲 | 去 | 嚟 | 睇見 | 聽 | 講嘢 | 睇書 | 寫 | 瞓覺
+我 日日 都 睇書。
+佢 聽緊 音樂。
+你 想 去 邊度？
+我 七 點 起身。
+我哋 一齊 食飯 啦。
+我 好 夜 先 瞓。
+# 11
+舖頭 | 街市 | 錢 | 衫 | 鞋 | 恤衫 | 袋 | 平 | 貴 | 買
+我 想 買 鞋。
+可唔可以 碌卡？
+有 冇 大 啲 嘅？
+我 淨係 睇吓。
+可唔可以 平 啲？
+我 要 呢個。
+# 12
+太陽 | 雨 | 雪 | 風 | 熱 | 凍 | 春天 | 夏天 | 秋天 | 冬天
+今日 天氣 點樣？
+今日 好 熱。
+出面 落緊 雨。
+我 鍾意 夏天。
+聽日 會 落雪。
+帶 把 遮 啦。
+# 13
+頭 | 手 | 腳 | 眼 | 肚 | 醫生 | 醫院 | 藥 | 痛 | 病咗
+我 頭痛。
+我 要 睇 醫生。
+我 覺得 唔 舒服。
+你 係咪 發燒？
+我 對 花生 敏感。
+唔該 叫 救護車！
+# 14
+工作 | 寫字樓 | 公司 | 同事 | 老細 | 會議 | 電腦 | 電話 | 電郵 | 人工
+你 做 咩 工作？
+我 喺 銀行 返工。
+會議 九 點 開始。
+我 今日 好 忙。
+唔該 發 電郵 畀 我。
+我 搵緊 工。
+# 15
+學校 | 書 | 筆 | 紙 | 堂 | 考試 | 問題 | 答案 | 字典 | 學
+我 學緊 廣東話。
+呢個 字 係 咩 意思？
+呢個 用 廣東話 點 講？
+我 有 一 個 問題。
+考試 好 難。
+唔該 再 講 一 次。
+# 16
+音樂 | 電影 | 運動 | 足球 | 游水 | 跳舞 | 唱歌 | 相 | 遊戲 | 旅行
+你 有 咩 興趣？
+我 鍾意 睇 電影。
+我 唔 識 游水。
+我 週末 踢 足球。
+你 想 唔 想 跳舞？
+我 好 鍾意 旅行。
+# 17
+狗 | 貓 | 雀仔 | 馬 | 樹 | 花 | 山 | 海 | 河 | 天空
+我 有 一 隻 狗。
+樹 上面 有 一 隻 雀仔。
+個 海 好 靚。
+呢啲 花 係 畀 你 嘅。
+貓 唔 鍾意 水。
+我哋 去 行山 啦。
+# 18
+開心 | 傷心 | 攰 | 嬲 | 驚 | 愛 | 微笑 | 擔心 | 驚訝 | 悶
+我 好 開心。
+你 點解 傷心？
+我 好 攰， 想 瞓覺。
+唔使 擔心。
+我 好 掛住 你。
+佢 好 嬲， 因為 我 遲到。
+# 19
+護照 | 行李箱 | 飛機 | 地圖 | 沙灘 | 博物館 | 預訂 | 遊客 | 出發 | 到達
+我 訂咗 房。
+早餐 幾 點 開始？
+班 機 延誤 咗。
+我 唔見咗 行李。
+可唔可以 幫 我 影 張 相？
+我 要 住 三 晚。
+# 20
+餐廳 | 早餐 | 午餐 | 晚餐 | 鹽 | 糖 | 湯 | 菜 | 芝士 | 葡萄酒
+我 想 訂 一 張 兩 人 枱。
+你 有 咩 介紹？
+碗 湯 太 鹹 喇。
+我 食素。
+唔該， 再 嚟 一 杯 啤酒。
+入面 有 冇 果仁？
+# 21
+手機 | 互聯網 | 密碼 | 網站 | 訊息 | 新聞 | 電池 | 螢幕 | 應用程式 | 影片
+Wi-Fi 密碼 係 咩？
+我 部 手機 冇 電 喇。
+我 發 訊息 畀 你。
+你 睇咗 新聞 未？
+呢個 網站 好 有用。
+而家 上唔到 網。
+# 22
+開始 | 結束 | 記得 | 唔記得 | 決定 | 計劃 | 已經 | 從來 唔 | 成日 | 有時
+舊年 我 去咗 日本。
+你 食咗 飯 未？
+出年 我 會 搬屋。
+我 唔記得咗 佢 個 名。
+我 從來 未 去過 嗰度。
+我哋 星期六 見面。
+# 23
+諗 | 知道 | 相信 | 重要 | 容易 | 難 | 啱 | 錯 | 可能 | 主意
+我 覺得 你 啱。
+我 唔 同意。
+要 睇 天氣。
+呢個 係 好 主意。
+學 一 種 語言 要 時間。
+好 難， 不過 好 有意思。
+# 24
+世界 | 生活 | 未來 | 夢想 | 自由 | 和平 | 歷史 | 文化 | 社會 | 環境
+我 嘅 夢想 係 環遊 世界。
+我哋 一定 要 保護 環境。
+如果 我 有 時間， 我 會 學 多 啲 語言。
+每 種 文化 都 有 自己 嘅 歷史。
+多謝 你 幫忙。
+我哋 永遠 都 唔 會 停止 學習。
 @@sounds
 [六个声调 | Six tones | 粤拼用数字 1 到 6 表示声调。 | Jyutping writes tones as the numbers 1 to 6.]
 1 | high level | 詩 | 诗 | poem
@@ -47,32 +199,115 @@
 4 | low falling | 時 | 时间 | time
 5 | low rising | 市 | 城市 | city
 6 | low level | 事 | 事情 | matter
-[入声与特别的音 | Final stops and special sounds | 韵尾 p、t、k 闭住不放开。 | Final p, t and k are closed but not released.]
+[声母 | Initials | b、d、g 不送气，p、t、k 送气，和普通话一样。粤语没有翘舌音。 | b, d and g are p, t and k without the puff of air. Cantonese has no curled-tongue sounds.]
+z | ts | 走 | 走，离开 | to leave
+c | tsʰ | 茶 | 茶 | tea
+s | s | 三 | 三 | three
+j | j | 人 | 人 | person
+h | h | 好 | 好 | good
+gw | kʷ | 瓜 | 瓜 | melon
+kw | kʷʰ | 裙 | 裙子 | skirt
+ng- | ŋ | 牛 | 牛 | cow
+[长 aa 和短 a | Long aa and short a | 嘴张大拉长是 aa，短促收紧是 a，意思不同。 | aa is long and open, a is short and tight. They make different words.]
+aai | aːi | 街 | 街 | street
+ai | ɐi | 雞 | 鸡 | chicken
+aam | aːm | 衫 | 衣服 | clothes
+am | ɐm | 心 | 心 | heart
+[圆唇的韵母 | Rounded vowels | 先圆唇，再发 e、i 的音。 | Round your lips, then say "e" or "ee".]
+oe | œː | 香 | 香 | fragrant
+eoi | ɵy | 水 | 水 | water
+eo | ɵ | 信 | 信 | letter
+yu | yː | 書 | 书 | book
+[入声 | Final stops | 韵尾 p、t、k 闭住不放开。 | Final p, t and k are closed but not released.]
 -p | p̚ | 十 | 十 | ten
 -t | t̚ | 八 | 八 | eight
 -k | k̚ | 六 | 六 | six
-ng- | ŋ | 牛 | 牛 | cow
-eoi | ɵy | 水 | 水 | water
-oe | œː | 香 | 香 | fragrant
 @@grammar
 ## 1 | 唔該 和 多謝 | Two ways to say thank you
-別人帮忙、服务时说 *唔該*，收到礼物时说 *多謝*。唔該 也表示“请、劳驾”。
+别人帮忙、服务时说 *唔該*，收到礼物时说 *多謝*。唔該 也表示“请、劳驾”。
 Say *唔該* for a service or favour, and *多謝* for a gift. 唔該 also means please and excuse me.
 - 唔該， 一 杯 茶。 | 请来一杯茶。 | A cup of tea, please.
 ## 2 | 係 和 喺 | 係 and 喺
 *係*（hai6）是“是”，*喺*（hai2）是“在”，只差声调。
 *係* (hai6) means to be, *喺* (hai2) means to be at. Only the tone differs.
 - 我 喺 屋企。 | 我在家。 | I am at home.
+## 3 | 量词 | Measure words
+数字和名词之间要有量词：*個* 最常用，*杯* 用于饮料，*張* 用于平的东西，*隻* 用于动物，*件* 用于衣服，*間* 用于房子。“二”在量词前变成 *兩*。
+A number needs a measure word before the noun. *個* is the default; *杯* is for cups, *張* for flat things, *隻* for animals, *件* for clothes, *間* for buildings and rooms. Two becomes *兩*.
+- 兩 隻 貓 | 两只猫 | two cats
+- 三 間 舖頭 | 三家商店 | three shops
+## 4 | 唔、冇 和 有冇 | Saying no, and asking with 有冇
+*唔* 否定动词和形容词；*冇* 是“没有”。问“有没有”说 *有冇*。
+*唔* negates verbs and adjectives. *冇* means not have. Ask whether there is something with *有冇*.
+- 我 唔 飲 咖啡。 | 我不喝咖啡。 | I don't drink coffee.
+- 有 冇 茶？ | 有茶吗？ | Is there any tea?
 ## 5 | A 唔 A 问句 | Asking with verb-not-verb
-重复动词或形容词，中间加 *唔*。
-Repeat the verb or adjective with *唔* in between.
+重复动词或形容词，中间加 *唔*。双音节的只重复第一个字：可唔可以。
+Repeat the verb or adjective with *唔* in between. With two syllables, repeat only the first: 可唔可以.
 - 你 去 唔 去？ | 你去不去？ | Are you going?
+- 我 可唔可以 坐 呢度？ | 我可以坐这里吗？ | May I sit here?
+## 6 | 嘅 和量词表示所属 | Possession
+*嘅* 相当于“的”。口语里更常用量词代替：我 架 車，字面是“我辆车”。亲属前什么都不用加。
+*嘅* works like 's. In speech a measure word often takes its place: 我 架 車, my car. Family members need nothing: 我 媽媽.
+- 老師 嘅 書 | 老师的书 | the teacher's book
+- 我 隻 狗 | 我的狗 | my dog
+## 7 | 时间词的位置 | Where time goes
+时间放在动词前面，大单位在前。
+Time comes before the verb, from the largest unit to the smallest.
+- 我 聽日 朝早 七 點 起身。 | 我明天早上七点起床。 | I get up at seven tomorrow morning.
+## 10 | 緊 表示正在 | Something going on now: 緊
+动词 + *緊* 表示动作正在进行。
+Verb + *緊* says the action is going on right now.
+- 我 食緊 飯。 | 我正在吃饭。 | I am eating.
+- 佢 瞓緊 覺。 | 他在睡觉。 | He is sleeping.
+## 11 | 啲：一些、一点 | 啲: some, a bit more
+形容词 + *啲* 表示“……一点”。放在名词前表示“一些”或复数：呢啲、嗰啲。
+Adjective + *啲* means a bit more so. Before a noun it means some, or makes a plural: 呢啲 these, 嗰啲 those.
+- 講 慢 啲。 | 说慢一点。 | Speak more slowly.
+- 我 想 買 啲 生果。 | 我想买一些水果。 | I want to buy some fruit.
+## 12 | 咗 和 喇 | 咗 and 喇
+动词 + *咗* 表示动作完成；句末的 *喇* 表示情况有了变化。
+Verb + *咗* marks a completed action. *喇* at the end of a sentence marks a new situation.
+- 我 買咗 一 本 書。 | 我买了一本书。 | I bought a book.
+- 落雨 喇。 | 下雨了。 | It has started to rain.
+## 14 | 畀：给 | Giving with 畀
+东西在前，人在后：畀 + 东西 + 人。和普通话的顺序相反。
+The thing comes first and the person second: 畀 + thing + person.
+- 畀 本 書 我。 | 给我那本书。 | Give me the book.
+- 我 打 電話 畀 你。 | 我给你打电话。 | I'll phone you.
+## 16 | 識、可以、會 | Three ways to say can
+*識* 是学来的技能，*可以* 是许可或条件，*會* 表示将来。
+*識* is a learned skill, *可以* is permission or possibility, and *會* is for the future.
+- 我 識 揸車。 | 我会开车。 | I can drive.
+- 我 聽日 會 去。 | 我明天会去。 | I will go tomorrow.
+## 18 | 句末助词 | Little words at the end
+*啦* 表示提议或催促，*呀* 让语气柔和，*㗎* 强调事实，*啫* 表示“只是”。
+*啦* suggests or urges, *呀* softens, *㗎* stresses a fact, and *啫* means only.
+- 食飯 啦！ | 吃饭吧！ | Let's eat!
+- 十 蚊 啫。 | 才十块钱。 | It's only ten dollars.
+## 20 | 用 過 作比较 | Comparing with 過
+A + 形容词 + *過* + B。形容词在前，和“A 比 B……”的顺序不同。
+A + adjective + *過* + B. The adjective comes before 過.
+- 今日 熱 過 尋日。 | 今天比昨天热。 | Today is hotter than yesterday.
+## 22 | 過 和 未 | Experience with 過 and 未
+动词 + *過* 说明有过这种经历，否定用 *未*。句末的 *未* 问“……了没有”。
+Verb + *過* says you have had the experience. The negative is *未*. At the end of a question *未* means yet.
+- 我 未 去過 香港。 | 我没去过香港。 | I have never been to Hong Kong.
+- 你 食咗 未？ | 你吃了没有？ | Have you eaten yet?
+## 23 | 定係：还是 | Choosing with 定係
+在问句里二选一用 *定係*。
+Use *定係* for "or" in a question.
+- 你 飲 茶 定係 咖啡？ | 你喝茶还是咖啡？ | Tea or coffee?
+## 24 | 如果……就…… | If … then …
+*如果* 引出条件，*就* 放在第二个分句的主语后面。
+*如果* opens the condition; *就* goes after the subject of the second part.
+- 如果 落雨， 我 就 唔 去。 | 如果下雨，我就不去。 | If it rains, I won't go.
 @@talk
 # d1
 你好！ 我 叫 安娜。 你 呢？
 你好， 安娜。 我 叫 湯姆。
 好 高興 識到 你， 湯姆。 你 係 邊度 人？
-我 喺 加拿大 嚟。 你 係 學生 嗎？
+我 喺 加拿大 嚟。 你 係咪 學生？
 唔係， 我 係 老師。 你 講 得 好 好！
 多謝！ 我 日日 都 學。
 # d2
@@ -89,42 +324,122 @@ Repeat the verb or adjective with *唔* in between.
 唔 遠， 行 十 分鐘。
 有 冇 巴士？
 有， 五 號 巴士。 車站 喺 嗰邊。
+# d4
+你好， 使 唔 使 幫手？
+我 想 搵 一 件 白 恤衫。
+呢件 點樣？
+好 靚。 可唔可以 試吓？
+當然 可以。 試身室 喺 左邊。
+好 啱身。 我 買 喇。
+# d5
+你 邊度 唔 舒服？
+我 頭痛， 仲 發燒。
+幾時 開始 㗎？
+由 尋日 開始。
+呢隻 藥 每日 食 兩 次， 飲 多 啲 水。
+多謝 醫生。
+# d6
+你 星期六 得 唔 得閒？
+得閒， 做咩 呀？
+我哋 去 睇 電影 啦！
+好 主意！ 幾 點？
+夜晚 七 點， 喺 戲院 門口。
+好 呀， 到時 見！
+# d7
+晚上 好。 你 有 冇 預訂？
+有， 一 間 單人房， 住 兩 晚。
+唔該 畀 本 護照 我。
+畀 你。 包 唔 包 早餐？
+包， 朝早 七 點 到 十 點。
+太 好 喇。 Wi-Fi 密碼 係 咩？
+# d8
+你 點解 學 廣東話？
+因為 我 想 喺 外國 做嘢。
+難 唔 難 㗎？
+有時 好 難， 不過 我 好 鍾意。
+你 將來 想 做 咩？
+我 想 環遊 世界， 識 多 啲 新 朋友。
 # h
 唔好意思， 我 聽 唔 清楚。
 唔該 再 講 一 次。
 唔該 講 慢 啲。
-好 啊。
+好 呀。
 # q
-你 係 學生 嗎？
-你 識 講 廣東話 嗎？
+你 係咪 學生？
+你 識 唔 識 講 廣東話？
 佢 係 邊個？
 你 要 幾 個？
 你 幾多 歲？
 而家 幾 點？
 呢個 二十 歐元。
-好食 嗎？
-你 食 肉 嗎？
+好 唔 好食？
+你 食 唔 食 肉？
 仲 要 其他 嘢 嗎？
 使 唔 使 幫手？
 你 要 幾 張 飛？
+你 有 冇 兄弟 姊妹？
+你 媽媽 做 咩 工作？
+張 相 入面 係 邊個？
+今日 星期 幾？
+你 尋日 喺 邊度？
+你 聽日 得 唔 得閒？
+呢件 恤衫 啱 唔 啱身？
+你 覺得 呢個 城市 點樣？
+鎖匙 喺 邊度？
+你 住 喺 邊度？
+隻 貓 喺 邊度？
+你 幾 點 起身？
+佢 做緊 咩？
+我 肚餓。
+你 點樣 畀錢？
+你 最 鍾意 邊個 季節？
+你 對 咩 敏感？
+會議 幾 點 開始？
+你 今日 有 冇 時間？
+你 學緊 咩？
+考試 點樣？
+有 冇 問題？
+我哋 去 游水 啦！
+你 有 冇 養 寵物？
+我哋 週末 做 咩？
+呢啲 花 係 畀 邊個 㗎？
+你 做咩 呀？
+佢 點解 咁 嬲？
+你 住 幾 晚？
+你 啲 行李 喺 邊度？
+歡迎 光臨！ 幾 位？
+碗 湯 點樣？
+你 有 冇 嘢 唔 食？
+仲 想 飲 啲 咩？
+你 點解 唔 聽 電話？
+我 點樣 聯絡 你？
+你 舊年 去咗 邊度？
+佢 叫 咩 名？
+你 有 冇 去過 嗰度？
+你哋 幾時 見面？
+我哋 聽日 去 唔 去 行山？
+我 覺得 呢個 係 錯 嘅。 你 覺得 呢？
+我哋 一齊 練習 啦！
+你 嘅 夢想 係 咩？
+你 仲 想 唔 想 學 其他 語言？
 # s1
-真 係？ 我 想 去 中國！
+真係？ 我 好 想 去 玩！ ~ 真的吗？我很想去玩！ | Really? I'd love to visit!
 你 應該 嚟！
 你 呢？ 你 係 邊度 人？
 我 就 係 呢度 人。
 我 好 鍾意 呢度。
-想 飲 杯 咖啡 嗎？
-好 啊， 行 啦！
+想 唔 想 飲 杯 咖啡？
+好 呀， 行 啦！
 今日 唔 得， 對唔住。
 太 好 喇！
 # s2
 唔該 一 杯 茶。
 畀 你。 今日 有 朱古力 蛋糕。
 唔使 喇， 多謝。
-對唔住， 蛋糕 賣晒 喇。 要 曲奇 嗎？
-好 啊， 要 一 塊。
+對唔住， 蛋糕 賣晒 喇。 要 唔 要 曲奇？
+好 呀， 要 一 塊。
 一共 三 歐元。
-可以 碌卡 嗎？
+可唔可以 碌卡？
 對唔住， 我哋 淨係 收 現金。
 冇 問題， 畀 你。
 弊 喇， 我 冇 現金！
@@ -141,3 +456,101 @@ Repeat the verb or adjective with *唔* in between.
 喺 車上 買。
 一路 順風！
 車 嚟 喇， 快 啲 跑！
+# s4
+歡迎！ 入嚟 啦！
+多謝 你 請 我 嚟。
+好 靚 呀！ 多謝！
+肚餓 未？ 晚飯 煮好 喇。
+肚餓 喇！ 好 香 呀。
+我 可唔可以 幫手？
+唔使， 請 坐。
+有 魚， 又 有 雞。 你 想 食 咩？
+唔該， 我 要 魚。
+味道 點樣？
+有 啲 辣。
+飲 啲 水 啦！
+要 唔 要 多 啲？
+好 呀， 再 嚟 啲！
+唔使 喇， 多謝， 我 好 飽。
+你 鍾意 就 好 喇！
+下次 一定 要 再 嚟！
+# s5
+冇 問題。 今日 有 折。
+有 冇 藍色 嘅？
+有， 呢件 係 大碼。
+冇 呀， 淨係 有 白色 同 黑色。
+四十 歐元。
+好 啦， 三十五 歐元。
+當然 可以。 要 唔 要 袋？
+要， 唔該。
+唔使， 我 有。
+多謝， 拜拜！
+對唔住， 唔 可以 再 平 喇。
+# s6
+我 肚痛。
+三 日 喇。
+你 尋日 食咗 咩？
+我 食咗 好多 魚。
+我 唔記得 喇。
+你 對 藥物 有 冇 敏感？
+冇 敏感。
+有， 對 盤尼西林 敏感。
+好， 我 換 另 一 隻 藥 畀 你。
+飯前 食 定係 飯後 食？
+飯後 食。 好好 休息。
+祝 你 早日 康復！
+# s7
+星期六 唔 得， 星期日 可以。
+咁 就 星期日 啦！
+我哋 做 咩 好？
+我 唔 係 好 想 睇 電影。
+咁 去 食飯 定係 去 公園？
+去 食飯 啦， 我 肚餓。
+去 公園 啦， 天氣 咁 好。
+可唔可以 早 啲？
+咁 六 點？
+我 知道 有 間 餐廳 好 好。
+好 呀， 我 帶 嘢食！
+唔好 遲到 呀！
+# s8
+冇 呀。 仲 有 冇 房？
+有， 一 晚 八十 歐元。
+好 呀， 我 要 喇。
+隔籬 間 酒店 平 啲。
+弊 喇， 我 搵唔到 本 護照！
+唔使 急， 睇吓 你 個 袋。
+搵到 喇！ 畀 你。
+你 間 房 係 十 號。 呢條 係 鎖匙。
+有 冇 升降機？
+寫咗 喺 呢張 卡 上面。
+有， 喺 左邊。
+祝 你 住 得 開心！
+# s9
+你 嘅 雞湯。
+唔好意思， 我 冇 叫 呢個。
+多謝， 睇落 好 好食！
+等 陣， 呢個 係 第二 枱 嘅！
+唔緊要。
+真係 對唔住！ 你 叫咗 咩？
+我 叫咗 菜湯。
+要 等 十 分鐘， 得 唔 得？
+得， 我 唔 趕時間。
+太 耐 喇， 我 要 走 喇。
+我哋 送 一 份 甜品 畀 你。
+你 真 好！
+冇 果仁， 放心。
+咁 啲 嘢飲 唔 收 錢。
+慢慢 食！
+希望 你 再 嚟！
+# s10
+因為 我 鍾意 你哋 嘅 電視劇。
+真係？ 你 最 鍾意 邊 一 套？
+好 難 揀， 我 全部 都 鍾意。
+我 想 開 一 間 小小 嘅 咖啡店。
+我 會 係 你 第一 個 客人！
+你 會 去 邊度 先？
+當然 係 嚟 探 你！
+我 仲 未 決定。
+我哋 保持 聯絡 啦。
+好 呀， 多謝 你 陪 我 練習。
+你 嘅 廣東話 真係 好 好！
