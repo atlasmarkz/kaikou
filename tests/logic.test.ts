@@ -5,6 +5,7 @@ import { checkBuilt, checkTyped, fold, matchReply, norm, tokens } from '../src/l
 import { clash, entriesOf, lesson, type Ex } from '../src/lib/exercises.ts';
 import { dayKey, fresh, freshCourse, longest, restore, shift, streak } from '../src/lib/progress.ts';
 import { isDue, review } from '../src/lib/srs.ts';
+import { hueOf } from '../src/lib/theme.ts';
 import { jaTokenRomaji, koRoman, ruRoman } from '../scripts/romanize.ts';
 
 const course = (code: string) => assemble(langs.find((l) => l.code === code)!, JSON.parse(readFileSync(`src/generated/lang/${code}.json`, 'utf8')));
@@ -155,4 +156,8 @@ describe('readings', () => {
   it('Japanese', () => { expect(['は', 'きっぷ', 'コーヒー', 'しんよう', 'ちょっと'].map(jaTokenRomaji)).toEqual(['wa', 'kippu', 'kōhī', "shin'you", 'chotto']); });
   it('Korean', () => { expect(['감사합니다', '박물관', '독립', '같이', '신라', '없어요', '좋아요', '한국어'].map(koRoman)).toEqual(['gamsahamnida', 'bangmulgwan', 'dongnip', 'gachi', 'silla', 'eopseoyo', 'joayo', 'hangugeo']); });
   it('Russian', () => { expect(ruRoman('Его́ зову́т Ива́н, что?')).toBe('Yevó zovút Iván, shto?'); });
+});
+
+describe('theme', () => {
+  it('reads the OKLCH hue of a colour', () => { expect([hueOf('#FF0000'), hueOf('#00FF00'), hueOf('#0000FF')]).toEqual([29, 142, 264]); });
 });

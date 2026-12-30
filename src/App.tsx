@@ -3,6 +3,7 @@ import { T, set, useStore } from './lib/store.ts';
 import { useRoute } from './lib/router.ts';
 import { lang, nameOf } from './lib/course.ts';
 import { dayKey, streak } from './lib/progress.ts';
+import { applyTheme, followSystem, isDark, setPageHue } from './lib/theme.ts';
 import { Icon, WithCourse } from './components/ui.tsx';
 import { Home } from './pages/Home.tsx';
 import { CourseHome } from './pages/Course.tsx';
@@ -17,7 +18,8 @@ export function App() {
   const s = useStore(); const r = useRoute(); const path = r.join('/');
   const [page, code, sub, arg] = r; const l = page === 'c' ? lang(code) : undefined;
   const focus = page === 'c' && (sub === 'lesson' || sub === 'review' || sub === 'chat');
-  useEffect(() => { const d = document.documentElement; d.lang = s.ui === 'zh' ? 'zh-CN' : 'en'; if (s.theme === 'auto') delete d.dataset.theme; else d.dataset.theme = s.theme; }, [s.ui, s.theme]);
+  useEffect(() => { const d = document.documentElement; d.lang = s.ui === 'zh' ? 'zh-CN' : 'en'; applyTheme(s.theme); return s.theme === 'auto' ? followSystem(() => applyTheme('auto')) : undefined; }, [s.ui, s.theme]);
+  useEffect(() => { if (page) setPageHue(l?.color); }, [page, l]); // the home page follows the greeting on show
   useEffect(() => { window.scrollTo(0, 0); }, [path]);
   useEffect(() => { const site = T('开口 Kaikou', 'Kaikou 开口'); document.title = l ? T(`学${nameOf(l, 'zh', true)}｜${site}`, `Learn ${nameOf(l, 'en', true)} | ${site}`) : page === 'compare' ? T(`35 种说法｜${site}`, `35 ways | ${site}`) : page === 'me' ? T(`我的学习｜${site}`, `My learning | ${site}`) : T(`${site}｜选一门语言，现在就聊起来`, `${site} | Learn 35 languages by talking`); }, [path, s.ui, l, page]);
 
@@ -48,7 +50,7 @@ export function App() {
   if (focus) return <main className="focus">{view}</main>;
   const run = streak(s.days); const studied = (s.days[dayKey()]?.xp ?? 0) > 0;
   const nav = (to: string, on: boolean, text: string) => <a href={`#/${to}`} aria-current={on ? 'page' : undefined}>{text}</a>;
-  const dark = s.theme === 'dark' || (s.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+  const dark = isDark(s.theme);
   return (
     <>
       <a className="skip" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus(); }}>{T('跳到正文', 'Skip to content')}</a>

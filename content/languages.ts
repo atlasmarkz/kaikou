@@ -21,7 +21,7 @@ export const languages: LanguageMeta[] = [
   { code: 'fr', tag: 'fr-FR', zh: '法语', en: 'French', native: 'Français', bullet: 'ç', color: '#4B3FA8', full: true,
     familyZh: '罗曼语族', familyEn: 'Romance', speakersZh: '约 3.2 亿人使用', speakersEn: 'about 320 million speakers',
     introZh: '词尾辅音多半不发音，词与词之间会连读；名词分阴阳性。', introEn: 'Thousands of words you already know, pronounced in ways you may not expect. Final consonants are mostly silent.' },
-  { code: 'de', tag: 'de-DE', zh: '德语', en: 'German', native: 'Deutsch', bullet: 'ß', color: '#3D4A57', full: true,
+  { code: 'de', tag: 'de-DE', zh: '德语', en: 'German', native: 'Deutsch', bullet: 'ß', color: '#5B6B12', full: true,
     familyZh: '日耳曼语族', familyEn: 'Germanic', speakersZh: '约 1.3 亿人使用', speakersEn: 'about 130 million speakers',
     introZh: '拼写和发音高度一致；三个性、四个格和框形结构需要多练。', introEn: 'Spelling matches sound. Three genders, four cases, and verbs that like the second and the last seat.' },
   { code: 'es', tag: 'es-ES', zh: '西班牙语', en: 'Spanish', native: 'Español', bullet: 'ñ', color: '#B4470F', full: true,

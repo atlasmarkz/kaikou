@@ -35,9 +35,17 @@ Accounts, cloud sync, live AI chat (tried in the design of round 2, dropped by t
 - A locked unit can be reached by passing a jump test.
 
 ## Look
-Station signage. White enamel signs on a cool platform grey, navy ink, tactile-paving yellow for the one main action,
-a line colour per language. The course is a line with stations. Type: rounded and friendly (Google Sans Flex with full
-roundness, Chiron GoRound for Chinese, Zen Maru Gothic, NanumSquare Round, SN Pro). Night mode.
+Every language brings its own light (redesigned 2026-12-30; the first look was navy station signage and its dark mode was dull).
+- Colour: a language supplies only a hue (`hueOf` in `src/lib/theme.ts`). The theme sets lightness and strength in OKLCH, so
+  35 colours sit together in light and dark. `--fill` is the bright field with dark ink on it, `--tint` a quiet surface,
+  `--line-ink` the colour as text. The whole page takes the hue of the course; on the home page, of the greeting on show.
+- Depth: surfaces get lighter as they come forward. No outlines, coloured edges or soft shadows. Only things you pick up
+  (answers, word tiles) have a lower edge, and they sink when pressed.
+- Shape: the speech bubble, one tight corner. Used for the greeting, language marks, course cards, prompts and lines.
+- Yellow is for the next step. On a bright field the button is dark instead.
+- Type: rounded and friendly (Google Sans Flex with full roundness, Chiron GoRound for Chinese, Zen Maru Gothic,
+  NanumSquare Round, SN Pro), large for whatever is being said.
+- The course is still a line with stations. Every text and background pair keeps at least 4.5:1 for every hue.
 
 ## Review focus (each has a test)
 1. Two concepts with the same word in a language (he/she in Turkish) never appear as competing options.

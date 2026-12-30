@@ -1,3 +1,4 @@
+import { hueOf } from '../lib/theme.ts';
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import type { Course, Item, LangInfo } from '../lib/types.ts';
 import { lang, loadCourse } from '../lib/course.ts';
@@ -16,7 +17,7 @@ export const Icon = ({ name, size = 20 }: { name: keyof typeof PATHS; size?: num
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={PATHS[name]} /></svg>
 );
 
-export const lineStyle = (l: { color: string }) => ({ '--line': l.color }) as CSSProperties;
+export const lineStyle = (l: { color: string }) => ({ '--h': hueOf(l.color) }) as CSSProperties;
 export const Bullet = ({ l, size = 40 }: { l: LangInfo; size?: number }) => (
   <span className="bullet" style={{ ...lineStyle(l), width: size, height: size, fontSize: size * (l.bullet.length > 2 ? 0.34 : l.bullet.length > 1 ? 0.42 : 0.54) }} lang={l.tag} aria-hidden="true">{l.bullet}</span>
 );

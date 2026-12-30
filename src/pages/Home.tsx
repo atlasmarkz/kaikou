@@ -3,6 +3,7 @@ import type { LangInfo } from '../lib/types.ts';
 import { langs, nameOf } from '../lib/course.ts';
 import { T, get } from '../lib/store.ts';
 import { isDue } from '../lib/srs.ts';
+import { setPageHue } from '../lib/theme.ts';
 import { Bullet, Icon, Say, lineStyle } from '../components/ui.tsx';
 
 const full = langs.filter((l) => l.full); const starters = langs.filter((l) => !l.full);
@@ -19,8 +20,7 @@ export function Home() {
   return (
     <>
       <section className="hero">
-        <h1>{T('选一门语言，现在就聊起来', 'Pick a language and start talking')}</h1>
-        <Board list={shown} />
+        <Greeting list={shown} />
       </section>
       {mine.length > 0 && (
         <section className="mine" aria-labelledby="mine-h">
@@ -39,8 +39,8 @@ export function Home() {
         <div className="plates">{[...self, ...f].map((l) => (
           <a key={l.code} href={`#/c/${l.code}`} className="plate" style={lineStyle(l)}>
             <span className="plate-hello"><Hello l={l} /></span>
-            <span className="plate-names"><Bullet l={l} size={34} /><span><strong>{nameOf(l, ui)}</strong><span lang={l.tag} className="muted">{l.native}</span></span></span>
-            <span className="plate-band">{ui === 'zh' ? l.speakersZh : l.speakersEn}</span>
+            <span className="plate-names"><strong>{nameOf(l, ui)}</strong><span lang={l.tag}>{l.native}</span></span>
+            <span className="plate-who">{ui === 'zh' ? l.speakersZh : l.speakersEn}</span>
           </a>))}</div>
       </section>
       <section aria-labelledby="st-h">
@@ -64,26 +64,27 @@ export function Home() {
   );
 }
 
-/** The station sign: a greeting, its reading, and the neighbouring "stations" to step through. */
-function Board({ list }: { list: LangInfo[] }) {
+/** Someone says hello in one language after another; the page takes on that language's colour. */
+function Greeting({ list }: { list: LangInfo[] }) {
   const ui = get().ui;
   const [i, setI] = useState(() => Math.floor(Math.random() * list.length));
   const [auto, setAuto] = useState(() => !matchMedia('(prefers-reduced-motion: reduce)').matches);
-  useEffect(() => { if (!auto) return; const t = setInterval(() => setI((n) => (n + 1) % list.length), 4200); return () => clearInterval(t); }, [auto, list.length]);
-  const at = i % list.length; const l = list[at]; const prev = list[(at - 1 + list.length) % list.length]; const nxt = list[(at + 1) % list.length];
-  const step = (d: number) => { setAuto(false); setI((at + d + list.length) % list.length); };
+  useEffect(() => { if (!auto) return; const t = setInterval(() => { if (!document.hidden && scrollY < innerHeight / 2) setI((n) => (n + 1) % list.length); }, 4600); return () => clearInterval(t); }, [auto, list.length]);
+  const l = list[i % list.length]; const wide = [...l.hello.t].reduce((n, ch) => n + (/[\u3040-\u9fff\uac00-\ud7af]/.test(ch) ? 1.9 : 1), 0); const stop = () => setAuto(false);
+  useEffect(() => setPageHue(l.color), [l]);
   return (
-    <div className="board" style={lineStyle(l)} onPointerEnter={() => setAuto(false)} onFocus={() => setAuto(false)}>
-      <div className="board-main" key={l.code}>
-        <p className={`board-hello${l.hello.t.length > 11 ? ' long' : ''}`}><Hello l={l} /></p>
-        <p className="board-read">{l.hello.r && <span className="read">{l.hello.r}</span>}<Say text={l.hello.t} code={l.code} /></p>
+    <div className="greet" style={lineStyle(l)} onPointerEnter={stop} onFocus={stop}>
+      <h1>{T('选一门语言，现在就聊起来', 'Pick a language and start talking')}</h1>
+      <div className="hello" key={l.code}>
+        <p className={`hello-t${wide > 11 ? ' long' : wide > 6 ? ' mid' : ''}`}><Hello l={l} /></p>
+        <p className="hello-r">{l.hello.r && <span className="read">{l.hello.r}</span>}<Say text={l.hello.t} code={l.code} /></p>
       </div>
-      <div className="board-band">
-        <button onClick={() => step(-1)} aria-label={T(`上一门：${prev.zh}`, `Previous: ${prev.en}`)}><Icon name="left" /><span>{nameOf(prev, ui, true)}</span></button>
-        <span className="board-here"><Bullet l={l} size={44} /></span>
-        <button onClick={() => step(1)} aria-label={T(`下一门：${nxt.zh}`, `Next: ${nxt.en}`)}><span>{nameOf(nxt, ui, true)}</span><Icon name="right" /></button>
+      <div className="picker" role="group" aria-label={T('换一门语言', 'Choose another language')}>{list.map((x, n) => (
+        <button key={x.code} aria-pressed={x === l} aria-label={nameOf(x, ui)} title={nameOf(x, ui)} onClick={() => { stop(); setI(n); }}><Bullet l={x} size={40} /></button>))}</div>
+      <div className="greet-go">
+        <p><strong>{nameOf(l, ui)}</strong>{ui === 'zh' ? l.introZh : l.introEn}</p>
+        <div className="row"><a className="btn big" href={`#/c/${l.code}/chat/q1`}>{T(`用${nameOf(l, ui, true)}聊第一段`, `Chat in ${nameOf(l, ui, true)}`)}</a><a className="btn plain big" href={`#/c/${l.code}`}>{T('先看看课程', 'See the course')}</a></div>
       </div>
-      <div className="board-foot"><p><strong>{nameOf(l, ui)}</strong> {ui === 'zh' ? l.introZh : l.introEn}</p><span className="board-go"><a className="btn" href={`#/c/${l.code}/chat/q1`}>{T(`用${nameOf(l, ui, true)}聊第一段`, `Chat in ${nameOf(l, ui, true)}`)}</a><a className="link" href={`#/c/${l.code}`}>{T('先看看课程', 'See the course')}</a></span></div>
     </div>
   );
 }
